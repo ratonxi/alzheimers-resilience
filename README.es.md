@@ -35,6 +35,12 @@ python cultures.py --download
 
 [El programa](cultures.py) descarga [seis archivos de GEO](evidence/geo.tsv) de unos 12 MB en total. Vuelve a calcular los diez contrastes, examina 21.039 genes comunes a los dos estudios y comprueba la dirección y el puesto de los 200 genes del índice. Funciona con la biblioteca estándar de Python. Una vez descargados los datos, basta con `python cultures.py`.
 
+## Repite el análisis de Seattle
+
+[El análisis de SEA-AD](docs/SEATTLE.md) permite recalcular desde las fuentes los ocho contrastes moleculares y los ocho de memoria con sus predicciones. Requiere unos 1,31 GB y librerías adicionales.
+
+Una [comprobación posterior](evidence/selection.tsv) explica parte de la fragilidad del resultado. En las mismas personas, al retirar el ajuste por volumen cerebral la asociación del temporal medio apenas cambia en Pvalb y aumenta en Sst. Al incluir cinco personas más sin datos completos de resonancia, ambas asociaciones se debilitan. En Sst, la reducción del error de predicción baja del 9,66 % al 0,61 % con el mismo modelo sin resonancia. Esta comparación no permite saber por qué faltan esas mediciones.
+
 ## Cómo ayudar
 
 Nos interesa repetir el resultado en otra cohorte, investigar el efecto de la calidad del tejido y encontrar series públicas con medidas funcionales antes, durante y después de un estímulo. También necesitamos que se publiquen las réplicas que fallen. Puedes escribir en español o en inglés en [las tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues).

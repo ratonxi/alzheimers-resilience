@@ -39,6 +39,10 @@ python cultures.py --download
 
 [This script](cultures.py) retrieves [six pinned GEO files](evidence/geo.tsv) totaling about 12 MB. It recomputes all ten paired culture contrasts, tests 21,039 shared genes and reconstructs the exact rank and direction of the 200 genes. Only the Python standard library is required. Run `python cultures.py` again to use the verified local cache. See [the methods](docs/METHODS.md#1-culture-response) for how lines and replicates differ.
 
+## Refit the brain tissue models
+
+[Run the independent SEA-AD refit](docs/SEATTLE.md) from the eight provider files (about 1.31 GB, optional dependencies). It repeats the regional RNA analysis and the eight memory models, including held-out predictions. A follow-up check gives a reason for caution. In the middle temporal gyrus, removing the MRI covariates changes the two associations little in the same participants. Including five more people without complete MRI data weakens both. See the [complete comparison](evidence/selection.tsv).
+
 ## Where a collaborator can make a difference
 
 - **[Single-cell analysts](https://github.com/ratonxi/hacking-alzheimers/issues/1)** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.
