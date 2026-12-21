@@ -43,6 +43,10 @@ python cultures.py --download
 
 [Run the independent SEA-AD refit](docs/SEATTLE.md) from the eight provider files (about 1.31 GB, optional dependencies). It repeats the regional RNA analysis and the eight memory models, including held-out predictions. A follow-up check gives a reason for caution. In the middle temporal gyrus, removing the MRI covariates changes the two associations little in the same participants. Including five more people without complete MRI data weakens both. See the [complete comparison](evidence/selection.tsv).
 
+## Test an alternative explanation in a simulated network
+
+In a [separate set of synthetic memory experiments](studies/synthetic-memory/README.md), activity fell silent even though learned connections still carried information. Repeating the cue retrieved more associations than a nonspecific input. A stable answer could also be wrong twice. All eight synthetic matrices and 23 reference tables are included for independent checks.
+
 ## Where a collaborator can make a difference
 
 - **[Single-cell analysts](https://github.com/ratonxi/hacking-alzheimers/issues/1)** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.

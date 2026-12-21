@@ -41,3 +41,11 @@ secrets/
 *.tsv
 !evidence/*.tsv
 !studies/**/aggregates/*.tsv
+
+# Only the eight reviewed synthetic result arrays belong here.
+!studies/synthetic-memory/datos/gpu/g[12].npz
+!studies/synthetic-memory/datos/gpu_cpu/g[12].npz
+!studies/synthetic-memory/datos/otro/e[12].npz
+!studies/synthetic-memory/datos/umbral/f[12].npz
+!studies/synthetic-memory/INVENTARIO.tsv
+!studies/synthetic-memory/res/*.tsv

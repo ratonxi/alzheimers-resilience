@@ -2,3 +2,6 @@
 *.tsv text eol=lf
 *.py text eol=lf
 *.md text eol=lf
+# These files have frozen byte digests including their original line endings.
+studies/synthetic-memory/** -text
+*.npz binary

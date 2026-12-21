@@ -1,0 +1,11 @@
+consulta	comparador	elegido	base	redes	cambio	li	ls	p	holm	mejores	sin_cambio	peores
+opciones	ninguno	4	0	2048	3.0517578125e-05	0	9.1552734375e-05	1	1	1	2047	0
+suma	ninguno	0	0	2048	0	0	0	1	1	0	2048	0
+amplitud	ninguno	0	0	2048	0	0	0	1	1	0	2048	0
+clave	ninguno	0	0	2048	0	0	0	1	1	0	2048	0
+internas	ninguno	0	0	2048	0	0	0	1	1	0	2048	0
+suma	opciones	0	4	2048	-3.0517578125e-05	-9.1552734375e-05	0	1	1	0	2047	1
+amplitud	opciones	0	4	2048	-3.0517578125e-05	-9.1552734375e-05	0	1	1	0	2047	1
+clave	opciones	0	4	2048	-3.0517578125e-05	-9.1552734375e-05	0	1	1	0	2047	1
+internas	opciones	0	4	2048	-3.0517578125e-05	-9.1552734375e-05	0	1	1	0	2047	1
+ninguno	equilibrada	0	-1	2048	0	0	0	1	1	0	2048	0

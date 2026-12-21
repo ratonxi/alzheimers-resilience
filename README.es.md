@@ -41,6 +41,10 @@ python cultures.py --download
 
 Una [comprobación posterior](evidence/selection.tsv) explica parte de la fragilidad del resultado. En las mismas personas, al retirar el ajuste por volumen cerebral la asociación del temporal medio apenas cambia en Pvalb y aumenta en Sst. Al incluir cinco personas más sin datos completos de resonancia, ambas asociaciones se debilitan. En Sst, la reducción del error de predicción baja del 9,66 % al 0,61 % con el mismo modelo sin resonancia. Esta comparación no permite saber por qué faltan esas mediciones.
 
+## Tres experimentos de memoria simulada
+
+[El simulador y sus tablas](studies/synthetic-memory/R8_GPU_LEEME.md) permiten comprobar que una red puede guardar una asociación aunque deje de mostrar actividad. Una misma respuesta también puede repetirse por un sesgo de la red. Estas pruebas sirven para evaluar métodos. No representan a una persona ni permiten estimar el efecto de un tratamiento.
+
 ## Cómo ayudar
 
 Nos interesa repetir el resultado en otra cohorte, investigar el efecto de la calidad del tejido y encontrar series públicas con medidas funcionales antes, durante y después de un estímulo. También necesitamos que se publiquen las réplicas que fallen. Puedes escribir en español o en inglés en [las tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues).
