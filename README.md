@@ -47,6 +47,10 @@ python cultures.py --download
 
 In a [separate set of synthetic memory experiments](studies/synthetic-memory/README.md), activity fell silent even though learned connections still carried information. Repeating the cue retrieved more associations than a nonspecific input. A stable answer could also be wrong twice. All eight synthetic matrices and 23 reference tables are included for independent checks.
 
+## Explore the history behind these tests
+
+The [research archive](archive/README.md) contains **638 research notes, 1,196 scripts and 122 selected tables** in 28 groups. Most notes are in Spanish. Follow the [surviving-cell analyses](archive/topics/resistencia19.md), [brain tissue and genetic evidence](archive/topics/R84.md) or [trials of the score](archive/topics/R90.md). These include unfinished plans, alternative models, negative findings and corrections. Some require intermediate data or modules that are absent from this release. Use `python verify_archive.py` to verify the collection without executing the archived code.
+
 ## Where a collaborator can make a difference
 
 - **[Single-cell analysts](https://github.com/ratonxi/hacking-alzheimers/issues/1)** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.

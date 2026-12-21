@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Repetición con particiones nuevas tras las diez de la semilla 42
+
+Conocemos las 22 pruebas de la semilla 42 y el control de 96 barajados. Las cinco proteínas que se repiten con esa semilla ya están declaradas en ML_CINCO.md. Para comprobar cuánto depende esto de la partición se usarán 20 semillas consecutivas, 43 a 62, para la validación externa aleatoria y para la estratificada por lotes. Se mantiene la semilla 42 de la selección interior y la definición original de las proteínas. Se utilizarán las 836 y las ampliadas para medir la robustez de la selección. Los dos paneles y dos particiones comparten personas, las frecuencias y rangos son descriptivos.
+
+En cada semilla se estima la media de AUC de diez particiones con cribado, imputación y elección RFECV anteriores a evaluar. Comparar escalado y crudo, todas las disponibles y RFE de 43 si el pesaje lo permite. Informar cuántas veces aparece cada proteína, cuántas de las cinco anteriores superan el 90 %, cuántas de las recuperadas, cuántas superan el 90 % sin restricción. Publicar las frecuencias sin darles un valor de p de replicación. Las diferencias entre semillas miden sensibilidad a la partición y no son intervalos de confianza. No recalibrar los umbrales en función de estos resultados.

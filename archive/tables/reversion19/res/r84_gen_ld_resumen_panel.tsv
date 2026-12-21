@@ -1,0 +1,9 @@
+grupo	contraste	umbral	n	observadas	directas	por_referencia	marcadores	minimo	holm_min	minimo_estimado
+trio	principal	0.5	24	11	7	4	11	0.238074	1	0.40251
+trio	cuatro	0.5	96	44	28	16	11	0.121336	1	0.146198
+trio	principal	0.8	24	8	7	1	8	0.238074	1	0.40251
+trio	cuatro	0.8	96	32	28	4	8	0.121336	1	0.333652
+trio	principal	0.95	24	7	7	0	7	0.238074	1	
+trio	cuatro	0.95	96	28	28	0	7	0.121336	1	
+panel	principal	0.8	312	74	66	8	68	0.008567	1	0.062585
+panel	cuatro	0.8	1248	296	264	32	68	0.002543	1	0.020692

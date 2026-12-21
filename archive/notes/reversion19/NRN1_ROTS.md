@@ -1,0 +1,8 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Sensibilidad de la respuesta a NRN1 a la selección y al canal
+
+Se han comprobado en las intensidades S14 todas las diferencias de medias y los valores p de Student que aparecen en S15. El texto se refiere a 216 por debajo del 10 % según ROTS. En la columna numérica encontramos una, Zfp423. Hay otras 215 empatadas en 0,101851852, que junto a la primera suman 216. De las 216 entran 202 en la lista nominal de 996. No se conoce aún la relación del perfil con humanos.
+
+- Mantener la firma continua establecida en NRN1_DESPUES. En la secundaria con el umbral literal marcar insuficiencia para dos ramas. Añadir, claramente separadas, las 216 primeras, las 202 comunes con la lista de Student y las 996 nominales. Cotejar con el criterio de selección de las tablas 16 y 17. Reconstruir cuanto sea posible del estadístico ROTS original con código público y enumerar todas las 35 asignaciones de 3 frente a 4 en los rendimientos de transferencia a humanos, como control descriptivo. Una agrupación de canales del mismo animal no equivale a distintas réplicas biológicas.
+- Medir relación del cambio en log₂ con el nivel medio del conjunto de canales. Repetir tras igualar escala por cuantiles y usando diferencias respecto a las previstas por intensidad, número de péptidos y asociación a membrana o a sinapsis. Probar omisiones de canales, filtrado de péptido único y 2 o más, y si la firma solo refleja un eje de intensidad media a través de tecnologías. Medir composición de los 216 extremos y repetir excluyéndolos. Separar los efectos de mayor abundancia global de los de asociación entre genes dentro de la misma vía.

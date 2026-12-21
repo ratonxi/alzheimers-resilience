@@ -1,0 +1,8 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Regla de soporte antes de los contrastes de Washington
+
+Los identificadores explícitos de muestra publicados en las tablas 1–4 del suplemento del depósito PXD034525 coinciden exactamente con las columnas necesarias del nivel 3B. Las categorías codificadas en el campo Braak Stage van de cero a tres. Todas las personas ADD esporádicas están en la categoría 3. Solo 5 o 6 personas RAD por región están en ella. Se ha visto la tabla de tamaños de grupos, el contraste RAD–ADD marginal de siete marcadores de la tabla S2 y la ausencia de ceros en los marcadores principales de hipocampo. No se han calculado aún las diferencias de medias ni los coeficientes del cociente de las matrices.
+
+* Mostrar contraste crudo, edad y sexo, edad/sexo más categorías de lesiones, y repetir en la categoría 3 sin extrapolar. Se excluyen del contraste primario los casos autosómicos dominantes, las otras categorías clínicas y los controles técnicos. Edad, intervalo post mortem, estudio de procedencia y lote pueden diferir. Verificar soporte y mostrar resultados por separado. Sin emparejar regiones por caracteres parecidos en los códigos.
+* Para las matrices, tener en cuenta que el nivel 3B ya está transformado y normalizado. Comprobar qué cálculo genera los tamaños y pruebas marginales de la tabla S2 (diferencia de medias en la escala del archivo, cociente logarítmico de medias o segunda transformación). Tratar el cero como medición ausente, y separar las proteínas con concordancia deficiente. Prioridad al análisis de valores de log2 publicados en el nivel 3B, antes de una segunda transformación.

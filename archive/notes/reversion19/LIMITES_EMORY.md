@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Qué permite inferir la tabla de correlaciones y qué queda abierto
+
+Tras ver la señal principal de NRN1 y las medias de Braak 2,86 en AsymAD frente a 4,86 en AD es imprescindible separar el ajuste morfológico del ajuste por lesiones. Una diferencia a igual densidad puede venir de una etapa distinta de enfermedad. Se ha comprobado que 17 rasgos de espinas y tres indicadores de grupo tienen 41 casos y que las matrices de correlación no producen residuos negativos. No se suponen correlaciones faltantes de proteínas con datos clínicos conocidos.
+
+* Reconstruir por identidades estadísticas la parte de la covarianza atribuible a medias de grupo y la pendiente común dentro de los tres grupos. Comprobar intervalos y coeficientes sin invertir la matriz de correlación del modelo principal.
+* Derivar la envolvente posible del efecto de grupo si se utilizan únicamente AD y AsymAD, en las mismas unidades estandarizadas, imponiendo por separado los tres indicadores y densidad, y añadiendo después todas las correlaciones completas compatibles. Aplicar a ajustes por edad, sexo y principalmente Braak, al soporte común en densidad, al descarte de una observación y a sustituir la densidad total por la suma de las subclases. Aparecen indicios de que en algunos casos no se clasificaron todas las espinas. Si se ajusta por carga lesional no asumir equivalencia de etapas. No calcular observaciones individuales de proteína.
+* El rango engloba un coeficiente de la muestra dada, no es un intervalo de confianza. Ampliar a proteínas completas por idéntica regla y verificar identidades con datos simulados sin información clínica. La expresión está tratada por los autores para lote y demora post mortem. Ningún ajuste nuevo recupera datos brutos.

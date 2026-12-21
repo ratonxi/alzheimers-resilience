@@ -1,0 +1,11 @@
+serie	cambio	corriente	original	tras_cambio	distintos	borrados	realces	depresiones
+inicial	intacto	original	1721292	1721292	0	0	341889	1379403
+inicial	intacto	reducida	1721836	1721836	0	0	370594	1351242
+inicial	xor_2	original	1721292	1721292	225972	0	341889	1379403
+inicial	xor_2	reducida	1721836	1721836	218180	0	370594	1351242
+inicial	xor_3	original	1721292	1721292	225868	0	341889	1379403
+inicial	xor_3	reducida	1721836	1721836	218074	0	370594	1351242
+inicial	xor_1	original	1721292	1721292	53070	0	341889	1379403
+inicial	xor_1	reducida	1721836	1721836	51370	0	370594	1351242
+inicial	borrar	original	1721292	0	1721292	1721292	0	0
+inicial	borrar	reducida	1721836	0	1721836	1721836	0	0

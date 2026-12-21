@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Comprobaciones de especificidad sin reutilizar estadios como diagnóstico
+
+Se ha inspeccionado la cobertura de la fracción parietal P2. Está cuantificada VGF, NPTXR, SCG3 y GAD2 más GAD1. Falta SST. Primario en tejido para los tres genes nuevos y GAD2/GAD1 en el estrato de alta patología P2 y BA37 usando los ajustes previos de cada material, con Holm de ocho. Controles de VGF y relaciones con marcadores sinápticos y con VGF. Sensibilidades en otros territorios. No seleccionar casos por detección de NOCT. P2 y BA37 comparten banco de cerebros, se desconoce el solapamiento individual. No combinar sus p como réplicas independientes.
+
+Para separar una vía selectiva de un cambio genérico, comparar en las cinco series de GEO los cocientes de GAD2/GAD1 dentro de las Sst y el cambio en VGF, GAD2, GAD2/GAD1, NPTXR y SCG3 entre Sst y Pvalb en las mismas personas. Para VGF, NPTXR y SCG3 comparar además las Sst con L2/3 IT. Holm de nueve y análisis descriptivo de clases vecinas. Mantener el ajuste original por profundidad y edad/sexo cuando lo haya, probar sin ajustar y con otros controles. Examinar qué parte de las tres últimas señales persiste ajustando por SST y VGF y viceversa. Series sin suficientes grados de libertad se dejan sin estimación. Los datos se han usado para seleccionar el grupo de genes por lo que este contraste será exploratorio.

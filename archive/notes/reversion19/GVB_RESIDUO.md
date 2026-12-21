@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# El componente humano que reaparece al descontar el peso anatómico
+
+El contraste de tau en cultivo y el de AT8 frente a GVD muestran poco parecido global. Tras quitar el peso SP al segundo contraste se observa una pendiente de +0,01223 log₂ por desviación en el cultivo de tau (N conservador 7, p de signos 0,0156, Holm de tres 0,0469) y +0,00636 en tau-GFP (p 0,313). Es una selección entre métodos y perfiles. La variante con cuatro mapas y otras cuantificaciones es incierta. Antes de ver los contribuyentes o el alcance del transporte, ponerla a prueba.
+
+1. MAPT es el transgén del modelo y la base de la selección de los grupos de tejido por AT8. Excluirlo por completo de la proyección y del ajuste. Hacer lo mismo con los cuatro marcadores de glía, ajustando o excluyendo los ribosomales, el conjunto de transportadores de aminoácidos y sinapsis de UniProt y la contribución de los genes más extremos. Describir sensibilidad por exclusión de cada gen y por los dos lotes. Comprobar si el efecto se debe a una sola medición y si sobrevive al ajuste por rango de abundancia, tamaño de proteína y transmembrana.
+2. Contrastar la interpretación de transporte. Indicar genes, orientación directa y relativa al resto de proteínas y dependencia de cada uno. Si se observa alguna señal nueva, exigir proteína de humano en temporal inferior, hipocampo u otra región y evidencia independiente ajustada por composición o patología. Comprobar cuánto distinguen esos mismos genes los tipos gliales de los neuronales.
+3. No equiparar el código g con cuerpo positivo. Los grupos t y g comparten controles y difieren en el modelo de tau. No promediar sus p. No inferir causalidad en humanos ni inferir recuperación de aplicar un suplemento o elevar la síntesis global.

@@ -45,6 +45,10 @@ Una [comprobación posterior](evidence/selection.tsv) explica parte de la fragil
 
 [El simulador y sus tablas](studies/synthetic-memory/R8_GPU_LEEME.md) permiten comprobar que una red puede guardar una asociación aunque deje de mostrar actividad. Una misma respuesta también puede repetirse por un sesgo de la red. Estas pruebas sirven para evaluar métodos. No representan a una persona ni permiten estimar el efecto de un tratamiento.
 
+## Qué hemos probado ya
+
+El [archivo de investigación](archive/README.md) contiene **638 notas, 1.196 programas y 122 tablas seleccionadas** organizados en 28 grupos. Incluye hipótesis descartadas, resultados negativos y planes pendientes. Puedes empezar por el [sesgo al contar las células supervivientes](archive/topics/resistencia19.md), [la evidencia genética y de tejido](archive/topics/R84.md) o [los controles del índice de actividad](archive/topics/R90.md). Algunos programas necesitan datos intermedios o módulos externos. Ejecuta `python verify_archive.py` para comprobar la integridad del archivo sin ejecutar el código histórico.
+
 ## Cómo ayudar
 
 Nos interesa repetir el resultado en otra cohorte, investigar el efecto de la calidad del tejido y encontrar series públicas con medidas funcionales antes, durante y después de un estímulo. También necesitamos que se publiquen las réplicas que fallen. Puedes escribir en español o en inglés en [las tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues).

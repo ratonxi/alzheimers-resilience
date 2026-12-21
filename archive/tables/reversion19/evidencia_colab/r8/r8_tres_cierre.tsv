@@ -1,0 +1,17 @@
+serie	corriente	pregunta	medida	ordenes	redes	inicial	final	suma	error_entero
+origen	original	sin_apoyo	margen_doble	6	128	0	0.0234375	0.0234375	0
+origen	original	sin_apoyo	margen	6	128	0	0.166015625	0.166015625	0
+origen	original	con_apoyo	margen_doble	6	128	0.01953125	0.53515625	0.515625	0
+origen	original	con_apoyo	margen	6	128	0.0390625	0.6328125	0.59375	0
+origen	reducida	sin_apoyo	margen_doble	6	128	0	0.025390625	0.025390625	0
+origen	reducida	sin_apoyo	margen	6	128	0.0009765625	0.1533203125	0.15234375	0
+origen	reducida	con_apoyo	margen_doble	6	128	0.00390625	0.484375	0.48046875	0
+origen	reducida	con_apoyo	margen	6	128	0.0068359375	0.607421875	0.6005859375	0
+exigente	original	sin_apoyo	margen_doble	6	128	0	0.005859375	0.005859375	0
+exigente	original	sin_apoyo	margen	6	128	-0.009765625	0.0537109375	0.0634765625	0
+exigente	original	con_apoyo	margen_doble	6	128	0	0.12890625	0.12890625	0
+exigente	original	con_apoyo	margen	6	128	-0.0078125	0.26953125	0.27734375	0
+exigente	reducida	sin_apoyo	margen_doble	6	128	0	0	0	0
+exigente	reducida	sin_apoyo	margen	6	128	-0.0087890625	0.0517578125	0.060546875	0
+exigente	reducida	con_apoyo	margen_doble	6	128	0	0.126953125	0.126953125	0
+exigente	reducida	con_apoyo	margen	6	128	-0.0068359375	0.25	0.2568359375	0

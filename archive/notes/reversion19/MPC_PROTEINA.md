@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Proteína del transportador de piruvato
+
+Los dos códigos de MPC2 que se observan en las tablas son Q5R3B4 y O95563. La secuencia de referencia de Q5R3B4 coincide exactamente con los 105 primeros residuos de la más larga. Las dos secuencias de péptidos de Hurst anotadas a Q5R3B4 están en ambas. Una situación parecida se presenta con los códigos de MPC1. La pertenencia de un péptido a una secuencia no mide la integridad del complejo. En la tabla de región angular no están los dos códigos de MPC2. Se han visto asociaciones exploratorias con pendiente cognitiva de Q5R3B4 en dos tablas de Wingo y O95563 en las tablas del seguimiento de ROSMAP. En frontal hay valores ausentes para ambas subunidades.
+
+Se fija como hipótesis complementaria que la proteína anotada como MPC2 disminuye con los péptidos de tau (posición 354 de la numeración empleada en las tablas de este estudio) a igual diagnóstico y péptido de APP local en BA37 y corteza temporal de Washington. Son regiones y medidas distintas de las de ARN. No combinar como una réplica de LAMP5. Incluir como tercer contraste la diferencia BA37−BA6 de una misma persona. Corrección de Holm de las tres. Mantener el sentido de la relación con independencia de lo que ocurra en el otro conjunto de ARN.
+
+Como extensión, comprobar las otras áreas, otros ajustes, cognición entre personas con patología alta y una razón de subunidades, controlando el panel de mitocondrias o señal neuronal y sináptica. Comprobar si la señal de MPC2 en la trayectoria temporal publicada es distinta de MPC1 o del panel mitocondrial con la cota ya desarrollada. No asumir especificidad frente al resto de proteínas mitocondriales.

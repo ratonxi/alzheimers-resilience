@@ -1,0 +1,10 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# ¿Pierden las Pvalb humanas el mismo programa que sube con la actividad en ratón?
+
+A partir de la publicación de Selten y colaboradores, Nature 2025 y GEO GSE223038. Ya conocemos la conclusión sobre Vgf y Scg2 y las diferencias generales entre estructura y actividad eléctrica de sus figuras 4 y ED9. No se han leído aún las cifras ni las matrices de expresión del ratón.
+
+* Identificar las respuestas de ARN unido a ribosomas en Pvalb activadas frente a controles. Si existe la comparación por animal o camada, respetarla. Usar los genes informados como regulados en el trabajo original si están disponibles y una clasificación propia sobre los conteos de GSE223038. Desechar asociaciones ambiguas entre símbolos de ratón y humano. La coincidencia de símbolos no valida ortología uno a uno.
+* Prueba humana principal en GSE263468, ajustada por región, técnica, edad, sexo y profundidad en los donantes de Pvalb. Analizar la puntuación del grupo inducido en el ratón, sin VGF ni SCG2, en la capa total y en la procesada. Compararla con conjuntos de genes de abundancia y fracción procesada similares. Cuatro pruebas con Holm. Confirmación en Seattle con V3 en MTG y DFC, HT en ITG y STG. Limitar cualquier resultado de genes elegidos tras ver los datos a exploratorio. Medir también cambios de grupos no inducidos y de las otras clases.
+* Evaluar si el aumento de número de contactos estructurales en el ratón aparece acompañado de una magnitud semejante de transmisión. Comparaciones por ratón de los efectos de la expresión de VGF con el control fluorescente. Incluir interacciones si se puede respetar el emparejamiento. Comprobar qué magnitud de cambio funcional admiten los intervalos al 95 % y si una ausencia de significación permite excluir mejoras del 20 %. Evitar dividir entre dos medidas que proceden de animales distintos como si fuesen las mismas conexiones.
+* Es un contraste de coherencia en dos especies y dos técnicas, sin una intervención en personas con alzhéimer.

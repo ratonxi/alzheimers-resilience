@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Búsqueda sin lista previa después de retirar la clase
+
+La asociación de VGF frente a CCK con cognición baja de r parcial 0,505 a 0,160, una vez se mantiene el ajuste por patología y APP frente a SST y se retira la clase. La de APP frente a SST con lesión baja de 0,540 a 0,252. El término de cognición conserva cerca del 30 % de su suma de cuadrados y el de lesión cerca del 34 %. Hace falta separar reducción del rango y cambio de pendiente. Incluir la pendiente y la fracción de la pendiente original que quedaría por la sola reducción de variación del predictor bajo un modelo lineal de pendiente constante y ruido homocedástico, como referencia puramente descriptiva.
+
+Revisar de forma abierta las 409 familias con datos completos y sus 83.436 diferencias para los dos términos clínicos ajustados mutuamente, antes y después de retirar la clase. Repetir con controles presinápticos y dos marcadores estructurales. Si un control incluye la propia familia de interés, omitirla del universo en ese análisis. Describir lugar y signo antes y después, otras parejas de los mismos componentes en la parte alta del orden y estabilidad de la composición. Contrastar la repetición de prioridades fuera de estas 102 personas. No atribuir una significación inferencial válida al barrido de personas de la tabla procesada.

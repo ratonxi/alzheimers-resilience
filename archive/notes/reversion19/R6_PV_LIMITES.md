@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Asignaciones desconocidas en el estudio de VGF y controles de referencia
+
+Se han leído valores de 4c y 4f y de las tablas de registros ED9. La tabla estadística complementaria indica cuatro cerebros en cada grupo en los registros funcionales. Las hojas eléctricas identifican archivos de grabación con fecha y número. Falta el vínculo inequívoco al animal. En ED9l se presume el mismo orden por célula que en ED9i y ED9k solo para las sensibilidades por fecha que requieren enlazar filas. Verificar coincidencia de las fechas por fila.
+
+Conservar las estadísticas de filas publicadas y calcular todos los repartos de las mediciones de cada grupo en cuatro cerebros no vacíos. Considerar subconjuntos de particiones sin mezcla de fechas, y como sensibilidad exigir contigüidad de las filas dentro de cada fecha. Mostrar extremos de la media por animal y del contraste. Una partición es una posibilidad matemática y no una asignación observada. Para frecuencias y amplitudes, informar si el intervalo de contrastes entre medias alcanza una diferencia de +20 % y si algún intervalo t por animal alcanzaría ese valor. Verificaciones por enumeración y por optimización independiente.
+
+La tabla de 4c da shScg2 con signo negativo, cuando la mayor parte de los cambios en la planilla son positivos. Comprobar el signo con las columnas originales y con ED8. Evaluar por separado prueba contra cero, prueba contra la media fija del grupo control y contraste directo con error de ambos grupos. Estrictamente experimental. Mostrar el resultado por ratón y sensibilidad de agrupar el nombre duplicado del control en 4f. La tabla complementaria y las planillas no aclaran si hay una errata de identificación. No atribuirle intenciones a los autores ni suponer que la diferencia entre dos pruebas separadas equivale a interacción.

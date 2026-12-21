@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Contraste cortical en Londres
+
+Los resultados comunicados en la Ronda 7 y los análisis de tejido previos están vistos. Diferencias publicadas de 2,4 a 2,7 estadios medios de Braak y de 13 a 15 horas de intervalo post mortem entre grupos asintomático y sintomático limitan la interpretación a igualdad de lesión. La matriz de GEO tiene 401 muestras y cinco campos clínicos sin medidas individuales de Braak ni de intervalo. No imputar una media de grupo para ajustarla. Las medias de la publicación proceden de una selección de calidad diferente. Las asociaciones se describirán como diferencias entre grupos.
+
+1. Reproducir los 72 contrastes y la composición por región. En la media cortical, dar el mismo peso a cada región y repetir en los sujetos con las tres regiones. Control adicional en cerebelo y comparación corteza menos cerebelo en la misma persona. No se presupone que el cerebelo esté sano ni libre de cambios.
+2. Separar cada componente de las razones, en particular DDIT3 de CAP2 y los tres precursores de las cinco referencias. Incluir RAB3B, otras RAB3, NELL2 y los demás hallazgos de ITG si hay sondas. Analizar influencia de sondas, retirar una referencia cada vez, mezcla de tipos celulares, proporción de sujetos con réplicas y sensibilidad con errores HC3. Rehacer tras retirar individuos con muestras repetidas en la región. Reconocer la ambigüedad de las muestras que podrían haberse excluido en el artículo.
+3. Incluir controles por transcritos neuronales, inhibitorios y de glía sin los marcadores de selección. Para comparar con genes ajenos al panel, situar cada efecto entre los de todas las sondas con nombre inequívoco. Mostrar si la señal queda al descontar cambios generales de región y de sujeto. No extrapolar a una misma neurona ni calcular el efecto de Braak sin conocer los estadios individuales.

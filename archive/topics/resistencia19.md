@@ -1,0 +1,241 @@
+# Tipos celulares, regiones y pruebas de robustez
+
+[Archivo completo](../README.md) · [Guía principal](../../README.es.md)
+
+Esta página agrupa planes, análisis y resultados por el nombre de la serie. Las fechas y el alcance de cada prueba están en los documentos originales. Un plan puede estar pendiente, haberse corregido o haber dado un resultado negativo.
+
+## Planes, revisiones y resultados
+
+- [`AMPLIACION.md`](../notes/resistencia19/AMPLIACION.md) · Decisiones posteriores al protocolo inicial
+- [`ANTES.md`](../notes/resistencia19/ANTES.md) · Protocolo interno de la nueva investigación | 19 de diciembre de 2026
+- [`BALANCE.md`](../notes/resistencia19/BALANCE.md) · Contraste relativo entre familias de péptidos
+- [`CARTANA.md`](../notes/resistencia19/CARTANA.md) · Tejido temporal del Netherlands Brain Bank
+- [`CLINICA_CHICAGO.md`](../notes/resistencia19/CLINICA_CHICAGO.md) · Contraste con la tabla clínica S2 de Quinn
+- [`CONTRAPRUEBAS.md`](../notes/resistencia19/CONTRAPRUEBAS.md) · Contrastes añadidos tras el resultado eléctrico y la señal de ARN
+- [`CONTRASTE_CALIBRACION.md`](../notes/resistencia19/CONTRASTE_CALIBRACION.md) · ¿Al reconstruir mejor la anatomía se reconstruye mejor la memoria?
+- [`CONTRASTE_CAPAS.md`](../notes/resistencia19/CONTRASTE_CAPAS.md) · Composición de capas como explicación alternativa
+- [`CONTRASTE_CONJUNTO.md`](../notes/resistencia19/CONTRASTE_CONJUNTO.md) · Último control de comparación de predictores
+- [`CONTRASTE_LAMP5.md`](../notes/resistencia19/CONTRASTE_LAMP5.md) · Composición celular y dependencia de la técnica
+- [`CONTRASTE_LAMP5_IMAGEN.md`](../notes/resistencia19/CONTRASTE_LAMP5_IMAGEN.md) · Qué mide Sst/Lamp5 en relación con el tejido
+- [`CONTRASTE_MARCADOR_TEJIDO.md`](../notes/resistencia19/CONTRASTE_MARCADOR_TEJIDO.md) · ¿Se sostiene la caída de SST a densidad medida comparable?
+- [`CONTRASTE_MATHYS_MT.md`](../notes/resistencia19/CONTRASTE_MATHYS_MT.md) · Contraste temporal en el estudio de seis regiones de Mathys y colaboradores
+- [`CONTRASTE_METADATOS.md`](../notes/resistencia19/CONTRASTE_METADATOS.md) · Revisión por la corrección del Allen Institute del 25 de junio
+- [`CONTRASTE_MRI.md`](../notes/resistencia19/CONTRASTE_MRI.md) · Valor adicional respecto al volumen cerebral en Seattle
+- [`CONTRASTE_MRI_ELECCION.md`](../notes/resistencia19/CONTRASTE_MRI_ELECCION.md) · ¿Se mantiene el valor de Sst al escoger anatomía sin consultar a la persona reservada?
+- [`CONTRASTE_REGIONAL.md`](../notes/resistencia19/CONTRASTE_REGIONAL.md) · Contraste regional de trayectoria cognitiva
+- [`CONTRASTE_ROSMAP.md`](../notes/resistencia19/CONTRASTE_ROSMAP.md) · Especificación del contraste de abundancia en ROSMAP
+- [`CONTRASTE_SEGUNDA_FILA.md`](../notes/resistencia19/CONTRASTE_SEGUNDA_FILA.md) · Concordancia en una posición y comprobación con el modelo ya ajustado
+- [`CONTRASTE_SESENTA.md`](../notes/resistencia19/CONTRASTE_SESENTA.md) · Contraste de selección de las 24 personas con imágenes útiles
+- [`CONTRASTE_SST_EXTERNO.md`](../notes/resistencia19/CONTRASTE_SST_EXTERNO.md) · Comparación de la proporción de Sst fuera del análisis de Seattle
+- [`CONTRASTE_SUBSST.md`](../notes/resistencia19/CONTRASTE_SUBSST.md) · Contraste exploratorio de subtipos después de examinar ROSMAP
+- [`CONTRASTE_TEJIDO_EXTERNO.md`](../notes/resistencia19/CONTRASTE_TEJIDO_EXTERNO.md) · Tejido mixto y firma de ARN en otros bancos
+- [`CONTRASTE_XY.md`](../notes/resistencia19/CONTRASTE_XY.md) · Revisión geométrica de las posiciones repetidas
+- [`CONTRA_CHICAGO.md`](../notes/resistencia19/CONTRA_CHICAGO.md) · Pruebas contra el resultado predictivo de Chicago
+- [`CONTROL_CINCO.md`](../notes/resistencia19/CONTROL_CINCO.md) · Comparación de reglas de clasificación
+- [`CONTROL_SUBSST.md`](../notes/resistencia19/CONTROL_SUBSST.md) · Comprobación exploratoria después de conocer la correspondencia por marcadores
+- [`COTAS.md`](../notes/resistencia19/COTAS.md) · Límites sobre el efecto del descarte
+- [`DECISION_ESPACIAL.md`](../notes/resistencia19/DECISION_ESPACIAL.md) · Comparación espacial después de la auditoría
+- [`DIEZ.md`](../notes/resistencia19/DIEZ.md) · Diez regiones y contraste con la corteza de Chicago
+- [`DIFERENCIA_ENSAYOS.md`](../notes/resistencia19/DIFERENCIA_ENSAYOS.md) · Por qué RNA y ATAC difieren en la reconstrucción de memoria
+- [`ELECTRICA.md`](../notes/resistencia19/ELECTRICA.md) · Comprobación independiente en registros eléctricos humanos
+- [`ETIQUETAS.md`](../notes/resistencia19/ETIQUETAS.md) · Contraste con identidad independiente del par
+- [`EXTENSION_46.md`](../notes/resistencia19/EXTENSION_46.md) · Extensión a GSE263468
+- [`FILTRO_CIEGO.md`](../notes/resistencia19/FILTRO_CIEGO.md) · Contraste simulado en perfiles medidos
+- [`FIRMA.md`](../notes/resistencia19/FIRMA.md) · Comparación entre genes tras medir las diez regiones
+- [`LEEME.md`](../notes/resistencia19/LEEME.md) · Resistencia celular y sesgo de observación
+- [`MEMORIA_NPTX2.md`](../notes/resistencia19/MEMORIA_NPTX2.md) · NPTX2 frente a recuentos en Sst
+- [`MULTIZONA.md`](../notes/resistencia19/MULTIZONA.md) · Comparación interna de cuatro regiones
+- [`PAREJA_PROTEINAS.md`](../notes/resistencia19/PAREJA_PROTEINAS.md) · NPTX2 y VGF en la serie sináptica
+- [`PRED_PROTEINAS.md`](../notes/resistencia19/PRED_PROTEINAS.md) · Control de la selección de proteínas en predicción
+- [`REPETICION.md`](../notes/resistencia19/REPETICION.md) · Reajuste completo y valor dentro de las categorías de selección
+- [`ROBUSTEZ.md`](../notes/resistencia19/ROBUSTEZ.md) · Comprobaciones tras ver la separación entre cantidad y marcador
+- [`SECRECION.md`](../notes/resistencia19/SECRECION.md) · ¿Un par particular o una señal compartida?
+- [`SELECCION_SST.md`](../notes/resistencia19/SELECCION_SST.md) · Elegir un tipo de neurona sin ver a la persona objetivo
+- [`SINAPSIS.md`](../notes/resistencia19/SINAPSIS.md) · Comprobación en fracción enriquecida en sinapsis
+- [`SOLAPAMIENTO.md`](../notes/resistencia19/SOLAPAMIENTO.md) · Comparar personas con lesiones realmente parecidas
+- [`TIEMPO.md`](../notes/resistencia19/TIEMPO.md) · Sensibilidad clínica y cronología
+- [`TRASLADO.md`](../notes/resistencia19/TRASLADO.md) · Contraste de la idea de Chicago en Seattle
+- [`TRAYECTORIA_PROTEICA.md`](../notes/resistencia19/TRAYECTORIA_PROTEICA.md) · Extender el contraste de proteínas a Banner y BLSA
+- [`VGF.md`](../notes/resistencia19/VGF.md) · Comprobación de VGF después del barrido de regiones
+- [`VGF_CONTRASTES.md`](../notes/resistencia19/VGF_CONTRASTES.md) · Después del contraste entre Chicago y Seattle
+
+## Código de investigación
+
+- [`accesibilidad.py`](../code/resistencia19/accesibilidad.py)
+- [`accesibilidad_extraer.py`](../code/resistencia19/accesibilidad_extraer.py)
+- [`accesibilidad_interna.py`](../code/resistencia19/accesibilidad_interna.py)
+- [`adquirir.py`](../code/resistencia19/adquirir.py)
+- [`ajuste_sage.py`](../code/resistencia19/ajuste_sage.py)
+- [`anatomia.py`](../code/resistencia19/anatomia.py)
+- [`aprendizaje.py`](../code/resistencia19/aprendizaje.py)
+- [`atlas_datos.py`](../code/resistencia19/atlas_datos.py)
+- [`auditar_picos.py`](../code/resistencia19/auditar_picos.py)
+- [`bajar.py`](../code/resistencia19/bajar.py)
+- [`bajar_l4.py`](../code/resistencia19/bajar_l4.py)
+- [`balance.py`](../code/resistencia19/balance.py)
+- [`barrido.py`](../code/resistencia19/barrido.py)
+- [`buscar_refs.py`](../code/resistencia19/buscar_refs.py)
+- [`calibrar.py`](../code/resistencia19/calibrar.py)
+- [`canales.py`](../code/resistencia19/canales.py)
+- [`capas_memoria.py`](../code/resistencia19/capas_memoria.py)
+- [`castanho_s17.py`](../code/resistencia19/castanho_s17.py)
+- [`chicago_castanho.py`](../code/resistencia19/chicago_castanho.py)
+- [`chicago_control.py`](../code/resistencia19/chicago_control.py)
+- [`chicago_predecir.py`](../code/resistencia19/chicago_predecir.py)
+- [`circuito.py`](../code/resistencia19/circuito.py)
+- [`clinica_chicago.py`](../code/resistencia19/clinica_chicago.py)
+- [`clinica_seleccion.py`](../code/resistencia19/clinica_seleccion.py)
+- [`cohortes.py`](../code/resistencia19/cohortes.py)
+- [`cohortes_abiertas.py`](../code/resistencia19/cohortes_abiertas.py)
+- [`cohortes_memo.py`](../code/resistencia19/cohortes_memo.py)
+- [`comun.py`](../code/resistencia19/comun.py)
+- [`comun_zonas.py`](../code/resistencia19/comun_zonas.py)
+- [`conjunto_grupos.py`](../code/resistencia19/conjunto_grupos.py)
+- [`contraste46.py`](../code/resistencia19/contraste46.py)
+- [`contrastes_datos.py`](../code/resistencia19/contrastes_datos.py)
+- [`control_cinco.py`](../code/resistencia19/control_cinco.py)
+- [`control_metadatos.py`](../code/resistencia19/control_metadatos.py)
+- [`control_subsst.py`](../code/resistencia19/control_subsst.py)
+- [`control_xy.py`](../code/resistencia19/control_xy.py)
+- [`coord.py`](../code/resistencia19/coord.py)
+- [`cotas.py`](../code/resistencia19/cotas.py)
+- [`cribado_prediccion.py`](../code/resistencia19/cribado_prediccion.py)
+- [`datos_web.py`](../code/resistencia19/datos_web.py)
+- [`descargar_mathys.py`](../code/resistencia19/descargar_mathys.py)
+- [`descomponer.py`](../code/resistencia19/descomponer.py)
+- [`descomposicion.py`](../code/resistencia19/descomposicion.py)
+- [`diez.py`](../code/resistencia19/diez.py)
+- [`diez_atac.py`](../code/resistencia19/diez_atac.py)
+- [`diez_bajar.py`](../code/resistencia19/diez_bajar.py)
+- [`diez_extraer.py`](../code/resistencia19/diez_extraer.py)
+- [`diez_pares.py`](../code/resistencia19/diez_pares.py)
+- [`diez_receptores.py`](../code/resistencia19/diez_receptores.py)
+- [`diez_resumen.py`](../code/resistencia19/diez_resumen.py)
+- [`discordancia.py`](../code/resistencia19/discordancia.py)
+- [`enlazar.py`](../code/resistencia19/enlazar.py)
+- [`especificidad.py`](../code/resistencia19/especificidad.py)
+- [`estadistica.py`](../code/resistencia19/estadistica.py)
+- [`etiquetas.py`](../code/resistencia19/etiquetas.py)
+- [`etiquetas_extraer.py`](../code/resistencia19/etiquetas_extraer.py)
+- [`exportar.py`](../code/resistencia19/exportar.py)
+- [`externa.py`](../code/resistencia19/externa.py)
+- [`externos_tejido.py`](../code/resistencia19/externos_tejido.py)
+- [`extra_l4.py`](../code/resistencia19/extra_l4.py)
+- [`extraer.py`](../code/resistencia19/extraer.py)
+- [`extraer46.py`](../code/resistencia19/extraer46.py)
+- [`extraer_geo.py`](../code/resistencia19/extraer_geo.py)
+- [`filtros.py`](../code/resistencia19/filtros.py)
+- [`firma.py`](../code/resistencia19/firma.py)
+- [`formato.py`](../code/resistencia19/formato.py)
+- [`formatos2.py`](../code/resistencia19/formatos2.py)
+- [`fraccion_sinaptica.py`](../code/resistencia19/fraccion_sinaptica.py)
+- [`fragilidad.py`](../code/resistencia19/fragilidad.py)
+- [`identidad.py`](../code/resistencia19/identidad.py)
+- [`imagen_razon.py`](../code/resistencia19/imagen_razon.py)
+- [`indice_genes.py`](../code/resistencia19/indice_genes.py)
+- [`inspeccionar.py`](../code/resistencia19/inspeccionar.py)
+- [`integrar_tmp.py`](../code/resistencia19/integrar_tmp.py)
+- [`integridad46.py`](../code/resistencia19/integridad46.py)
+- [`inventario.py`](../code/resistencia19/inventario.py)
+- [`lamp5_modelo.py`](../code/resistencia19/lamp5_modelo.py)
+- [`lamp5_validar.py`](../code/resistencia19/lamp5_validar.py)
+- [`literatura.py`](../code/resistencia19/literatura.py)
+- [`local.py`](../code/resistencia19/local.py)
+- [`mapa.py`](../code/resistencia19/mapa.py)
+- [`mapa_auditar.py`](../code/resistencia19/mapa_auditar.py)
+- [`mapa_bloques.py`](../code/resistencia19/mapa_bloques.py)
+- [`mapa_celulas.py`](../code/resistencia19/mapa_celulas.py)
+- [`mapa_columnas.py`](../code/resistencia19/mapa_columnas.py)
+- [`mapa_crudo.py`](../code/resistencia19/mapa_crudo.py)
+- [`mapa_externo.py`](../code/resistencia19/mapa_externo.py)
+- [`mapa_fuente.py`](../code/resistencia19/mapa_fuente.py)
+- [`mapa_local.py`](../code/resistencia19/mapa_local.py)
+- [`mapa_segundo.py`](../code/resistencia19/mapa_segundo.py)
+- [`mapa_total.py`](../code/resistencia19/mapa_total.py)
+- [`marcador_tejido.py`](../code/resistencia19/marcador_tejido.py)
+- [`mathys_asignar.py`](../code/resistencia19/mathys_asignar.py)
+- [`mathys_clinica.py`](../code/resistencia19/mathys_clinica.py)
+- [`memoria_datos.py`](../code/resistencia19/memoria_datos.py)
+- [`memoria_externa.py`](../code/resistencia19/memoria_externa.py)
+- [`memoria_nptx2.py`](../code/resistencia19/memoria_nptx2.py)
+- [`meta_l4.py`](../code/resistencia19/meta_l4.py)
+- [`mezcla.py`](../code/resistencia19/mezcla.py)
+- [`modelo_atac.py`](../code/resistencia19/modelo_atac.py)
+- [`modelo_rna.py`](../code/resistencia19/modelo_rna.py)
+- [`mri_seleccion.py`](../code/resistencia19/mri_seleccion.py)
+- [`multi_contraste.py`](../code/resistencia19/multi_contraste.py)
+- [`multi_extraer.py`](../code/resistencia19/multi_extraer.py)
+- [`ocultos.py`](../code/resistencia19/ocultos.py)
+- [`pareja_proteinas.py`](../code/resistencia19/pareja_proteinas.py)
+- [`pareja_seattle.py`](../code/resistencia19/pareja_seattle.py)
+- [`patch_adquirir.py`](../code/resistencia19/patch_adquirir.py)
+- [`patch_electrica.py`](../code/resistencia19/patch_electrica.py)
+- [`patch_fondo.py`](../code/resistencia19/patch_fondo.py)
+- [`patch_fondo25.py`](../code/resistencia19/patch_fondo25.py)
+- [`patch_matriz.py`](../code/resistencia19/patch_matriz.py)
+- [`patch_mirar.py`](../code/resistencia19/patch_mirar.py)
+- [`patch_perfiles.py`](../code/resistencia19/patch_perfiles.py)
+- [`patch_predecir.py`](../code/resistencia19/patch_predecir.py)
+- [`peptidos.py`](../code/resistencia19/peptidos.py)
+- [`picos.py`](../code/resistencia19/picos.py)
+- [`pmc_abierto.py`](../code/resistencia19/pmc_abierto.py)
+- [`precision_modalidades.py`](../code/resistencia19/precision_modalidades.py)
+- [`precision_pareada.py`](../code/resistencia19/precision_pareada.py)
+- [`prediccion.py`](../code/resistencia19/prediccion.py)
+- [`programas.py`](../code/resistencia19/programas.py)
+- [`proteinas_datos.py`](../code/resistencia19/proteinas_datos.py)
+- [`proxy.py`](../code/resistencia19/proxy.py)
+- [`recursos.py`](../code/resistencia19/recursos.py)
+- [`regional_memoria.py`](../code/resistencia19/regional_memoria.py)
+- [`regiones.py`](../code/resistencia19/regiones.py)
+- [`repetir_sage.py`](../code/resistencia19/repetir_sage.py)
+- [`replicar.py`](../code/resistencia19/replicar.py)
+- [`reproducir_rosmap.py`](../code/resistencia19/reproducir_rosmap.py)
+- [`reproducir_temporal.py`](../code/resistencia19/reproducir_temporal.py)
+- [`reservas.py`](../code/resistencia19/reservas.py)
+- [`respuesta.py`](../code/resistencia19/respuesta.py)
+- [`riesgo.py`](../code/resistencia19/riesgo.py)
+- [`rosmap_control.py`](../code/resistencia19/rosmap_control.py)
+- [`rosmap_puente.py`](../code/resistencia19/rosmap_puente.py)
+- [`rosmap_sst.py`](../code/resistencia19/rosmap_sst.py)
+- [`secrecion.py`](../code/resistencia19/secrecion.py)
+- [`segunda_lectura.py`](../code/resistencia19/segunda_lectura.py)
+- [`seleccion_imagen.py`](../code/resistencia19/seleccion_imagen.py)
+- [`seleccion_sst.py`](../code/resistencia19/seleccion_sst.py)
+- [`sim_ia.py`](../code/resistencia19/sim_ia.py)
+- [`sinapsis_fuentes.py`](../code/resistencia19/sinapsis_fuentes.py)
+- [`sinaptica_contraste.py`](../code/resistencia19/sinaptica_contraste.py)
+- [`sinaptica_influencia.py`](../code/resistencia19/sinaptica_influencia.py)
+- [`solapamiento.py`](../code/resistencia19/solapamiento.py)
+- [`subsst_asignar.py`](../code/resistencia19/subsst_asignar.py)
+- [`subsst_extraer.py`](../code/resistencia19/subsst_extraer.py)
+- [`subsst_rosmap.py`](../code/resistencia19/subsst_rosmap.py)
+- [`tac1.py`](../code/resistencia19/tac1.py)
+- [`tejido.py`](../code/resistencia19/tejido.py)
+- [`tejido_datos.py`](../code/resistencia19/tejido_datos.py)
+- [`tiempo.py`](../code/resistencia19/tiempo.py)
+- [`traslado.py`](../code/resistencia19/traslado.py)
+- [`trayectoria_modelo.py`](../code/resistencia19/trayectoria_modelo.py)
+- [`trayectoria_proteica.py`](../code/resistencia19/trayectoria_proteica.py)
+- [`verificar_chicago.py`](../code/resistencia19/verificar_chicago.py)
+- [`verificar_quinn.py`](../code/resistencia19/verificar_quinn.py)
+- [`verificar_sinapsis.py`](../code/resistencia19/verificar_sinapsis.py)
+- [`verificar_tablas.py`](../code/resistencia19/verificar_tablas.py)
+- [`vgf_crudo.py`](../code/resistencia19/vgf_crudo.py)
+- [`vgf_electrica.py`](../code/resistencia19/vgf_electrica.py)
+- [`vgf_estado.py`](../code/resistencia19/vgf_estado.py)
+- [`vgf_fina.py`](../code/resistencia19/vgf_fina.py)
+- [`vgf_fuentes.py`](../code/resistencia19/vgf_fuentes.py)
+- [`vgf_fuentes2.py`](../code/resistencia19/vgf_fuentes2.py)
+- [`vgf_gwas.py`](../code/resistencia19/vgf_gwas.py)
+- [`vgf_humano.py`](../code/resistencia19/vgf_humano.py)
+- [`vgf_lotes.py`](../code/resistencia19/vgf_lotes.py)
+- [`vgf_mirar.py`](../code/resistencia19/vgf_mirar.py)
+- [`vgf_nucleos.py`](../code/resistencia19/vgf_nucleos.py)
+- [`vgf_ucsd.py`](../code/resistencia19/vgf_ucsd.py)
+- [`vgf_validar.py`](../code/resistencia19/vgf_validar.py)
+- [`visium.py`](../code/resistencia19/visium.py)
+- [`volumen.py`](../code/resistencia19/volumen.py)
+- [`xy_contrastes.py`](../code/resistencia19/xy_contrastes.py)
+- [`xy_geometria.py`](../code/resistencia19/xy_geometria.py)
+- [`xy_repeticion.py`](../code/resistencia19/xy_repeticion.py)

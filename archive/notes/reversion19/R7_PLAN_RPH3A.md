@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Qué nos permite decir el experimento sobre RPH3A
+
+Conocemos las medias y medianas de la figura 3 y las cuatro tandas identificadas en J y K del conjunto abierto [DataverseNL](https://doi.org/10.34894/CHFSZX). El resumen del trabajo es compatible con un aumento de fusiones al faltar RPH3A en hipocampo de ratón. H y K usan escalas distintas. Se ha comprobado que son eventos divididos por los gránulos que quedan, en tanto por uno y por cien, respectivamente. Cruzar las observaciones solo si los conteos lo permiten. Contrastar la magnitud habitual y su sensibilidad al lote y a las células extremas, sin extrapolar a una reducción parcial en humanos. No convertir datos de fluorescencia normalizada en contenido liberado de SST o VGF.
+
+Examinar la fracción del total de eventos que sucede durante la segunda serie en las figuras S2A y S2B, con suma exactamente verificada frente a la figura 3G en cada columna. Si se observa aumento inicial y menos relevo posterior sería otro mecanismo posible. Repetir con cociente agregado y comparaciones robustas. Conservar ceros, ties y la unidad de análisis. Verificar las medidas de longitud y densidad de la figura 5. Tratar las inferencias por célula como diagnósticos descriptivos. Si no está la tanda en el archivo, no suponer que la posición la codifica.

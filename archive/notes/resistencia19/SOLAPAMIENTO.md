@@ -1,0 +1,12 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Comparar personas con lesiones realmente parecidas
+
+El contraste inicial de Chicago emparejó sin reemplazo los 25 pares minimizando la suma de distancias. Advertimos que incluso con el corte de 0,20, quienes conservaban la cognición tenían menos ovillos en 9 de 10 parejas. Conocemos todos los resultados de S2 hasta REPETICION.md. Estas pruebas posteriores son descriptivas. No se asigna un tratamiento ni se mide un efecto causal.
+
+Antes de calcular los resultados siguientes fijamos dos sensibilidades.
+
+1. Elegir las parejas desde cero y sin ver el valor de los péptidos. Exigir que la diferencia en cada una de las medidas de amiloide y ovillos sea como máximo 0,10, 0,25 o 0,50 de la desviación estándar combinada de los dos grupos. Maximizar primero las parejas admisibles sin repetir individuos, luego minimizar la suma de distancias euclídeas en esas unidades. Informar el desequilibrio residual y mostrar el contraste solo si hay al menos seis parejas. Los intervalos de las diferencias remuestrean parejas ya formadas, sin contabilizar la incertidumbre de la asignación.
+2. Como comparación principal de esta extensión usar pesos de solapamiento derivados de una regresión logística sin penalizar de la pertenencia al grupo con cognición conservada en función de las dos lesiones continuas. Repetir añadiendo cuadrados e interacción, o edad, sexo, educación, intervalo post mortem y cohorte, y como sensibilidad añadir lote a esta última. Evaluar el tamaño efectivo por grupo, el peso individual máximo, la diferencia de medias ponderadas de las lesiones y la estabilidad al remuestrear las 25 personas de cada grupo por separado 4.999 veces, reestimando el modelo cada vez. Si el ajuste no converge o colapsa el solapamiento, contabilizarlo y no dar por hecho que la muestra está equilibrada. No presentar intervalo con menos de 80 % de ajustes válidos o tamaño efectivo de grupo menor que seis. 
+
+Mantener como señal principal el promedio normalizado de los índices VGF y SST-14 del análisis previo. Mostrar por separado VGF, SST-14, NAPP-19, el índice sináptico y las otras cuatro graninas. No hay un conjunto de validación virgen y no se seleccionará el umbral por el resultado. Una coincidencia de medias en patología medida no garantiza igualdad de distribuciones, reserva previa, otras patologías o calidad del tejido.

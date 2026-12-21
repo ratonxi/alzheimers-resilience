@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Revisión por la corrección del Allen Institute del 25 de junio
+
+Se ha comprobado el aviso enlazado desde la página de SEA-AD, relativo al vínculo entre archivos y muestras en Sage. De las 42 correcciones se hallaron 16 claves en los archivos de trabajo. En siete claves de la técnica 10xATAC_v1.1 en V1C, en el archivo de la subclase Sst de varias regiones, aparece la combinación anterior en las 1.152 filas correspondientes. Los ocho nombres localizados en el índice de ARN y la muestra MTG de ATAC coinciden con la combinación corregida. Los análisis de memoria en MTG y de MERFISH no usan esas siete asignaciones.
+
+Conservamos todos los originales. El aviso afecta al repositorio de Sage y no permite identificar por sí solo si en un archivo procesado distinto se debe cambiar la muestra o el participante. La estimación de referencia de los tres cuadros afectados se volverá a calcular excluyendo esas siete bibliotecas por nombre de muestra exacto antes de agregar. Se repetirá con la asignación del documento para medir la sensibilidad y se conservarán las cifras que salían con el archivo sin filtrar. Se verificará la correspondencia previa o ya corregida y la exclusión restringida al ensayo y región apropiados. En caso de colisión, reagrupar las contribuciones de la misma persona y región antes de aplicar el umbral de veinte. Comprobar que los coeficientes sin V1C permanecen iguales. La corrección por familia puede cambiar aunque un coeficiente no cambie.
+
+Se conoce que en el archivo sin revisar, el contraste interno de tres regiones de ATAC separado tiene r de +0,330 con log tau local y de +0,350 con detección de SST. El estudio anterior sigue siendo exploratorio. Los resultados nuevos no se elegirán por magnitud ni por p.

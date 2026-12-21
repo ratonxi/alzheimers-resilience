@@ -1,0 +1,425 @@
+# Transcriptoma, anatomía y controles iniciales
+
+[Archivo completo](../README.md) · [Guía principal](../../README.es.md)
+
+Esta página agrupa planes, análisis y resultados por el nombre de la serie. Las fechas y el alcance de cada prueba están en los documentos originales. Un plan puede estar pendiente, haberse corregido o haber dado un resultado negativo.
+
+## Planes, revisiones y resultados
+
+- [`ACLARACION_01.md`](../notes/reversion19/ACLARACION_01.md) · Comprobación de las columnas de la hoja de corrientes
+- [`ACLARACION_02.md`](../notes/reversion19/ACLARACION_02.md) · Suspensión del enlace de proteína y corriente por caso
+- [`ACLARACION_03.md`](../notes/reversion19/ACLARACION_03.md) · Corrección de catálogo
+- [`ACLARACION_04.md`](../notes/reversion19/ACLARACION_04.md) · Auditoría de multiplicidad del contraste eléctrico
+- [`ACLARACION_05.md`](../notes/reversion19/ACLARACION_05.md) · Autoría de los resultados de Washington
+- [`ANGULAR_AUSENCIAS.md`](../notes/reversion19/ANGULAR_AUSENCIAS.md) · Ajuste de otras lesiones por separado en la señal angular
+- [`ANTES.md`](../notes/reversion19/ANTES.md) · Reversibilidad neuronal. Reglas de interpretación y primer contraste en humanos
+- [`ARN_CONJUNTO.md`](../notes/reversion19/ARN_CONJUNTO.md) · ¿Hay una señal compartida que se pierda al examinar genes aislados?
+- [`ARN_PARES.md`](../notes/reversion19/ARN_PARES.md) · Contraste de localización en datos cuantitativos
+- [`ARN_SINAPSIS.md`](../notes/reversion19/ARN_SINAPSIS.md) · Cuando el núcleo y la sinapsis podrían contar historias diferentes
+- [`ATLAS_LEEME.md`](../notes/reversion19/ATLAS_LEEME.md) · Atlas de proteínas, comparación clínica y vesículas
+- [`ATP_RECUPERAR.md`](../notes/reversion19/ATP_RECUPERAR.md) · ¿Se sostiene el complejo V al comparar las otras partes de la fosforilación oxidativa?
+- [`BOSTON_01.md`](../notes/reversion19/BOSTON_01.md) · Contraste externo de MPC2 en LAMP5 y de las señales sinápticas del temporal inferior
+- [`BOSTON_CONTROL.md`](../notes/reversion19/BOSTON_CONTROL.md) · Integridad del emparejamiento interno del depósito Zenodo 13222113
+- [`BOSTON_DIAGNOSTICO.md`](../notes/reversion19/BOSTON_DIAGNOSTICO.md) · Por qué son negativas las ocho concordancias de ARN
+- [`BOSTON_GENOMA.md`](../notes/reversion19/BOSTON_GENOMA.md) · Concordancia del transcriptoma neuronal del temporal inferior
+- [`CHICAGO_LEEME.md`](../notes/reversion19/CHICAGO_LEEME.md) · Contrastes clínicos del giro angular con los datos públicos
+- [`CHICAGO_LOCAL.md`](../notes/reversion19/CHICAGO_LOCAL.md) · ¿Se separa la neuritina de la carga proteica local?
+- [`CHICAGO_NRN_LOTE.md`](../notes/reversion19/CHICAGO_NRN_LOTE.md) · Ajuste y auditoría de la serie frontal y temporal
+- [`CHICAGO_QC.md`](../notes/reversion19/CHICAGO_QC.md) · Pausa interpretativa de PXD040224
+- [`CHICAGO_QC_2.md`](../notes/reversion19/CHICAGO_QC_2.md) · Corrección sobre las etiquetas de Chicago y comprobaciones de identidad del ensayo
+- [`CHICAGO_QC_3.md`](../notes/reversion19/CHICAGO_QC_3.md) · Diferenciar los dos mapas que figuran por escrito en el depósito
+- [`CHICAGO_QC_4.md`](../notes/reversion19/CHICAGO_QC_4.md) · Contraste con resultados retenidos del artículo
+- [`CHICAGO_SNAP.md`](../notes/reversion19/CHICAGO_SNAP.md) · Contraste clínico de SNAP25 y CD47. Qué tendría que sobrevivir la señal
+- [`CT_CRUZADO.md`](../notes/reversion19/CT_CRUZADO.md) · Cuando la misma muestra aparece en el daño y en la respuesta posterior
+- [`CT_DOS_REFERENCIAS.md`](../notes/reversion19/CT_DOS_REFERENCIAS.md) · Cuando se cierra una diferencia al cambiar el comparador
+- [`CT_LEEME.md`](../notes/reversion19/CT_LEEME.md) · Reproducción del análisis de CT1812
+- [`CT_PERFILES.md`](../notes/reversion19/CT_PERFILES.md) · Qué patrón, en qué grupo y con qué referencia
+- [`CV_DESMONTA.md`](../notes/reversion19/CV_DESMONTA.md) · Contraste relativo I–IV / V · alternativas a una explicación biológica específica
+- [`CV_EXTERNAS.md`](../notes/reversion19/CV_EXTERNAS.md) · Diferencia entre cadena respiratoria y ATP sintasa · análisis adicional, exploratorio
+- [`CV_SINAPSIS.md`](../notes/reversion19/CV_SINAPSIS.md) · Diferencias en fracción enriquecida en sinapsis del giro angular
+- [`DBT_NEURONA.md`](../notes/reversion19/DBT_NEURONA.md) · Diferencia frontal de DBT y PAFAH1B3 con y sin ovillos
+- [`DBT_TECNICA46.md`](../notes/reversion19/DBT_TECNICA46.md) · Separar la lectura de la señal en GSE263468
+- [`DEEP_LESIONES.md`](../notes/reversion19/DEEP_LESIONES.md) · Proteínas en BA9 por encima de la señal de APP
+- [`DISPERSION.md`](../notes/reversion19/DISPERSION.md) · ¿Se reconoce el grupo sin conocer el nombre de una sola proteína?
+- [`DOS_LADOS.md`](../notes/reversion19/DOS_LADOS.md) · Contraste de dos lados en tejido y proteína
+- [`DOS_MAPAS.md`](../notes/reversion19/DOS_MAPAS.md) · Concordancia cuantitativa entre dos estudios con placas
+- [`DOS_NIVELES.md`](../notes/reversion19/DOS_NIVELES.md) · Proteína y ARN en las mismas personas
+- [`EDIMBURGO.md`](../notes/reversion19/EDIMBURGO.md) · Geometría de sinapsis de la corteza temporal BA20/21
+- [`EDIMBURGO_LADOS.md`](../notes/reversion19/EDIMBURGO_LADOS.md) · Contraste exploratorio de los dos lados de la pareja
+- [`EEF_PRIMERO.md`](../notes/reversion19/EEF_PRIMERO.md) · Selección de una proteína que une la dinámica de espinas y la traducción
+- [`EEF_REPARTO.md`](../notes/reversion19/EEF_REPARTO.md) · Proteína en fracción sináptica e insoluble y posibilidad de fosforilación
+- [`EEF_REPARTO_2.md`](../notes/reversion19/EEF_REPARTO_2.md) · Ajuste de escala antes del barrido de las fracciones
+- [`EEF_TECNICA.md`](../notes/reversion19/EEF_TECNICA.md) · Por qué el ARN de EEF1A2 apunta en direcciones distintas en los dos temporales inferiores
+- [`ELM_CONTRASTE.md`](../notes/reversion19/ELM_CONTRASTE.md) · Perfil de localización, direcciones replicadas y rescate funcional
+- [`ELM_MEMBRANA.md`](../notes/reversion19/ELM_MEMBRANA.md) · ¿Se separa la membrana interna o se recuperan más proteínas de membrana?
+- [`ELM_TRANSPORTE.md`](../notes/reversion19/ELM_TRANSPORTE.md) · Qué parte de la señal de mitocondria podría ser específica
+- [`ESPINAS_EMORY.md`](../notes/reversion19/ESPINAS_EMORY.md) · ¿La asociación de la neuritina con el diagnóstico se explica solo por conservar más espinas?
+- [`EXTERNA_PLACA.md`](../notes/reversion19/EXTERNA_PLACA.md) · Repetición espacial en otras formas de enfermedad y bancos
+- [`FIGURA_NR.md`](../notes/reversion19/FIGURA_NR.md) · Verificación independiente de los rangos con las gráficas publicadas
+- [`FLIPASAS.md`](../notes/reversion19/FLIPASAS.md) · ¿Cambian juntas las dos subunidades de una flipasa?
+- [`GRAN_LEEME.md`](../notes/reversion19/GRAN_LEEME.md) · Revisión de graninas y señales sinápticas · 20 de diciembre de 2026
+- [`GSE_NEURONA.md`](../notes/reversion19/GSE_NEURONA.md) · NRN1 y EEF1A2 en GSE12685
+- [`GSH_BALTIMORE.md`](../notes/reversion19/GSH_BALTIMORE.md) · Glutatión en tres zonas humanas de Baltimore
+- [`GSH_SEATTLE.md`](../notes/reversion19/GSH_SEATTLE.md) · Glutatión y respuesta al estrés en tejido humano
+- [`HURST_AUSENTES.md`](../notes/reversion19/HURST_AUSENTES.md) · Proteínas ausentes de la tabla de 286 mediciones de Hurst
+- [`INTERNEURONAS_IT.md`](../notes/reversion19/INTERNEURONAS_IT.md) · ¿Se concentra de verdad en las interneuronas del temporal inferior?
+- [`ITG_EXIGENCIA.md`](../notes/reversion19/ITG_EXIGENCIA.md) · Dónde ocurre la diferencia
+- [`ITG_PLACA.md`](../notes/reversion19/ITG_PLACA.md) · Proteínas en la placa y en el tejido vecino de la corteza temporal inferior
+- [`KING_ANT.md`](../notes/reversion19/KING_ANT.md) · Edimburgo. Organización condicional y función a lo largo de la vida
+- [`KING_CALIDAD.md`](../notes/reversion19/KING_CALIDAD.md) · Comprobación técnica antes de unir microscopía y pruebas cognitivas
+- [`KING_COBERTURA.md`](../notes/reversion19/KING_COBERTURA.md) · Aclaración de la cobertura regional antes de probar cognición
+- [`LARGA_MUESTRA.md`](../notes/reversion19/LARGA_MUESTRA.md) · Diferencia entre el tamaño publicado y el que reproduce los valores p
+- [`LIMITES_EMORY.md`](../notes/reversion19/LIMITES_EMORY.md) · Qué permite inferir la tabla de correlaciones y qué queda abierto
+- [`LIMITE_TAU_EMORY.md`](../notes/reversion19/LIMITE_TAU_EMORY.md) · Ampliación matemática por lesiones frontales
+- [`LONGITUD_IT.md`](../notes/reversion19/LONGITUD_IT.md) · Efecto global de la longitud del gen
+- [`MANDAL_EXTENSION.md`](../notes/reversion19/MANDAL_EXTENSION.md) · Reproducción del análisis mitocondrial BA9 y extensión a las accesiones excluidas por la comparación de símbolos
+- [`MAP1B_ESPACIO.md`](../notes/reversion19/MAP1B_ESPACIO.md) · MAP1B en el cuerpo neuronal, el neuropilo y el tejido humano
+- [`MEMBRANA_49.md`](../notes/reversion19/MEMBRANA_49.md) · Proteoma espacial de otra placa, cuadrícula de 7 por 7
+- [`MEMBRANA_MEZCLA.md`](../notes/reversion19/MEMBRANA_MEZCLA.md) · ¿Cabe el contraste en una mera mezcla de células?
+- [`MEMBRANA_PLACA.md`](../notes/reversion19/MEMBRANA_PLACA.md) · Diferencia entre membrana y matriz dentro de cada recorte
+- [`MEMBRANA_PREDICCION.md`](../notes/reversion19/MEMBRANA_PREDICCION.md) · Contraste observado y predicho por la composición de una zona
+- [`MEMBRANA_XIONG.md`](../notes/reversion19/MEMBRANA_XIONG.md) · Comprobación en tejido congelado recogido por otro grupo
+- [`MIBI_ESPACIO.md`](../notes/reversion19/MIBI_ESPACIO.md) · Comprobar la escala espacial del enriquecimiento CD47 y PHF1
+- [`MITO_COGNICION.md`](../notes/reversion19/MITO_COGNICION.md) · Proteínas mitocondriales y conservación clínica bajo lesión
+- [`MITO_PUENTE.md`](../notes/reversion19/MITO_PUENTE.md) · De anotaciones a indicios biológicos
+- [`ML_ANTES.md`](../notes/reversion19/ML_ANTES.md) · ¿Se sostiene la capacidad de clasificar AD frente a AsymAD fuera de la selección de proteínas?
+- [`ML_CINCO.md`](../notes/reversion19/ML_CINCO.md) · Proteínas estables una vez repetida la selección
+- [`ML_NULO.md`](../notes/reversion19/ML_NULO.md) · Control negativo de la selección supervisada de proteínas
+- [`ML_REPETICION.md`](../notes/reversion19/ML_REPETICION.md) · Repetición con particiones nuevas tras las diez de la semilla 42
+- [`MORGAN_CRUCE.md`](../notes/reversion19/MORGAN_CRUCE.md) · Qué cambia al corregir una de las seis comparaciones
+- [`MOTORES.md`](../notes/reversion19/MOTORES.md) · Huella de tau en proteínas de la vecindad de PSD95
+- [`MPC_PROTEINA.md`](../notes/reversion19/MPC_PROTEINA.md) · Proteína del transportador de piruvato
+- [`NOCT_COTAS.md`](../notes/reversion19/NOCT_COTAS.md) · Qué puede deducirse de los cocientes de Nocturnin
+- [`NOCT_GLOBAL.md`](../notes/reversion19/NOCT_GLOBAL.md) · Trayectoria del metaboloma, 20 de diciembre
+- [`NOCT_MACRO.md`](../notes/reversion19/NOCT_MACRO.md) · ¿Qué aporta comparar NOCT con MACROD1?
+- [`NOCT_REPARTO.md`](../notes/reversion19/NOCT_REPARTO.md) · Reparto de NAD(H) y NADP(H). La dirección de una asociación no determina la intervención
+- [`NOTA_ARN.md`](../notes/reversion19/NOTA_ARN.md) · El ARN que llega a la sinapsis
+- [`NOTA_BOSTON.md`](../notes/reversion19/NOTA_BOSTON.md) · Dos comprobaciones del depósito de expresión neuronal de Massachusetts
+- [`NOTA_CA1.md`](../notes/reversion19/NOTA_CA1.md) · Cuando una neurona parece reaparecer
+- [`NOTA_CALCIO.md`](../notes/reversion19/NOTA_CALCIO.md) · Cuando un circuito recupera señal, ¿qué ha vuelto a funcionar?
+- [`NOTA_ELM.md`](../notes/reversion19/NOTA_ELM.md) · Proteínas en terminaciones nerviosas y material insoluble
+- [`NOTA_GVD.md`](../notes/reversion19/NOTA_GVD.md) · Qué sigue distinguiendo a las neuronas del hipocampo cuando desconocemos las parejas
+- [`NOTA_HUECOS.md`](../notes/reversion19/NOTA_HUECOS.md) · Cuando el nombre de una proteína cambia, puede desaparecer una familia entera del reanálisis
+- [`NOTA_MITO.md`](../notes/reversion19/NOTA_MITO.md) · El mismo problema de nombres limita dos análisis de la resiliencia al alzhéimer
+- [`NOTA_ML.md`](../notes/reversion19/NOTA_ML.md) · Qué proteínas siguen apareciendo cuando la selección se hace sin ver las personas de prueba
+- [`NOTA_NDUFS8.md`](../notes/reversion19/NOTA_NDUFS8.md) · ¿Qué diferencias entre personas resisten al cambiar la cantidad de placa de la muestra?
+- [`NOTA_NOCT_ANALISIS.md`](../notes/reversion19/NOTA_NOCT_ANALISIS.md) · Glutatión, reserva y actividad metabólica
+- [`NOTA_NRN.md`](../notes/reversion19/NOTA_NRN.md) · ¿Se reconoce la respuesta a la neuritina en los cerebros que conservan mejor función?
+- [`NOTA_PXD040224.md`](../notes/reversion19/NOTA_PXD040224.md) · Qué campo de PXD040224 reproduce los contrastes publicados
+- [`NOTA_S1.md`](../notes/reversion19/NOTA_S1.md) · El sentido de los cambios en la tabla S1
+- [`NOTA_S10.md`](../notes/reversion19/NOTA_S10.md) · Cuando el número de muestras cambia la interpretación de una correlación
+- [`NOTA_TRAYECTORIA.md`](../notes/reversion19/NOTA_TRAYECTORIA.md) · ¿Qué se puede probar sobre dos proteínas cuando solo se publican sus regresiones individuales?
+- [`NOTA_VGF_ESPACIO.md`](../notes/reversion19/NOTA_VGF_ESPACIO.md) · ¿Cuánto del contraste de VGF podría proceder de medir más placa?
+- [`NPTXR_ESPACIO.md`](../notes/reversion19/NPTXR_ESPACIO.md) · ¿Se separa la señal de los terminales y de una redistribución espacial?
+- [`ORDEN.md`](../notes/reversion19/ORDEN.md) · Un contraste que no usa la magnitud de las intensidades
+- [`ORDEN_2.md`](../notes/reversion19/ORDEN_2.md) · Exigencia de estabilidad con el orden entre personas
+- [`PAAS.md`](../notes/reversion19/PAAS.md) · Proteínas cercanas a hinchazones de axones en relación con el curso cognitivo
+- [`PAFAH_COCIENTE.md`](../notes/reversion19/PAFAH_COCIENTE.md) · ¿Cuánto explica la proteína que se repite al exigir concordancia entre bancos?
+- [`PAFAH_PLACAS.md`](../notes/reversion19/PAFAH_PLACAS.md) · Contraste de PAFAH1B3 y TRAPPC3 en recortes
+- [`PARES_COMPLETOS.md`](../notes/reversion19/PARES_COMPLETOS.md) · Todos los pares de señales de proteína sin escoger VGF como numerador
+- [`PARES_LEEME.md`](../notes/reversion19/PARES_LEEME.md) · Qué se reproduce al comparar los genes por parejas cerca de los ovillos
+- [`PARES_PERMUTA.md`](../notes/reversion19/PARES_PERMUTA.md) · Calibración condicional tras inspeccionar los máximos
+- [`PERFIL_TEJIDO.md`](../notes/reversion19/PERFIL_TEJIDO.md) · Contraste del perfil de integración de membrana en el tejido y la clínica
+- [`RAZON_FILTROS.md`](../notes/reversion19/RAZON_FILTROS.md) · Cruzar los mapas, trayectorias y especificidad de composición
+- [`REPLICA_CALIDAD.md`](../notes/reversion19/REPLICA_CALIDAD.md) · Separación de mezcla, cambio intracelular y calidad
+- [`REPLICA_MYO5B.md`](../notes/reversion19/REPLICA_MYO5B.md) · MYO5B frente a NeuN y programas locales en Seattle
+- [`REPLICA_NRN_HUMANOS.md`](../notes/reversion19/REPLICA_NRN_HUMANOS.md) · Contraste externo al hallazgo de Washington con péptidos y regiones
+- [`SEATTLE_BALANCE.md`](../notes/reversion19/SEATTLE_BALANCE.md) · Proteínas con comportamiento repetido y señal celular en Seattle
+- [`SEATTLE_NR.md`](../notes/reversion19/SEATTLE_NR.md) · ¿Se ve la misma asociación en el ARN de un tipo de neurona definido?
+- [`SEATTLE_NR_2.md`](../notes/reversion19/SEATTLE_NR_2.md) · Ajuste de volumen para ITG y corrección de límites
+- [`SEATTLE_TAU.md`](../notes/reversion19/SEATTLE_TAU.md) · De la exposición a tau a la memoria en Seattle
+- [`SEA_MITO_REGION.md`](../notes/reversion19/SEA_MITO_REGION.md) · Localidad de la relación entre tau y el ARN nuclear
+- [`SEA_MITO_RES.md`](../notes/reversion19/SEA_MITO_RES.md) · Proteínas relacionadas con la cognición y ARN nuclear en SEA-AD
+- [`SEA_MIX.md`](../notes/reversion19/SEA_MIX.md) · Ajuste de composición y profundidad en SEA-AD
+- [`SEA_TRASLADO.md`](../notes/reversion19/SEA_TRASLADO.md) · Del contraste proteico a las clases de células
+- [`TEJIDO_VIVO.md`](../notes/reversion19/TEJIDO_VIVO.md) · Distribución y cantidad de proteína en tejido humano vivo
+- [`TRANSFERENCIA_SINAPSIS.md`](../notes/reversion19/TRANSFERENCIA_SINAPSIS.md) · ¿Se repite el patrón después de quitar la neuritina?
+- [`TRES_TIEMPOS.md`](../notes/reversion19/TRES_TIEMPOS.md) · De una instantánea a tres medidas de actividad por neurona
+- [`TRES_TIEMPOS_QC.md`](../notes/reversion19/TRES_TIEMPOS_QC.md) · Control de recuentos antes de los cruces
+- [`TRES_Y_SIETE.md`](../notes/reversion19/TRES_Y_SIETE.md) · Diez Sst vulnerables de la publicación, dos preguntas distintas
+- [`UW_N2.md`](../notes/reversion19/UW_N2.md) · ¿Es real la diferencia entre fragmentos de una misma proteína?
+- [`UW_PEPTIDOS_NR.md`](../notes/reversion19/UW_PEPTIDOS_NR.md) · Revisión de neuritina por segmentos y por lesión local
+- [`UW_PROTEOMA.md`](../notes/reversion19/UW_PROTEOMA.md) · Washington. Búsqueda sin lista cerrada y localización de la señal
+- [`VENTANA.md`](../notes/reversion19/VENTANA.md) · Qué permiten inferir tres minutos de registro
+- [`VESICULAS_LEEME.md`](../notes/reversion19/VESICULAS_LEEME.md) · Revisión de V-ATPasa · 20 de diciembre de 2026
+- [`WASHINGTON_CALIDAD.md`](../notes/reversion19/WASHINGTON_CALIDAD.md) · Regla de soporte antes de los contrastes de Washington
+- [`WASHINGTON_SNAP.md`](../notes/reversion19/WASHINGTON_SNAP.md) · Washington. Comprobación externa en proteínas de cuatro regiones
+- [`XENIUM_A.md`](../notes/reversion19/XENIUM_A.md) · Contraste espacial dentro del giro temporal inferior
+
+## Código de investigación
+
+- [`angular_ausentes.py`](../code/reversion19/angular_ausentes.py)
+- [`arn_cotejo.py`](../code/reversion19/arn_cotejo.py)
+- [`arn_enlace.py`](../code/reversion19/arn_enlace.py)
+- [`arn_firma.py`](../code/reversion19/arn_firma.py)
+- [`arn_global.py`](../code/reversion19/arn_global.py)
+- [`arn_neuronas.py`](../code/reversion19/arn_neuronas.py)
+- [`arn_versiones.py`](../code/reversion19/arn_versiones.py)
+- [`auditar_S1.py`](../code/reversion19/auditar_S1.py)
+- [`auditar_S10.py`](../code/reversion19/auditar_S10.py)
+- [`auditar_arn.py`](../code/reversion19/auditar_arn.py)
+- [`auditar_atlas.py`](../code/reversion19/auditar_atlas.py)
+- [`auditar_blsa.py`](../code/reversion19/auditar_blsa.py)
+- [`auditar_boston.py`](../code/reversion19/auditar_boston.py)
+- [`auditar_calcio.py`](../code/reversion19/auditar_calcio.py)
+- [`auditar_comparacion.py`](../code/reversion19/auditar_comparacion.py)
+- [`auditar_contexto.py`](../code/reversion19/auditar_contexto.py)
+- [`auditar_cruce.py`](../code/reversion19/auditar_cruce.py)
+- [`auditar_ct.py`](../code/reversion19/auditar_ct.py)
+- [`auditar_ct_modelos.py`](../code/reversion19/auditar_ct_modelos.py)
+- [`auditar_elm_perfil.py`](../code/reversion19/auditar_elm_perfil.py)
+- [`auditar_elmkvist.py`](../code/reversion19/auditar_elmkvist.py)
+- [`auditar_glun.py`](../code/reversion19/auditar_glun.py)
+- [`auditar_graninas.py`](../code/reversion19/auditar_graninas.py)
+- [`auditar_graninas_fuentes.py`](../code/reversion19/auditar_graninas_fuentes.py)
+- [`auditar_gvd.py`](../code/reversion19/auditar_gvd.py)
+- [`auditar_huecos.py`](../code/reversion19/auditar_huecos.py)
+- [`auditar_itg_compara.py`](../code/reversion19/auditar_itg_compara.py)
+- [`auditar_itg_vgf.py`](../code/reversion19/auditar_itg_vgf.py)
+- [`auditar_lotes.py`](../code/reversion19/auditar_lotes.py)
+- [`auditar_mapas.py`](../code/reversion19/auditar_mapas.py)
+- [`auditar_mito.py`](../code/reversion19/auditar_mito.py)
+- [`auditar_ml.py`](../code/reversion19/auditar_ml.py)
+- [`auditar_nerve.py`](../code/reversion19/auditar_nerve.py)
+- [`auditar_nulo.py`](../code/reversion19/auditar_nulo.py)
+- [`auditar_oposicion.py`](../code/reversion19/auditar_oposicion.py)
+- [`auditar_ovillos.py`](../code/reversion19/auditar_ovillos.py)
+- [`auditar_pesos.py`](../code/reversion19/auditar_pesos.py)
+- [`auditar_pxd040224.py`](../code/reversion19/auditar_pxd040224.py)
+- [`auditar_razones.py`](../code/reversion19/auditar_razones.py)
+- [`auditar_red_r6.py`](../code/reversion19/auditar_red_r6.py)
+- [`auditar_repeticiones.py`](../code/reversion19/auditar_repeticiones.py)
+- [`auditar_selecciones.py`](../code/reversion19/auditar_selecciones.py)
+- [`auditar_tamano.py`](../code/reversion19/auditar_tamano.py)
+- [`auditar_tope.py`](../code/reversion19/auditar_tope.py)
+- [`auditar_uci.py`](../code/reversion19/auditar_uci.py)
+- [`auditar_versiones.py`](../code/reversion19/auditar_versiones.py)
+- [`auditar_vesiculas.py`](../code/reversion19/auditar_vesiculas.py)
+- [`auditar_vesiculas_extra.py`](../code/reversion19/auditar_vesiculas_extra.py)
+- [`base.py`](../code/reversion19/base.py)
+- [`boston_analizar.py`](../code/reversion19/boston_analizar.py)
+- [`boston_auditoria.py`](../code/reversion19/boston_auditoria.py)
+- [`boston_concordancia.py`](../code/reversion19/boston_concordancia.py)
+- [`boston_conteo.py`](../code/reversion19/boston_conteo.py)
+- [`boston_control.py`](../code/reversion19/boston_control.py)
+- [`boston_datos.py`](../code/reversion19/boston_datos.py)
+- [`boston_deteccion.py`](../code/reversion19/boston_deteccion.py)
+- [`boston_diagnostico.py`](../code/reversion19/boston_diagnostico.py)
+- [`boston_sens.py`](../code/reversion19/boston_sens.py)
+- [`boston_tablas.py`](../code/reversion19/boston_tablas.py)
+- [`calcio.py`](../code/reversion19/calcio.py)
+- [`calcio_aditivo.py`](../code/reversion19/calcio_aditivo.py)
+- [`calcio_control.py`](../code/reversion19/calcio_control.py)
+- [`calcio_ventana.py`](../code/reversion19/calcio_ventana.py)
+- [`china.py`](../code/reversion19/china.py)
+- [`ck_cotas.py`](../code/reversion19/ck_cotas.py)
+- [`ck_cruces.py`](../code/reversion19/ck_cruces.py)
+- [`ck_diseno.py`](../code/reversion19/ck_diseno.py)
+- [`ck_funcion.py`](../code/reversion19/ck_funcion.py)
+- [`ck_regiones.py`](../code/reversion19/ck_regiones.py)
+- [`ck_secundarias.py`](../code/reversion19/ck_secundarias.py)
+- [`ck_trazas.py`](../code/reversion19/ck_trazas.py)
+- [`cognicion_larga.py`](../code/reversion19/cognicion_larga.py)
+- [`comparar_pares.py`](../code/reversion19/comparar_pares.py)
+- [`contraste_receptores.py`](../code/reversion19/contraste_receptores.py)
+- [`cota_mezcla.py`](../code/reversion19/cota_mezcla.py)
+- [`cotejar_cck.py`](../code/reversion19/cotejar_cck.py)
+- [`cotejar_chicago.py`](../code/reversion19/cotejar_chicago.py)
+- [`cotejar_ct.py`](../code/reversion19/cotejar_ct.py)
+- [`cotejar_vesiculas.py`](../code/reversion19/cotejar_vesiculas.py)
+- [`ct_exacto.py`](../code/reversion19/ct_exacto.py)
+- [`ct_interaccion.py`](../code/reversion19/ct_interaccion.py)
+- [`ct_perfiles.py`](../code/reversion19/ct_perfiles.py)
+- [`ct_primero.py`](../code/reversion19/ct_primero.py)
+- [`cv_tecnica.py`](../code/reversion19/cv_tecnica.py)
+- [`cv_tecnica_placa.py`](../code/reversion19/cv_tecnica_placa.py)
+- [`datos_prism.py`](../code/reversion19/datos_prism.py)
+- [`dbt_geo.py`](../code/reversion19/dbt_geo.py)
+- [`dbt_procesar46.py`](../code/reversion19/dbt_procesar46.py)
+- [`dbt_quimica.py`](../code/reversion19/dbt_quimica.py)
+- [`dbt_tecnica46.py`](../code/reversion19/dbt_tecnica46.py)
+- [`dbt_transferir.py`](../code/reversion19/dbt_transferir.py)
+- [`deep_lee.py`](../code/reversion19/deep_lee.py)
+- [`deep_lesion.py`](../code/reversion19/deep_lesion.py)
+- [`deep_model.py`](../code/reversion19/deep_model.py)
+- [`depositos.py`](../code/reversion19/depositos.py)
+- [`depositos_zenodo.py`](../code/reversion19/depositos_zenodo.py)
+- [`descarga.py`](../code/reversion19/descarga.py)
+- [`disp_transforma.py`](../code/reversion19/disp_transforma.py)
+- [`dispersion.py`](../code/reversion19/dispersion.py)
+- [`dos_mapas.py`](../code/reversion19/dos_mapas.py)
+- [`edimburgo.py`](../code/reversion19/edimburgo.py)
+- [`eef_extract.py`](../code/reversion19/eef_extract.py)
+- [`eef_fuente.py`](../code/reversion19/eef_fuente.py)
+- [`eef_humano.py`](../code/reversion19/eef_humano.py)
+- [`eef_isoformas.py`](../code/reversion19/eef_isoformas.py)
+- [`eef_tecnica.py`](../code/reversion19/eef_tecnica.py)
+- [`elm_mapas.py`](../code/reversion19/elm_mapas.py)
+- [`elm_membrana.py`](../code/reversion19/elm_membrana.py)
+- [`elm_perfiles.py`](../code/reversion19/elm_perfiles.py)
+- [`elm_transporte.py`](../code/reversion19/elm_transporte.py)
+- [`elmkvist.py`](../code/reversion19/elmkvist.py)
+- [`emory.py`](../code/reversion19/emory.py)
+- [`emory_figura.py`](../code/reversion19/emory_figura.py)
+- [`emory_rango.py`](../code/reversion19/emory_rango.py)
+- [`emory_tau.py`](../code/reversion19/emory_tau.py)
+- [`esfera_pares.py`](../code/reversion19/esfera_pares.py)
+- [`flipa_senal.py`](../code/reversion19/flipa_senal.py)
+- [`fosfo_fuentes.py`](../code/reversion19/fosfo_fuentes.py)
+- [`fuentes_extra.py`](../code/reversion19/fuentes_extra.py)
+- [`gabitto.py`](../code/reversion19/gabitto.py)
+- [`glu_extremos.py`](../code/reversion19/glu_extremos.py)
+- [`glu_pep.py`](../code/reversion19/glu_pep.py)
+- [`glu_seattle.py`](../code/reversion19/glu_seattle.py)
+- [`glun_tejido.py`](../code/reversion19/glun_tejido.py)
+- [`gran_web.py`](../code/reversion19/gran_web.py)
+- [`gsh_baltimore.py`](../code/reversion19/gsh_baltimore.py)
+- [`hurst.py`](../code/reversion19/hurst.py)
+- [`hurst_audit.py`](../code/reversion19/hurst_audit.py)
+- [`hurst_boot.py`](../code/reversion19/hurst_boot.py)
+- [`hurst_canal.py`](../code/reversion19/hurst_canal.py)
+- [`hurst_control_tubos.py`](../code/reversion19/hurst_control_tubos.py)
+- [`hurst_cruce.py`](../code/reversion19/hurst_cruce.py)
+- [`hurst_espejo.py`](../code/reversion19/hurst_espejo.py)
+- [`hurst_hgnc.py`](../code/reversion19/hurst_hgnc.py)
+- [`hurst_huecos.py`](../code/reversion19/hurst_huecos.py)
+- [`hurst_huecos_simbolos.py`](../code/reversion19/hurst_huecos_simbolos.py)
+- [`hurst_local.py`](../code/reversion19/hurst_local.py)
+- [`hurst_marcaje.py`](../code/reversion19/hurst_marcaje.py)
+- [`hurst_prueba.py`](../code/reversion19/hurst_prueba.py)
+- [`hurst_qc.py`](../code/reversion19/hurst_qc.py)
+- [`hurst_recuperar.py`](../code/reversion19/hurst_recuperar.py)
+- [`hurst_segmentos.py`](../code/reversion19/hurst_segmentos.py)
+- [`itg_datos.py`](../code/reversion19/itg_datos.py)
+- [`itg_fondo.py`](../code/reversion19/itg_fondo.py)
+- [`itg_local.py`](../code/reversion19/itg_local.py)
+- [`king_cognicion.py`](../code/reversion19/king_cognicion.py)
+- [`king_datos.py`](../code/reversion19/king_datos.py)
+- [`lados.py`](../code/reversion19/lados.py)
+- [`lados_chicago.py`](../code/reversion19/lados_chicago.py)
+- [`lados_interno.py`](../code/reversion19/lados_interno.py)
+- [`lados_pares.py`](../code/reversion19/lados_pares.py)
+- [`lector_pd.py`](../code/reversion19/lector_pd.py)
+- [`limites_uci.py`](../code/reversion19/limites_uci.py)
+- [`mandal_fuente.py`](../code/reversion19/mandal_fuente.py)
+- [`map1b_espacio.py`](../code/reversion19/map1b_espacio.py)
+- [`membrana_49.py`](../code/reversion19/membrana_49.py)
+- [`membrana_cotas_finas.py`](../code/reversion19/membrana_cotas_finas.py)
+- [`membrana_cultivos.py`](../code/reversion19/membrana_cultivos.py)
+- [`membrana_placa.py`](../code/reversion19/membrana_placa.py)
+- [`membrana_prediccion.py`](../code/reversion19/membrana_prediccion.py)
+- [`membrana_xiong.py`](../code/reversion19/membrana_xiong.py)
+- [`mibi_cluster.py`](../code/reversion19/mibi_cluster.py)
+- [`mibi_escala.py`](../code/reversion19/mibi_escala.py)
+- [`mibi_leer.py`](../code/reversion19/mibi_leer.py)
+- [`mito_cognicion.py`](../code/reversion19/mito_cognicion.py)
+- [`mito_complejos.py`](../code/reversion19/mito_complejos.py)
+- [`ml_cinco.py`](../code/reversion19/ml_cinco.py)
+- [`motor_wingo.py`](../code/reversion19/motor_wingo.py)
+- [`motores.py`](../code/reversion19/motores.py)
+- [`mpc_clase.py`](../code/reversion19/mpc_clase.py)
+- [`mpc_cota.py`](../code/reversion19/mpc_cota.py)
+- [`mpc_genoma.py`](../code/reversion19/mpc_genoma.py)
+- [`mpc_local.py`](../code/reversion19/mpc_local.py)
+- [`mpc_lotes.py`](../code/reversion19/mpc_lotes.py)
+- [`mpc_maxt.py`](../code/reversion19/mpc_maxt.py)
+- [`mpc_proteina.py`](../code/reversion19/mpc_proteina.py)
+- [`mpc_subtipo.py`](../code/reversion19/mpc_subtipo.py)
+- [`noct_especifica.py`](../code/reversion19/noct_especifica.py)
+- [`noct_global.py`](../code/reversion19/noct_global.py)
+- [`noct_marco.py`](../code/reversion19/noct_marco.py)
+- [`noct_medidas.py`](../code/reversion19/noct_medidas.py)
+- [`noct_metaboloma.py`](../code/reversion19/noct_metaboloma.py)
+- [`noct_panel.py`](../code/reversion19/noct_panel.py)
+- [`noct_predice.py`](../code/reversion19/noct_predice.py)
+- [`noct_sea_extrae.py`](../code/reversion19/noct_sea_extrae.py)
+- [`noct_seattle.py`](../code/reversion19/noct_seattle.py)
+- [`noct_tejido.py`](../code/reversion19/noct_tejido.py)
+- [`noct_unico.py`](../code/reversion19/noct_unico.py)
+- [`nptxr_datos.py`](../code/reversion19/nptxr_datos.py)
+- [`npx_limites.py`](../code/reversion19/npx_limites.py)
+- [`nrn_efecto.py`](../code/reversion19/nrn_efecto.py)
+- [`nrn_externas.py`](../code/reversion19/nrn_externas.py)
+- [`nrn_inverso.py`](../code/reversion19/nrn_inverso.py)
+- [`orden_dos.py`](../code/reversion19/orden_dos.py)
+- [`orden_exacto.py`](../code/reversion19/orden_exacto.py)
+- [`origenes.py`](../code/reversion19/origenes.py)
+- [`otra_placa.py`](../code/reversion19/otra_placa.py)
+- [`paas_cognicion.py`](../code/reversion19/paas_cognicion.py)
+- [`paas_datos.py`](../code/reversion19/paas_datos.py)
+- [`paired_published.py`](../code/reversion19/paired_published.py)
+- [`paneles_libres.py`](../code/reversion19/paneles_libres.py)
+- [`panorama.py`](../code/reversion19/panorama.py)
+- [`par_angular.py`](../code/reversion19/par_angular.py)
+- [`par_permutar.py`](../code/reversion19/par_permutar.py)
+- [`par_placas.py`](../code/reversion19/par_placas.py)
+- [`par_validar.py`](../code/reversion19/par_validar.py)
+- [`pares_arn.py`](../code/reversion19/pares_arn.py)
+- [`pares_exactos.py`](../code/reversion19/pares_exactos.py)
+- [`pep_comprobar.py`](../code/reversion19/pep_comprobar.py)
+- [`pep_pares.py`](../code/reversion19/pep_pares.py)
+- [`pep_resultado.py`](../code/reversion19/pep_resultado.py)
+- [`pep_todo.py`](../code/reversion19/pep_todo.py)
+- [`perfil_clin.py`](../code/reversion19/perfil_clin.py)
+- [`perfil_sst.py`](../code/reversion19/perfil_sst.py)
+- [`praga.py`](../code/reversion19/praga.py)
+- [`pride_lector.py`](../code/reversion19/pride_lector.py)
+- [`pride_serie.py`](../code/reversion19/pride_serie.py)
+- [`pruebas_edi.py`](../code/reversion19/pruebas_edi.py)
+- [`pruebas_motores.py`](../code/reversion19/pruebas_motores.py)
+- [`puente_clinico.py`](../code/reversion19/puente_clinico.py)
+- [`puente_fraccion.py`](../code/reversion19/puente_fraccion.py)
+- [`puente_placas.py`](../code/reversion19/puente_placas.py)
+- [`razon_angular.py`](../code/reversion19/razon_angular.py)
+- [`razon_barrido.py`](../code/reversion19/razon_barrido.py)
+- [`razon_composicion.py`](../code/reversion19/razon_composicion.py)
+- [`razon_lotes.py`](../code/reversion19/razon_lotes.py)
+- [`razon_prueba.py`](../code/reversion19/razon_prueba.py)
+- [`razon_prueba_real.py`](../code/reversion19/razon_prueba_real.py)
+- [`razon_teorema.py`](../code/reversion19/razon_teorema.py)
+- [`razon_trayectoria.py`](../code/reversion19/razon_trayectoria.py)
+- [`receptores.py`](../code/reversion19/receptores.py)
+- [`regionales.py`](../code/reversion19/regionales.py)
+- [`reproducir_arn.py`](../code/reversion19/reproducir_arn.py)
+- [`sea_ampliar.py`](../code/reversion19/sea_ampliar.py)
+- [`sea_controles.py`](../code/reversion19/sea_controles.py)
+- [`sea_datos.py`](../code/reversion19/sea_datos.py)
+- [`sea_extrae.py`](../code/reversion19/sea_extrae.py)
+- [`sea_extreg.py`](../code/reversion19/sea_extreg.py)
+- [`sea_focos.py`](../code/reversion19/sea_focos.py)
+- [`sea_long.py`](../code/reversion19/sea_long.py)
+- [`sea_matriz.py`](../code/reversion19/sea_matriz.py)
+- [`sea_mito.py`](../code/reversion19/sea_mito.py)
+- [`sea_mito_extrae.py`](../code/reversion19/sea_mito_extrae.py)
+- [`sea_mito_fijo.py`](../code/reversion19/sea_mito_fijo.py)
+- [`sea_mito_region.py`](../code/reversion19/sea_mito_region.py)
+- [`sea_nr.py`](../code/reversion19/sea_nr.py)
+- [`sea_panel2.py`](../code/reversion19/sea_panel2.py)
+- [`sea_regiones.py`](../code/reversion19/sea_regiones.py)
+- [`sea_test.py`](../code/reversion19/sea_test.py)
+- [`seattle_balance.py`](../code/reversion19/seattle_balance.py)
+- [`seattle_mezcla.py`](../code/reversion19/seattle_mezcla.py)
+- [`signos_exactos.py`](../code/reversion19/signos_exactos.py)
+- [`snap_clinica.py`](../code/reversion19/snap_clinica.py)
+- [`snap_denominador.py`](../code/reversion19/snap_denominador.py)
+- [`suplementos.py`](../code/reversion19/suplementos.py)
+- [`test_control75.py`](../code/reversion19/test_control75.py)
+- [`test_plataforma75.py`](../code/reversion19/test_plataforma75.py)
+- [`tres_controles.py`](../code/reversion19/tres_controles.py)
+- [`tres_datos.py`](../code/reversion19/tres_datos.py)
+- [`tres_pruebas.py`](../code/reversion19/tres_pruebas.py)
+- [`uw_area.py`](../code/reversion19/uw_area.py)
+- [`uw_datos.py`](../code/reversion19/uw_datos.py)
+- [`uw_directo.py`](../code/reversion19/uw_directo.py)
+- [`uw_n2.py`](../code/reversion19/uw_n2.py)
+- [`uw_n2_control.py`](../code/reversion19/uw_n2_control.py)
+- [`uw_nerve.py`](../code/reversion19/uw_nerve.py)
+- [`uw_proteoma.py`](../code/reversion19/uw_proteoma.py)
+- [`verificar_curvas.py`](../code/reversion19/verificar_curvas.py)
+- [`verificar_friden.py`](../code/reversion19/verificar_friden.py)
+- [`verificar_morgan.py`](../code/reversion19/verificar_morgan.py)
+- [`verificar_watanabe.py`](../code/reversion19/verificar_watanabe.py)
+- [`vivo.py`](../code/reversion19/vivo.py)
+- [`xenium_perfiles.py`](../code/reversion19/xenium_perfiles.py)
+- [`xenium_tablas.py`](../code/reversion19/xenium_tablas.py)
+- [`xiong_lector.py`](../code/reversion19/xiong_lector.py)

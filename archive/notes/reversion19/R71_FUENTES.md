@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Diferencias en el origen de las etiquetas
+
+Al inspeccionar los totales por fuente de S2, se observa que las 297 etiquetas positivas de sustrato P-gp vienen de ChEMBL, las 157 clasificadas en Metrabase para P-gp son negativas y las 106 de Shaikh para BCRP son negativas. El artículo agrupa registros de distintos ensayos, utiliza voto mayoritario y menciona la reducción a representaciones bidimensionales. No se transferirá certeza estereoquímica de una clasificación a otro isómero. Se compararán las validaciones agrupadas en el total y dentro de la fuente mixta más numerosa para cada propiedad, y el poder predictivo de saber únicamente la fuente. Las filas de la hoja de datos de DrugBank (S1) son positivas sin controles. Integrarlas solo como anotaciones bibliográficas y evaluar detección de positivos excluyendo el solapamiento químico, sin calcular especificidad ni AUC en ese panel.
+
+La hoja S5 aporta 85 mediciones de Kp,uu en rata. Se usarán como dato separado, con solapamiento explícito con el entrenamiento local. Las otras dos columnas de S5 con predicciones de sustrato quedan fuera. Este añadido se fija después de inspeccionar los nombres de las columnas y tamaños de las hojas y antes de ver su unión con los descartes. No se distribuirán entradas de la base DrugBank.

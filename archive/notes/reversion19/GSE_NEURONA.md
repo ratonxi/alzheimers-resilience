@@ -1,0 +1,8 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# NRN1 y EEF1A2 en GSE12685
+
+En la prueba de diez preguntas, ambas señales en las fracciones sinápticas de las 14 personas con deterioro incipiente o controles mostraron cambios de +0,807 y +1,115 en la escala depositada. Su Holm es 0,14. Ya se ha visto que son menores tras igualar cuantiles. Hay una sonda específica por cada uno y las dos carecen de sufijo x o s. Hay un efecto más pequeño para DBT que no se conserva con la sonda at única. Falta examinar la comparación con el fondo del estado neuronal.
+
+- Probar la diferencia con el promedio de los paneles de identidad neuronal, proteínas presinápticas y postsinápticas ya establecidos en arn_firma.py, sin incluir las nuevas señales. Registrar la cobertura. Usar la misma prueba de permutación exacta y corregir las seis por Holm. Repetir tras cuantiles y con sondas at. Separar la covariación dentro de cada grupo y la atribuible a clasificación clínica. Comprobar si existe relación específica con la señal de los 63 genes y si persiste al fijar la cantidad de material sináptico. Sensibilidad ampliada de referencias neuronales de fuentes externas. En ningún caso considerar la correlación posterior a la selección como una validación independiente.
+- Identificar la medida depositada exacta y el tratamiento de los casos en el estudio original, así como la inclusión de ambas sondas en las tablas. Revisar otras señales de clasificación, como degradación y posibles diferencias de edad de los grupos. Buscar otras series de ARN en fracciones y de cambios inducidos por neuritina. La hipertrofia temprana y la captación de ARN pueden diferir de la actividad eléctrica útil.

@@ -1,0 +1,11 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Comprobaciones tras ver la separación entre cantidad y marcador
+
+Se conoce la bajada de la señal de SST, el resultado débil entre zonas y las asociaciones con CASI en Seattle. Es un análisis exploratorio. Se fija esta lista para interpretar también los resultados desfavorables.
+
+1. Evaluar la especificidad de SST frente a todo el transcriptoma de las Sst predichas a 4.000 moléculas. El mismo logaritmo suavizado, la misma muestra y el mismo ajuste que en la descomposición. Evaluar por separado gen y panel, cambio en el rango intercuartílico de tau y calidad y patología adicional. Exigir detección en la mitad de los donantes y una frecuencia global de al menos 1 por mil. Vecinos por abundancia y dispersión, sin usar el contraste con tau. Describir posición, sin tratar los genes como observaciones independientes. Comparar otros marcadores y la cantidad total de ARN.
+2. Obtener por donante las discrepancias específicas ARN–ATAC, comprobar los enriquecimientos de la reserva de picos por profundidad y estimar el efecto de incluir llamadas sobre la asociación con tau. No extrapolar un número de neuronas vivas.
+3. Probar otras explicaciones de la trayectoria clínica. Comparar personas con medida de Sst y detección de SST en las mismas células, explorar edad, sexo, visitas, estudios, copatología, tau y amiloide locales, calidad, subgrupos, sensibilidad al denominador y a personas extremas. Presentar ajustes de más variables como pruebas de fragilidad, por el tamaño de muestra. Analizar dónde se ve mejor esta asociación por dominio cognitivo. Ninguna medición de Seattle será considerada una réplica independiente.
+4. Vincular el barrido completo con los resultados publicados de Chicago y con estadísticos genéticos por identificador estable cuando sea posible. Para perfiles celulares no mezclar subclases ni multiplicar muestras que comparten a los donantes. No seleccionar un tratamiento por rango o por un valor nominal de p.
+5. Conservar separados aprendizaje en muestras humanas, controles de sesgo, hipótesis biológicas y simulaciones. Las señales solicitadas requieren función y réplica para convertirse en evidencia de compensación.

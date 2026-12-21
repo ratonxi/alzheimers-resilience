@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Reajuste completo y valor dentro de las categorías de selección
+
+Conocemos las predicciones por lotes y ROS frente a MAP. El modelo con más variables mejoró frente a su propio punto de partida y empeoró frente a la media de entrenamiento al dividir por estudio. El modelo con dos variables de péptidos, sin las demás covariables, mejoró frente a la media en ambas particiones. La selección de las dos variables se hizo en estos datos.
+
+* Recalcular desde las tres hojas originales relevantes las predicciones del modelo sencillo en tejido. Dejar fuera cada lote o cada estudio sin que afecten a medias, desviaciones, índices, ajuste ni penalización. En el giro angular se emplea S2 para cognición y S13 para péptidos, sin necesitar S1 de líquido. Verificar los resultados con una segunda implementación mediante mínimos cuadrados aumentados.
+* Probar estabilidad mediante remuestreo de personas enteras dentro de cada partición externa, reajustando cada transformación y cada modelo en los entrenamientos remuestreados. Controlar el error respecto de la media de cada entrenamiento y mantener disjuntos los bloques. Es una aproximación condicionada a tener estos dos estudios, a la selección de los participantes y al panel elegido. No cubre la selección posterior del modelo.
+* El muestreo depende del diagnóstico y la patología. Ajustar por las cuatro categorías o por la etiqueta cognitiva en el estrato de patología alta y separar la asociación dentro de cada una. Examinar si se conserva alguna mejora de error respecto a conocer ya esas categorías. Es una prueba exigente con poca variación y parcialmente circular. No convertir la etiqueta en una ayuda de predicción clínica. Conservar también los resultados desfavorables.

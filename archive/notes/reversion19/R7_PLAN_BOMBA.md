@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Qué mide el modelo de P-gp y qué cambia al usarlo
+
+Ya se ha identificado que el modelo usa Broccatelli, cuyo objetivo es inhibición. La etiqueta de salida es de eflujo. Se han visto el reparto de valores de salida en los pliegues, la diferencia en la definición y los nombres de las columnas del suplemento de PMC12587445. No se han cotejado las moléculas externas ni comparado los objetivos todavía.
+
+1. Probar primero la concordancia entre etiquetas de sustrato e inhibidor en las fuentes que **disponen de datos experimentales de ambos**. Separar explícitamente predicciones y mediciones. Mostrar ambos errores de clasificación si se las confundiera. No afirmar que las respuestas son independientes a priori.
+2. Aprovechar el fichero de predicciones locales fuera de pliegue sin entrenar nada nuevo. Identificar con clave química completa la intersección con el panel público de sustratos y compararla con el panel inhibidor en los mismos compuestos, cuando existan ambos. Excluir duplicados conflictivos, repetir retirando ambigüedades de la estructura. Informar cobertura, AUC, matriz de decisión con corte 0,50, 0,60 y el corte 0,80 de la Ronda 7. Mostrar solapamiento con entrenamiento y similitud entre conjuntos. Los pliegues no constituyen una validación independiente de inhibición. La capacidad del algoritmo para aprender inhibición no valida la interpretación como transporte.
+3. Volver a calcular las reglas anteriores sin la columna que se ha identificado mal. Es una prueba de sensibilidad. Superar el resto de reglas no permite atribuir entrada cerebral ni seguridad. En el conjunto de SSTR2 y SSTR4 describir el origen de las cifras y, si es reproducible, la distribución agregada de las puntuaciones. Evitar clasificar a pacientes o proponer compuestos a partir de ellas.

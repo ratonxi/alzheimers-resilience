@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Comparación entre genes tras medir las diez regiones
+
+Se conoce r = 0,87 en la detección de SST en dos regiones y r = 0,83 con un ajuste amplio. Sabemos también que el ajuste de la relación con tau por profundidad y calidad reduce la señal. La nueva pregunta es si la coincidencia entre regiones se extiende a todo el transcriptoma y si una firma compartida aporta información sobre cognición.
+
+* Usar Sst con etiqueta del atlas en las dos regiones de la misma técnica (MTG y DFC) con 20 perfiles y 15 profundos. Analizar los genes que aparecen en la mitad de los donantes y una frecuencia conjunta de al menos 0,001 en ambas regiones. Mantener el logaritmo suavizado de la detección a 4.000 moléculas. Como control, sin logaritmo ni suavizado y con ARN por millón. Informar el rango del propio SST y cuántos genes lo superan. Comparar un control mínimo con uno que incluye edad, sexo, pH, demora, integridad de ARN, profundidad, carga mitocondrial y predicción de dobletes en cada región, tau y amiloide regionales. Comprobar la misma tendencia en MEC.
+* Buscar genes en la primera región cuyo nivel se asocie con el nivel de SST en la otra, y viceversa. Conservar ambos signos, aplicar la prueba de conjunción para las dos direcciones y ajustar por todas las identidades de genes. Informar los genes que superen el control en las tres áreas, sin llamarlo replicación en nuevas personas. Comprobar otras poblaciones, otros marcadores y la proximidad a la señal de accesibilidad y función.
+* Intentar detectar qué explicaciones alternativas de la firma encajan con los resultados, entre ellas composición, profundidad del muestreo, estado general, transcripción de neuropéptidos y otras alteraciones globales. La asociación con la pendiente CASI solo será exploratoria. No atribuirle dirección causal.

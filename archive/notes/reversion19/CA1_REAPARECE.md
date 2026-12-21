@@ -1,0 +1,32 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# ¿Se conserva información tras una pérdida transitoria de actividad o de selectividad?
+
+Datos de Plusnin et al., [DANDI 002047](https://doi.org/10.48324/dandi.002047/0.261106.0903), versión del 6 de noviembre de 2026. Reanálisis exploratorio con criterios anotados antes de mirar contrastes por grupo. He visto el diseño y distribución de registros, metadatos de una pareja de sesiones y ejemplos del formato, del número de eventos, coordenadas y etiquetas. El grupo ya propuso que el bloqueo de la labilización en una prueba de recuperación puede proteger de la pérdida de respuesta condicionada, con otro efecto en ratones control. Ver Anokhin et al., FENS 2024, PS04-27PM-007. La integridad de mapas espaciales de CA1 en modelos de amiloidosis, incluso antes de la pérdida conductual, también se estudió en otros animales. No asumir identidad de ningún estudio con estos animales sin comprobarlo.
+
+## Hipótesis y población
+
+En el experimento OF (campo circular), explorar si la relación entre lugar y neurona vuelve a parecerse a la inicial después de una perturbación. Una interrupción general de la actividad detectable y un cambio de la correspondencia espacial con número de eventos conservado son predicciones diferentes. Hipótesis principal de recuperación funcional parcial en ratón transgénico. Se requiere estabilidad espacial específica de las mismas células entre S1 y S3. Un rebote desde S2 por sí solo puede ser un artefacto de la exposición aguda, movimiento o una mala sesión S2. Un resultado atribuible a la perturbación en 5xFAD, generalizable a la enfermedad, exige comparación con vehículo e interacción con genotipo. Las mediciones no son una demostración de restauración de un recuerdo. S1 no es anterior a la enfermedad. No equiparar MK-801 a ningún medicamento del entorno familiar.
+
+Se incluirán los 21 animales con las tres sesiones usando las células aceptadas por el estudio original, alineadas por el identificador de célula dentro de tarea. Se comprobarán identificadores, huellas y medición conjunta de componentes entre sesiones. No se asignará una célula de otra tarea por nombre. Los eventos ausentes se contarán como cero según el diccionario NWB. Ninguna inferencia entre ratones contará las células como réplicas independientes. Se revisarán sexo, edad, calendario, tratamientos compartidos y posible exposición previa al experimento CPFE.
+
+## Prueba de identidad
+
+Dividir la circunferencia en ocho sectores angulares fijos desde el eje x positivo y sus posiciones según los metadatos. Centro según la geometría del campo, verificación geométrica respecto a las coordenadas observadas. Para cada evento de calcio en el reloj común tomar su sector y restar la distribución de sectores visitados en su propio estrato de velocidad durante esa sesión (<2, 2–6, 6–12, ≥12 cm/s). Para una célula, dividir el vector de sumas por n + 4 donde n es el número de eventos, de modo que nulo dé cero y una única detección pueda pesar como máximo un quinto. Centrar en la media de células de esa sesión. La similitud S(i,j) es la media por ratón de los productos escalares por célula con la misma identidad menos la media con identidades distintas. Es cero en esperanza al permutar las correspondencias. Un valor positivo indica persistencia relativa, sin fijar una lista de células de lugar por significación. Se informará en puntos por 100. Se mostrarán normalizaciones alternativas, localizaciones finas, detección con exposición equivalente, control de cambios de comportamiento, deriva espacial y movimiento. Comprobar la estabilidad por mitades de tiempo separadas y por desplazamiento temporal de eventos para evaluar suelo técnico y fiabilidad.
+
+## Familia de cuatro contrastes
+
+1. Diferencia entre MK-801 y vehículo en S(1,3) entre animales 5xFAD.
+2. Diferencia entre MK-801 y vehículo en el índice de retorno S(1,3) − [S(1,2) + S(2,3)] / 2 en esos animales.
+3. Interacción genotipo × grupo en S(1,3).
+4. La misma interacción en el índice de retorno.
+
+Medias por animal con igual peso, intervalos robustos y contraste bilateral. Contraste simple mediante reasignaciones exhaustivas con estadístico diferencia de medias si hay solapamiento, condicional a intercambiabilidad. Para la interacción, OLS con error HC3 y t con grados de libertad residuales, informar comprobación por varianzas de grupo y/o permutaciones de residuos bajo modelo aditivo. Holm de cuatro. Publicar los cuatro aun si fallan. Mismos análisis de vehículo y genotipo, estabilidad frente a cero y movimientos de S2 como secundarios. No tratar una diferencia de significaciones como interacción. Auditar influencia de ratones, fechas, edad, tratamientos previos, sexos y subgrupos pequeños.
+
+## Mecanismo
+
+Contrastar tres explicaciones con variables independientes en lo posible. Un retorno de los mismos sectores en neuronas con poca actividad en S2, una recuperación general de la tasa sin identidad y una conservación de la identidad en las más activas. Descomponer el producto escalar según S2 e informar denominadores, fracciones absolutas y cifras por ratón. Criterio principal secundario de caída transitoria, tasa S2 menor o igual a la mitad de S1, informar separadamente el grupo con cero y con pocas detecciones. Examinar selección por S1 y regresión a la media, por ejemplo dividiendo S1 en bloques o eventos separados para definir grupo y medir el mapa. Usar vecinos de tasa y calidad como control de identidad. Contrastar si el retorno existe sin silenciar células o tras igualar sus tasas. Medir estabilidad de patrones de coactividad ajustada por lugar y movimiento y decodificación espacial directa entre sesiones si la calidad lo permite. Distinguir resultados de actividad, ubicación y de intercambio de velocidad, orientación y visitas a los bordes.
+
+## Tarea con resultado conductual reservado
+
+En CPFE (25 ratones, S1 y S3) se explorará la relación entre identidad y comportamiento. Como es otra tarea, con otro momento de la exposición y posiblemente animales compartidos, no constituye una replicación independiente del efecto de OF. Dejar cerrado el plan de congelación y de asociación con mapas antes de analizar la conducta por ratón. No se establecerán efectos de reconsolidación sin el control de recuperación y de persistencia del efecto agudo. No aplicar conclusiones a personas.

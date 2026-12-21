@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Diferenciar el denominador, la detección y la cantidad en BA9
+
+RSRP1 se reduce en los 8 pares de BA9 de confianza alta. El cociente RSRP1/LONP1 también se reduce en los 8. El trabajo inicial comunica más ARN recuperado por soma AT8+. Haremos los controles siguientes sin emplear los genes en las medidas de emparejamiento, con la limitación de que la etiqueta neuronal original procede del mismo ARN.
+
+1. Comparar por donante los logaritmos de la cantidad de moléculas capturadas por soma, de la fracción del ARN recuperado, de la probabilidad de detección y de la media por soma con detección. Calcular el efecto de repartir las mismas moléculas en una muestra hipergeométrica de tamaño 1.000, y 2.000 si lo permite el soporte común. Solo somas de la misma persona. Distinguir las distintas poblaciones de referencia y emitir datos agregados.
+2. Mantener la clase y la persona, exigir diferencias máximas del 10 % (simétrico en log) de lecturas y genes y de 1 punto porcentual de fracción mitocondrial. Repetir con límites de 5 % y 0,5 puntos y 20 % y 2 puntos. Buscar el máximo número de parejas sin repetir y el mínimo coste cuadrático total en esas parejas. Excluir las lecturas de los genes evaluados de las covariables. Tratar la igualdad por molécula como condicionamiento sobre efectos del proceso, no como restauración del ARN que había en vida.
+3. En los mismos grupos analizar control sin clasificador y la etiqueta que excluye todos los genes elegidos. Analizar grupos de células con identidad presunta alta y sin simultaneidad de marcadores de transmisión excitadora e inhibidora. Separar tasas de coincidencia y mantener el número de donantes de cada estimación. Hacer una segunda estimación del efecto en las celdas que incluyen el mayor número de pares y sin usar la elegibilidad de un gen para seleccionar donantes.

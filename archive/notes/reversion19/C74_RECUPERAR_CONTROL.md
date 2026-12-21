@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Criterio ajustado y controles adicionales
+
+La calibración en los ocho primeros animales ha seleccionado para la imagen distancia RMS de hasta tres píxeles desde las dos predicciones, similitud mínima de 0,85, sin margen adicional y con reciprocidad. Se recuperaron 2.867 de 3.443 etiquetas de referencia, hubo 12 errores con la candidata real presente y 32 enlaces alternativos al retirarla. Estos son los únicos datos de resultado de enlace consultados. Las puntuaciones de los demás animales y de todas las ausencias están almacenadas sin resumir.
+
+* Mantener ese criterio como principal. Como comprobación adicional, publicar también la regla más exigente de dos píxeles, similitud de al menos 0,90 y margen de al menos 0,10. La comparación no permite elegir otra regla.
+* Desglosar entre las alternativas de la prueba de ausencia y en los controles de 24 píxeles cuántas conducen a una huella rechazada y cuántas a una aceptada. Para la retirada artificial excluir del conteo la señal real independientemente de que fuese la primera opción. Para las aceptadas sin enlace comprobar también el cuarto día y qué contraste se obtiene al excluir cualquier identidad ya enlazada en él. Señalar si las dos ternas comparten una clave ausente. Conservar también los casos observables sin exigir eventos a ambos lados.
+* Usar las coincidencias que no compiten por una referencia ya enlazada para priorizar la inspección de trazas. Los controles desplazados miden coincidencias en otras posiciones, no el error en la misma localización. Conservar ambos controles. Sin medición de referencia independiente, evitar llamar a los candidatos células recuperadas y evitar equiparar falta de coincidencia con silencio, muerte o pérdida biológica.

@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# ¿Qué cambia al incluir la anatomía?
+
+El contraste principal de los tres genes orientados en MTG y DFC frente a memoria no supera los cinco contrastes. Aparece una correlación de 0,467 en MTG frente a memoria y de 0,557 en ITG frente a cognición global ajustando solo por edad y sexo dentro de ACT. Las correlaciones bajan a 0,040 y 0,186 en el modelo anatómico con un cambio en el número de personas. El desenlace se ha escogido tras ver los resultados y se trata como exploración.
+
+1. Separar selección por disponibilidad, carga lesional e inclusión de lado y volumen cerebral. Distinguir cambio de coeficiente y de error de predicción al dejar una persona fuera. En las mismas personas calcular la contribución simétrica de Braak/CERAD, hemisferio, volumen cortical y temporal inferior a la reducción de la covarianza residual entre puntuación y desenlace. Repetir con corteza excluyendo el temporal inferior y con tau local. Expresar también el cambio simple al añadir el último control. Estudiar con 9.999 remuestreos las contribuciones. Una identidad contable no describe mediación biológica.
+2. Contrastar el cociente frente a la anatomía como desenlace, usando cortical sin ITG y estado de tau/placas. Conservar otras áreas y subtipos como sensibilidad. Comprobar si ocurre también en corteza visual y si la relación es específica de las neuronas IT de capas 2 y 3. Comparar lados del hemisferio, calidad y personas con alteración avanzada.
+3. No declarar que un ajuste por una posible consecuencia de la enfermedad sea más correcto que el otro. Dar los dos como preguntas distintas. Las 66 y las 33 personas proceden del mismo estudio y no proporcionan una réplica independiente.

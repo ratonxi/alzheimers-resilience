@@ -1,0 +1,9 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Ampliación matemática por lesiones frontales
+
+El estadio de Braak indica extensión topográfica y difiere en dos puntos entre grupos. En 38 de las 41 personas se publican además las puntuaciones locales semicuantitativas 0 a 3 de ovillos y dos tipos de placa frontal. Quienes tienen AD sintomático alcanzan 1,85 de media en ovillos frente a 0,57 en AsymAD. Las tres medidas faltan en las mismas personas. Para averiguar si esas correlaciones restringen los rangos de NRN1 se añade el siguiente contraste, exploratorio por construcción.
+
+Conservar la población completa para definir una desviación estándar. Normalizar el vector de proteína a media cero y norma uno. Llamar t a la norma relativa tras centrar en los 38 evaluables. Las tres correlaciones adicionales equivalen a tres productos escalares t multiplicado por cada correlación. Por Pitágoras, el cuadrado de t y la suma de los cuadrados de tres coordenadas ortogonales complementarias valen uno. Usar esta identidad con multiplicadores reales para acotar contrastes de grupo sin generar valores individuales de proteína para ningún donante. Comprobar la compatibilidad con los datos completos para todas las proteínas y con casos sintéticos de solución conocida. Es un análisis distinto de la prueba de hipótesis de ESPINAS_EMORY, que excluye todas las variables incompletas.
+
+Estudiar la dirección del contraste al controlar la puntuación frontal de ovillos y densidad de espinas en los casos con medidas disponibles, al añadir Braak y al restringir al soporte común de la puntuación frontal. Mostrar también resultados sin controles sanos. Intervalos de compatibilidad de la estimación en la muestra, sin equivalente frecuentista. Descartar en caso de discrepancia entre hojas.

@@ -1,0 +1,11 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# De una instantánea a tres medidas de actividad por neurona
+
+Korzhova y colaboradores (2021), https://doi.org/10.1038/s42003-021-02884-7. Los autores describen persistencia de actividad elevada en APPPS1, cambios desde el nivel intermedio y proximidad a placa. Se han visto cabeceras, dimensiones y unas pocas filas de ejemplo. Aún no los cruces de las 27 secuencias.
+
+Pregunta. Entre células con el mismo estado en la visita intermedia, ¿cuánta información adicional sobre la semana 4 aporta conocer la semana 0? Interesan las neuronas que pasan de actividad intermedia a escasa y vuelven al nivel intermedio, frente a las que empiezan y siguen en el nivel bajo. Comparar además el mismo patrón a la inversa con actividad alta y los dos genotipos.
+
+* Estimar las frecuencias y las tasas de retorno, con denominador íntegro y condicionado al estado intermedio. Distinguir cuántas de las neuronas recuperadas son estables en un extremo del seguimiento, cuántas cruzan más de una categoría y cuántas se seleccionan por el nivel inicial. Comparar contra cadenas de transición distintas para cada intervalo que solo usan el estado anterior. Mostrar una versión normalizada por el retorno de las de partida intermedia, y la ganancia en predicción al omitir cada célula (suavizado de Jeffreys, bits por célula).
+* Controlar oscilaciones debidas al muestreo de una célula con tasa constante. Ajustar como rival una mezcla finita de categorías continuas estables con ruido de sesión independiente o su modelo de tablas simétricas equivalente. Comprobar si los recuentos se distinguen de un proceso intercambiable al permutar las tres fechas dentro de cada neurona. Las tasas de retorno por sí solas no bastan.
+* No hay identificador de animal en las ternas. No usar inferencia que trate las células como ratones ni enlazar arbitrariamente las filas a animales. Comprobar la concordancia con las proporciones por campo de la publicación y dar resultados descriptivos. Se trata de corteza frontal superficial en ratones, sin intervención. Comprobar en otro conjunto si hay tratamientos y animales bien etiquetados.

@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# ¿Se han reutilizado controles eléctricos?
+
+La primera columna de S7 y las de la figura 6 muestran coincidencias. Comparando 75 valores por serie y un umbral de 0,00001 ya se observan en 26 de las 60 series de 7, 12 y 18 meses y la inspección de la discrepancia máxima sugiere que hay coincidencias parciales en más. No asumir que sea un error ni que haya dos controles independientes. Verificar por igualdad, diferencia, correlación, orden de columnas, basal y ventana final. Enumerar la concentración entre tiempos, cambios de redondeo, diferencias máximas y repeticiones exactas con la tabla de 90 días. Comprobar si compartir algún valor podría sesgar el contraste principal con CCK-4.
+
+En todas las curvas depositadas, buscar por pares coincidencias exactas y secciones compartidas de la serie en crudo, por separado en los 15 registros anteriores y en los 60 posteriores al estímulo. Evitar contar como coincidencia especial los períodos sin medida. Verificar que se corresponden los grupos en los dos paneles. Mostrar lo que cambia al sustituir las mediciones de referencia de figura 6 por las de S7 si son versiones distintas del mismo control. Si hay una irregularidad sin explicación posible con el material, describirla sin atribuir mala conducta. Verificar con ficheros de otra fuente, si es posible. Una buena comprobación aritmética dentro del mismo archivo no autentica señales fisiológicas.

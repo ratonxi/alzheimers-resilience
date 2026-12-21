@@ -1,0 +1,10 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Comparación interna de cuatro regiones
+
+Conocemos las pruebas entre personas, la asociación débil de los resúmenes MTG–DFC con tau local y el rango de cambio de SST frente a otros genes con el análisis principal. Se plantea una prueba exploratoria más exigente midiendo los mismos desenlaces dentro de cada región cerebral con los modelos de identidad de MTG congelados.
+
+1. Cada donante se evalúa con el modelo que nunca lo ha visto. Mantener el umbral calibrado y el requisito de al menos diez genes del modelo detectados. Comparar las llamadas Sst y la etiqueta regional y presentar la cobertura. Usar también las asignaciones del atlas, en especial en hipocampo donde el modelo carece de algunas clases.
+2. La comparación principal usa MTG y DFC con tecnología 10Xv3.1, en diferencia pareada, logaritmo de AT8 local con 0,01 añadido frente a logaritmo de la detección de SST a 4.000 moléculas. Estimar también fracción y SST por millón. Exigir 20 Sst y 15 con profundidad suficiente. Mantener los tres desenlaces como familia. Informar covariación con calidad y amiloide como sensibilidad. Sin corregir entre pruebas independientes por persona cuando solo hay una pareja, pues cada persona se usa una vez.
+3. En las cuatro regiones, usar efectos fijos de región y persona y remuestreo por persona. Mantener la tecnología principal por región, 10Xv3.1 en MTG y DFC, 10xV3.1_HT en STG y multioma en HIP. Las diferencias constantes por región absorben en parte las diferencias entre protocolos. Por eso se prioriza el análisis emparejado con la misma técnica. Separar neocorteza e hipocampo. Informar número de personas y cobertura real sin exigir las cuatro regiones.
+4. Si el mismo perfil aparece en todo el cerebro de una persona, otra causa común podría afectar a todas sus regiones. Si la variación de tau dentro de la persona es pequeña o ruidosa, un resultado negativo no descarta efecto local. Ninguno de estos análisis genera trayectorias temporales.

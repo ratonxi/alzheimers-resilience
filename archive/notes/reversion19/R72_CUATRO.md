@@ -1,0 +1,7 @@
+[Archivo de investigación](../../README.md) · Material histórico y exploratorio. Las referencias sin enlace requieren archivos externos.
+
+# Sensibilidad del corte de 0,25 y de la criba en cadena
+
+Se conoce la prueba fuera de las conectividades de la tarea Kp,uu en 162 sustancias de rata. Las pruebas siguientes son exploratorias. Se mantiene la misma selección de lecturas. Primero excluir también conectividades presentes en la clasificación BBB, logBB y P‑gp (conectividad de la estructura depositada, de la normalizada o del padre). Considerar todos los conjuntos preparados relacionados con la clasificación, incluido Martins y B3DB. Identificar estudios solapados por separado. Medir el rendimiento global y dentro del documento. Los cortes de probabilidad BBB de 0,50, 0,55 y 0,60 se habían usado en diferentes paneles del equipo. No buscar otros.
+
+Además de sensibilidad y especificidad, informar por cada corte cuántos casos por encima y por debajo de 0,25 se retirarían por cada decisión, aplicando Kp,uu solo, BBB solo y las dos primeras en serie. La proporción de las aceptadas con exposición por encima del corte puede subir sin que la criba sea útil. Comparar con el porcentaje inicial de las sustancias. En la selección principal no cambiar ninguna etiqueta según la predicción. Los ensayos de ratón y las razones con sangre continúan separados. BBB, la concentración total y la fracción libre son resultados distintos. No entrenar ni elegir los mejores cortes en la prueba.
