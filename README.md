@@ -1,0 +1,43 @@
+# Hacking Alzheimer's
+
+**Can surviving neurons still respond when memory declines?** We study how much of a molecular signal reflects the state of surviving cells and how much could arise from which cells were sampled.
+
+[Español](README.es.md) · [Methods and limitations](docs/METHODS.md) · [Data sources](docs/SOURCES.md) · [Contribute](CONTRIBUTING.md) · [Open questions](https://github.com/ratonxi/hacking-alzheimers/issues)
+
+This is an independent, AI-assisted research project. We share exploratory reanalyses, reproducible checks and failed predictions. No finding here establishes that a treatment restores memory or reverses Alzheimer's disease.
+
+## Start with a result you can challenge
+
+Two human neuronal culture studies showed a larger response of **VGF** RNA than **SCG2** RNA after stimulation. We selected 100 increasing and 100 decreasing genes from those studies, excluding both targets. We then asked three separate questions.
+
+| Question | What we observed | Where the interpretation stops |
+| --- | --- | --- |
+| Does the [frozen score](evidence/signature.tsv) track VGF/SCG2 in adult tissue? | In [prefrontal PVALB neurons](evidence/prefrontal.tsv), partial r = 0.344 across 307 samples. In [Seattle](evidence/seattle.tsv), partial r = 0.414 across 83 people, or 0.428 comparing regions within 82 people. | RNA abundance at death does not measure a cell's capacity to respond in life. Shuffling score directions weakens the specificity claim. |
+| Is the association the same for RNA and chromatin? | In [6,536 Chicago PVALB nuclei](evidence/paired.tsv), detection of SCG2 accompanied a 4.96 percentage point increase in VGF RNA detection. For a nearby accessible DNA window the estimate was +0.12 points. | These are different readouts. Even within paired nuclei, evidence for the chromatin association is weak. |
+| Is there evidence for better memory? | **[0 of 8 planned memory tests](evidence/memory.tsv)** passed Holm correction. A [peptide contrast](evidence/cognition.tsv) correlated with cognition across groups (r = 0.336), but weakly within groups (r = 0.013). | A molecular association alone does not establish cognitive resilience. |
+
+These numbers are our analyses of the [original studies](docs/SOURCES.md). The cultures, brain regions and assays differ. Never count multiple tissues or assays from one person as independent replications.
+
+## Recheck the numbers in under a minute
+
+Use Python 3.10 or later. No account, package installation, GPU or download of participant data is required after cloning.
+
+```sh
+git clone https://github.com/ratonxi/hacking-alzheimers.git
+cd hacking-alzheimers
+python reproduce.py
+python -m unittest discover -s tests -v
+```
+
+The [offline audit](reproduce.py) verifies file checksums and recomputes multiple-testing adjustments, fold changes, permutation probabilities and changes in prediction error from aggregate results. It also exposes a function for scoring a new pseudobulk sample. A passing audit says nothing about the correctness of upstream cell labels, confounder control or raw-data processing.
+
+## Where a collaborator can make a difference
+
+- **Single-cell analysts** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.
+- **Statisticians** can test whether missing tissue measurements or shared changes in RNA quality explain the memory results. Keep the donor as the unit of inference.
+- **Neuroscientists** can identify public datasets with measurements before stimulation, during it and after recovery, ideally including an independent functional readout.
+- **Reviewers** can examine [the most fragile assumptions](docs/METHODS.md#failure-modes) or submit a failed replication. Negative results are welcome.
+
+Please read [how to contribute](CONTRIBUTING.md) before sharing anything. **Never upload medical records, participant-level data or credentials.** Use public accessions and aggregate estimates.
+
+Original code is available under the [MIT license](LICENSE). Original datasets, third-party material and access conditions remain with their providers. Cite [this project](CITATION.cff) and the [underlying datasets and papers](docs/SOURCES.md).

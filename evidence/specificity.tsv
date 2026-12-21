@@ -1,0 +1,73 @@
+tipo	control	contraste	m	n_exceden	p	holm36
+InN	proximos	coef	4999	0	0.0002	0.0072
+InN	proximos	logVGF	4999	353	0.0708	1
+InN	proximos	logSCG2	4999	3314	0.663	1
+InN	proximos	logRUNX2	4999	315	0.0632	1
+InN	proximos	suma	4999	2648	0.5298	1
+InN	proximos	Age	4999	1423	0.2848	1
+InN	signos	coef	4999	230	0.0462	1
+InN	signos	logVGF	4999	278	0.0558	1
+InN	signos	logSCG2	4999	1436	0.2874	1
+InN	signos	logRUNX2	4999	642	0.1286	1
+InN	signos	suma	4999	1093	0.2188	1
+InN	signos	Age	4999	600	0.1202	1
+InN PVALB	proximos	coef	4999	0	0.0002	0.0072
+InN PVALB	proximos	logVGF	4999	27	0.0056	0.1792
+InN PVALB	proximos	logSCG2	4999	3595	0.7192	1
+InN PVALB	proximos	logRUNX2	4999	19	0.004	0.132
+InN PVALB	proximos	suma	4999	2153	0.4308	1
+InN PVALB	proximos	Age	4999	30	0.0062	0.1922
+InN PVALB	signos	coef	4999	89	0.018	0.5456
+InN PVALB	signos	logVGF	4999	37	0.0076	0.2664
+InN PVALB	signos	logSCG2	4999	841	0.1684	1
+InN PVALB	signos	logRUNX2	4999	42	0.0086	0.2924
+InN PVALB	signos	suma	4999	332	0.0666	1
+InN PVALB	signos	Age	4999	73	0.0148	0.4736
+InN SST	proximos	coef	4999	214	0.043	0.9798
+InN SST	proximos	logVGF	4999	77	0.0156	0.4368
+InN SST	proximos	logSCG2	4999	561	0.1124	1
+InN SST	proximos	logRUNX2	4999	189	0.038	0.912
+InN SST	proximos	suma	4999	257	0.0516	1
+InN SST	proximos	Age	4999	969	0.194	1
+InN SST	signos	coef	4999	689	0.138	1
+InN SST	signos	logVGF	4999	97	0.0196	0.551
+InN SST	signos	logSCG2	4999	257	0.0516	1
+InN SST	signos	logRUNX2	4999	262	0.0526	1
+InN SST	signos	suma	4999	140	0.0282	0.705
+InN SST	signos	Age	4999	306	0.0614	1
+InN LAMP5	proximos	coef	4999	7	0.0016	0.0544
+InN LAMP5	proximos	logVGF	4999	77	0.0156	0.4368
+InN LAMP5	proximos	logSCG2	4999	2419	0.484	1
+InN LAMP5	proximos	logRUNX2	4999	40	0.0082	0.2378
+InN LAMP5	proximos	suma	4999	2112	0.4226	1
+InN LAMP5	proximos	Age	4999	212	0.0426	0.9798
+InN LAMP5	signos	coef	4999	108	0.0218	0.5886
+InN LAMP5	signos	logVGF	4999	36	0.0074	0.2664
+InN LAMP5	signos	logSCG2	4999	791	0.1584	1
+InN LAMP5	signos	logRUNX2	4999	43	0.0088	0.2924
+InN LAMP5	signos	suma	4999	638	0.1278	1
+InN LAMP5	signos	Age	4999	87	0.0176	0.5456
+InN VIP	proximos	coef	4999	38	0.0078	0.234
+InN VIP	proximos	logVGF	4999	170	0.0342	0.855
+InN VIP	proximos	logSCG2	4999	1514	0.303	1
+InN VIP	proximos	logRUNX2	4999	1929	0.386	1
+InN VIP	proximos	suma	4999	1121	0.2244	1
+InN VIP	proximos	Age	4999	120	0.0242	0.6292
+InN VIP	signos	coef	4999	241	0.0484	1
+InN VIP	signos	logVGF	4999	113	0.0228	0.5928
+InN VIP	signos	logSCG2	4999	799	0.16	1
+InN VIP	signos	logRUNX2	4999	1695	0.3392	1
+InN VIP	signos	suma	4999	568	0.1138	1
+InN VIP	signos	Age	4999	94	0.019	0.551
+ExN	proximos	coef	4999	844	0.169	1
+ExN	proximos	logVGF	4999	1582	0.3166	1
+ExN	proximos	logSCG2	4999	2124	0.425	1
+ExN	proximos	logRUNX2	4999	2157	0.4316	1
+ExN	proximos	suma	4999	1841	0.3684	1
+ExN	proximos	Age	4999	2028	0.4058	1
+ExN	signos	coef	4999	922	0.1846	1
+ExN	signos	logVGF	4999	737	0.1476	1
+ExN	signos	logSCG2	4999	1138	0.2278	1
+ExN	signos	logRUNX2	4999	2323	0.4648	1
+ExN	signos	suma	4999	995	0.1992	1
+ExN	signos	Age	4999	1670	0.3342	1

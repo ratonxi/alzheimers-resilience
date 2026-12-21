@@ -1,0 +1,5 @@
+tipo	origen	original_sha
+Pvalb	https://sea-ad-single-cell-profiling.s3.us-west-2.amazonaws.com/Multiregion_2026/pseudobulk_objects/SEAAD_Pvalb_HIP_MEC_LEC_ITG_MTG_FI_STG_DFC_AnG_V1C_RNAseq_final-nuclei_pseudobulked.2026-06-22.h5ad	0f068dd1eed20d436dfb306e87c2b55642cfa3cd57e36d988f53e5cafe05a6af
+Sst	https://sea-ad-single-cell-profiling.s3.us-west-2.amazonaws.com/Multiregion_2026/pseudobulk_objects/SEAAD_Sst_HIP_MEC_LEC_ITG_MTG_FI_STG_DFC_AnG_V1C_RNAseq_final-nuclei_pseudobulked.2026-06-22.h5ad	5cf6a09c514c906f3b2991d3a6c2a4383936f0815d09b77a5c509e694ea668bc
+Lamp5	https://sea-ad-single-cell-profiling.s3.us-west-2.amazonaws.com/Multiregion_2026/pseudobulk_objects/SEAAD_Lamp5_HIP_MEC_LEC_ITG_MTG_FI_STG_DFC_AnG_V1C_RNAseq_final-nuclei_pseudobulked.2026-06-22.h5ad	9e42f7af09b404e78fcdfb8437a2886b38360ed017db672f93249816ad43eaa8
+Vip	https://sea-ad-single-cell-profiling.s3.us-west-2.amazonaws.com/Multiregion_2026/pseudobulk_objects/SEAAD_Vip_HIP_MEC_LEC_ITG_MTG_FI_STG_DFC_AnG_V1C_RNAseq_final-nuclei_pseudobulked.2026-06-22.h5ad	d4f5d877628dd99a3b7ddd176c14285f23b0031a5fa0d7e2c8110e7ca433a233

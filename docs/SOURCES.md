@@ -1,0 +1,20 @@
+# Sources, access and attribution
+
+Our estimates are new computations. The authors and data providers below have not reviewed or endorsed them. Please credit both the original publications and their specific resources when reusing an analysis. We thank the donors and their families, the research teams and the repositories making this work possible.
+
+| Component | Primary work and data | Use here |
+| --- | --- | --- |
+| Human cultured neurons | [Boulting et al.](https://doi.org/10.1038/s41593-020-00786-1), [GSE136656](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136656) | Four-line 4G RNA time course. The 1G subset is not counted as another cohort. |
+| Induced inhibitory and excitatory neurons | [Mapping cis-regulatory elements in human neurons](https://pmc.ncbi.nlm.nih.gov/articles/PMC9219592/), [GSE196855 RNA](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196855), [GSE196854 ATAC](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196854) | H1 and F2 lines. The label AD in this culture design denotes ASCL1/DLX2 induction. It does not denote Alzheimer's disease. |
+| Prefrontal cortex and age | [Catching et al., Cell Reports](https://doi.org/10.1016/j.celrep.2026.117110), [S1 and S3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13137218/), [Zenodo 20834804](https://zenodo.org/records/20834804), [authors' analysis reference](https://github.com/NIH-CARD/scMAVERICS/blob/0ddde6e6b27e6116ce48a6a31066a16170801bea/scripts/linear_regression_genes.py) | HBCC and NABEC, 357 samples. Processed RNA object `final_rna_data.h5ad`. Reference for age and expression, without a memory endpoint here. |
+| Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD) | [Allen Institute SEA-AD data portal](https://brain-map.org/consortia/sea-ad/our-data), [AWS Open Data registry](https://registry.opendata.aws/allen-sea-ad-atlas/), [Gabitto et al. 2024](https://doi.org/10.1038/s41593-024-01774-5), [Travaglini, Gabitto, Ding et al. 2026 preprint](https://doi.org/10.64898/2026.07.01.734821) | SEA-AD Multiregion release 2026-06-22, RNA pseudobulk objects for Pvalb, Sst, Lamp5 and Vip, quantitative neuropathology, harmonized cognition and postmortem volumetry. See [specific RNA objects](../evidence/sea_sources.tsv). |
+| Chicago paired nuclei | [Liu et al., Cell 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12573303/), [MIT multiregion resource](https://compbio.mit.edu/AD_Multiomic_MultiRegion/) | Paired nuclear RNA and ATAC in processed data. Samples and barcodes are used only inside this resource. Labels transferred between modalities can agree without providing independent confirmation. |
+| Chicago angular gyrus proteomics | [Quinn et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10080684/), [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC10557374/), [Morgan et al.](https://doi.org/10.1038/s41598-024-57104-z), [ProteomeXchange PXD037367](https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD037367) | 102 ROSMAP participants. Processed and raw-derived peptide estimates concern the same people. Other ROSMAP publications may also overlap. |
+
+## Access boundaries
+
+Use the provider's current access process. Read [Allen Institute terms](https://alleninstitute.org/legal/terms-of-use) and [citation policy](https://alleninstitute.org/legal/citation-policy), data-specific conditions and any partner terms. Obtain separate permission for controlled data. This repository does not grant access to data held by a provider or a research institution.
+
+The [MIT license](../LICENSE) covers original software and its accompanying documentation here. It does not put external datasets, figures, articles, supplementary materials or third-party code under MIT. This repository shares original statistical summaries, analysis logic and source pointers. No donor-level extracts or raw biological matrices are needed for the offline audit.
+
+Record accession, version, endpoint, inclusion rule and checksum when contributing a new result. If you cannot share the inputs, supply a synthetic example and describe who can repeat the analysis. Keep all identifiers out of the repository, including hashed participant IDs.

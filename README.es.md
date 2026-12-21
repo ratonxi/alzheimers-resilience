@@ -1,0 +1,34 @@
+# Hacking Alzheimer's
+
+**¿Qué capacidad de respuesta conservan las neuronas que sobreviven al alzhéimer?** Para estudiarlo tenemos que separar el estado de las células de otros factores, como qué neuronas quedan, cuáles se recuperan al preparar el tejido y cuánta señal llega al instrumento.
+
+[English](README.md) · [Métodos y límites](docs/METHODS.md) · [Fuentes](docs/SOURCES.md) · [Cómo participar](CONTRIBUTING.md) · [Tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues)
+
+Proyecto independiente de investigación con ayuda de IA. Compartimos análisis exploratorios, comprobaciones y predicciones fallidas. Ninguno de estos resultados demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
+
+## Qué encontramos
+
+En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el ARN de **VGF** que el de **SCG2**. Elegimos [100 genes que subían y 100 que bajaban](evidence/signature.tsv) y dejamos fuera los dos genes que queríamos comprobar. Fijamos esa lista antes de calcular el índice en los atlas de adultos.
+
+| Pregunta | Resultado | Límite |
+| --- | --- | --- |
+| ¿El índice se relaciona con la proporción VGF/SCG2? | En [PVALB de corteza prefrontal](evidence/prefrontal.tsv), r parcial = 0,344 en 307 muestras. En [Seattle](evidence/seattle.tsv), r = 0,414 en 83 personas y 0,428 al comparar regiones de las mismas 82 personas con datos repetidos. | Una autopsia no mide cuánto podría responder una neurona viva. El control que cambia el signo de los genes debilita la interpretación del índice. |
+| ¿El ARN y la accesibilidad del ADN cuentan la misma historia? | En [6.536 núcleos PVALB de Chicago](evidence/paired.tsv), detectar SCG2 se asocia a 4,96 puntos porcentuales más de detección de ARN de VGF. Para la ventana de ADN estudiada son +0,12 puntos. | La segunda estimación es compatible con cero. |
+| ¿Se observa una ventaja en memoria? | **[Ninguna de las ocho pruebas](evidence/memory.tsv)** supera la corrección por comparaciones múltiples. En [proteínas](evidence/cognition.tsv), la asociación con cognición pasa de 0,336 a 0,013 al comparar personas dentro de los grupos. | Sigue abierta la pregunta que más nos importa. |
+
+## Compruébalo
+
+Con Python 3.10 o posterior, sin instalar dependencias ni solicitar datos personales, ejecuta desde la carpeta del proyecto los siguientes comandos.
+
+```sh
+python reproduce.py
+python -m unittest discover -s tests -v
+```
+
+La [comprobación](reproduce.py) verifica las huellas de las tablas y recalcula ajustes estadísticos, cambios relativos, probabilidades de permutación y cambios del error de predicción. Para repetir los modelos por persona hay que partir de las [fuentes originales](docs/SOURCES.md) y respetar sus condiciones.
+
+## Cómo ayudar
+
+Nos interesa repetir el resultado en otra cohorte, investigar el efecto de la calidad del tejido y encontrar series públicas con medidas funcionales antes, durante y después de un estímulo. También necesitamos que se publiquen las réplicas que fallen. Puedes escribir en español o en inglés en [las tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues).
+
+**No compartas historiales clínicos, datos individuales ni credenciales.** El código original tiene [licencia MIT](LICENSE). Las fuentes externas conservan sus condiciones de acceso y uso.
