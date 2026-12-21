@@ -31,11 +31,19 @@ python -m unittest discover -s tests -v
 
 The [offline audit](reproduce.py) verifies file checksums and recomputes multiple-testing adjustments, fold changes, permutation probabilities and changes in prediction error from aggregate results. It also exposes a function for scoring a new pseudobulk sample. A passing audit says nothing about the correctness of upstream cell labels, confounder control or raw-data processing.
 
+## Rebuild the signature from the source studies
+
+```sh
+python cultures.py --download
+```
+
+[This script](cultures.py) retrieves [six pinned GEO files](evidence/geo.tsv) totaling about 12 MB. It recomputes all ten paired culture contrasts, tests 21,039 shared genes and reconstructs the exact rank and direction of the 200 genes. Only the Python standard library is required. Run `python cultures.py` again to use the verified local cache. See [the methods](docs/METHODS.md#1-culture-response) for how lines and replicates differ.
+
 ## Where a collaborator can make a difference
 
-- **Single-cell analysts** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.
-- **Statisticians** can test whether missing tissue measurements or shared changes in RNA quality explain the memory results. Keep the donor as the unit of inference.
-- **Neuroscientists** can identify public datasets with measurements before stimulation, during it and after recovery, ideally including an independent functional readout.
+- **[Single-cell analysts](https://github.com/ratonxi/hacking-alzheimers/issues/1)** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.
+- **[Statisticians](https://github.com/ratonxi/hacking-alzheimers/issues/2)** can test whether missing tissue measurements or shared changes in RNA quality explain the memory results. Keep the donor as the unit of inference.
+- **[Neuroscientists](https://github.com/ratonxi/hacking-alzheimers/issues/3)** can identify public datasets with measurements before stimulation, during it and after recovery, ideally including an independent functional readout.
 - **Reviewers** can examine [the most fragile assumptions](docs/METHODS.md#failure-modes) or submit a failed replication. Negative results are welcome.
 
 Please read [how to contribute](CONTRIBUTING.md) before sharing anything. **Never upload medical records, participant-level data or credentials.** Use public accessions and aggregate estimates.

@@ -27,6 +27,14 @@ python -m unittest discover -s tests -v
 
 La [comprobación](reproduce.py) verifica las huellas de las tablas y recalcula ajustes estadísticos, cambios relativos, probabilidades de permutación y cambios del error de predicción. Para repetir los modelos por persona hay que partir de las [fuentes originales](docs/SOURCES.md) y respetar sus condiciones.
 
+## Reproduce los cultivos desde las fuentes
+
+```sh
+python cultures.py --download
+```
+
+[El programa](cultures.py) descarga [seis archivos de GEO](evidence/geo.tsv) de unos 12 MB en total. Vuelve a calcular los diez contrastes, examina 21.039 genes comunes a los dos estudios y comprueba la dirección y el puesto de los 200 genes del índice. Funciona con la biblioteca estándar de Python. Una vez descargados los datos, basta con `python cultures.py`.
+
 ## Cómo ayudar
 
 Nos interesa repetir el resultado en otra cohorte, investigar el efecto de la calidad del tejido y encontrar series públicas con medidas funcionales antes, durante y después de un estímulo. También necesitamos que se publiquen las réplicas que fallen. Puedes escribir en español o en inglés en [las tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues).
