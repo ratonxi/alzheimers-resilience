@@ -93,6 +93,8 @@ Una [comprobación posterior](evidence/selection.tsv) explica parte de la fragil
 
 [¿Qué ocurre si otra pista compite con la respuesta?](studies/simulation-controls/README.md) En 1.024 preguntas las respuestas pasaron de 370 a 686, mientras los aciertos bajaron de 323 a 266. La segunda serie de redes mostró el mismo patrón. Se puede recalcular desde los recuentos de disparos simulados.
 
+[Sigue los aciertos y errores entre dos condiciones](studies/branch-effects/README.md#en-español). En la primera de dos series los pares correctos pasan de 8 a 503 de 4.096 al cambiar una conductancia con ayuda a ambas opciones. Sin la ayuda, los aciertos individuales caen de 2.391 a 815 de 8.192. La tabla distingue los errores corregidos de los que se convierten en silencio.
+
 ## Qué hemos probado ya
 
 El [archivo de investigación](archive/README.md) contiene **638 notas, 1.196 programas y 122 tablas seleccionadas** organizados en 28 grupos. Incluye hipótesis descartadas, resultados negativos y planes pendientes. Puedes empezar por el [sesgo al contar las células supervivientes](archive/topics/resistencia19.md), [la evidencia genética y de tejido](archive/topics/R84.md) o [los controles del índice de actividad](archive/topics/R90.md). Algunos programas necesitan datos intermedios o módulos externos. Ejecuta `python verify_archive.py` para comprobar la integridad del archivo sin ejecutar el código histórico.

@@ -26,13 +26,14 @@ COMMANDS = {
     "agreement": ("studies/mouse-agreement/audit.py",),
     "retention": ("studies/memory-tradeoff/verify.py",),
     "controls": ("studies/simulation-controls/verify.py",),
+    "branches": ("studies/branch-effects/verify.py",),
     "arrays": ("studies/synthetic-memory/r8_gpu_verificar.py",),
     "atlas": ("studies/atlas-replication/lookup.py", "--audit"),
     "stimulation": ("studies/activity-screen/screen.py", "--audit"),
 }
 MANIFESTS = (
     "activity-screen", "atlas-replication", "atp8b1", "culture-response",
-    "marker-selection", "memory-tradeoff", "molecule-retention", "regulator-response",
+    "branch-effects", "marker-selection", "memory-tradeoff", "molecule-retention", "regulator-response",
     "mouse-agreement", "shared-reference", "simulation-controls", "stress-recovery", "uk-temporal",
 )
 NAMES = ("files", *COMMANDS)

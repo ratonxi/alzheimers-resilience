@@ -30,6 +30,7 @@ The example runs three checks. Remove `--only` to run the full set. Use `--json`
 | `agreement` | Two-way agreement of mouse genotype and treatment changes across sexes | [Mouse agreement](../studies/mouse-agreement/README.md) |
 | `retention` | Contrasts between retaining an association and switching to a new one | [Memory trade-off](../studies/memory-tradeoff/README.md) |
 | `controls` | Rescoring simulated answers, including wrong choices and silence | [Simulation controls](../studies/simulation-controls/README.md) |
+| `branches` | Effects of changing two gains separately and matched transitions between simulated answers | [Paired question task](../studies/branch-effects/README.md) |
 | `arrays` | The synthetic inventory, including eight simulated result arrays | [Synthetic memory](../studies/synthetic-memory/README.md) |
 | `atlas` | The adjustment for multiple comparisons in the adult tissue screen | [Adult atlas](../studies/atlas-replication/README.md) |
 | `stimulation` | Multiple-testing adjustments and coverage of the culture screen | [RNA screen](../studies/activity-screen/README.md) |

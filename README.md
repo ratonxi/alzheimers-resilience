@@ -93,6 +93,8 @@ In a [separate set of synthetic memory experiments](studies/synthetic-memory/REA
 
 [What if a third cue competes for the answer?](studies/simulation-controls/README.md) Responses rose from 370 to 686 out of 1,024 questions while correct answers fell from 323 to 266. A second simulation series showed the same pattern. The independent analysis starts from the spike counts.
 
+[Track the answers that changed](studies/branch-effects/README.md). In the first of two series, fully correct pairs rose from 8 to 503 of 4,096 when both choices received extra input. Without it, individual correct answers fell from 2,391 to 815 of 8,192. The matched table shows which errors became correct and which became silence.
+
 ## Explore the history behind these tests
 
 The [research archive](archive/README.md) contains **638 research notes, 1,196 scripts and 122 selected tables** in 28 groups. Most notes are in Spanish. Follow the [surviving-cell analyses](archive/topics/resistencia19.md), [brain tissue and genetic evidence](archive/topics/R84.md) or [trials of the score](archive/topics/R90.md). These include unfinished plans, alternative models, negative findings and corrections. Some require intermediate data or modules that are absent from this release. Use `python verify_archive.py` to verify the collection without executing the archived code.
