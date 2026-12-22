@@ -22,6 +22,7 @@ The example runs three checks. Remove `--only` to run the full set. Use `--json`
 | `tests` | Small examples, edge cases, the UK six-test family and other checks in the test suite | [UK temporal cortex](../studies/uk-temporal/README.md) |
 | `cultures` | Matched changes in 20 culture pools and their batch structure | [Stimulated cultures](../studies/culture-response/README.md) |
 | `regulators` | Responses in two cell lines under alternative selection rules | [Cell line experiment](../studies/regulator-response/README.md) |
+| `stress` | Coverage, changes after stress and the direction of RNA trajectories | [Recovery time course](../studies/stress-recovery/README.md) |
 | `selection` | Agreement with labels, inclusion and score differences in adult tissue | [Marker selection](../studies/marker-selection/README.md) |
 | `detection` | Losses and gains from changing the chance of retaining molecules | [Detection model](../studies/molecule-retention/README.md) |
 | `chromatin` | Reported estimates and checks for two accessible regions | [ATP8B1](../studies/atp8b1/README.md) |

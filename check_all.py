@@ -18,6 +18,7 @@ COMMANDS = {
     "tests": ("-m", "unittest", "discover", "-s", "tests", "-q"),
     "cultures": ("studies/culture-response/audit.py",),
     "regulators": ("studies/regulator-response/audit.py",),
+    "stress": ("studies/stress-recovery/audit.py",),
     "selection": ("studies/marker-selection/audit.py",),
     "detection": ("studies/molecule-retention/audit.py",),
     "chromatin": ("studies/atp8b1/audit.py",),
@@ -32,7 +33,7 @@ COMMANDS = {
 MANIFESTS = (
     "activity-screen", "atlas-replication", "atp8b1", "culture-response",
     "marker-selection", "memory-tradeoff", "molecule-retention", "regulator-response",
-    "mouse-agreement", "shared-reference", "simulation-controls", "uk-temporal",
+    "mouse-agreement", "shared-reference", "simulation-controls", "stress-recovery", "uk-temporal",
 )
 NAMES = ("files", *COMMANDS)
 
