@@ -6,7 +6,7 @@
 
 **[Download the offline explorer](https://github.com/ratonxi/alzheimers-resilience/releases/download/v0.4.1/alzheimers-resilience.html)** · One HTML file, 46.6 MB, English and Spanish. Search 30,240 gene labels and export results. [Guide and source code](explorer/README.md)
 
-**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb)** · Look up genes, compare responses after stress or remove support in a simulated memory task. Select `all` in cell 8 to run 18 checks on a CPU. [Read the notebook](notebooks/first-checks.ipynb) · [Fixed data and code](https://github.com/ratonxi/alzheimers-resilience/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
+**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb)** · Look up genes, compare responses after stress or remove support in a simulated memory task. Select `all` in cell 8 to run 18 checks on a CPU. [Read the notebook](notebooks/first-checks.ipynb) · [Fixed data and code](https://github.com/ratonxi/alzheimers-resilience/tree/d4e5a63fdbf3c101de59c0a76a6d68bc6ded87e4)
 
 Independent, AI-assisted research. These are exploratory analyses. We report failed predictions and sensitivity checks alongside positive results. No result here establishes that a treatment restores memory or reverses Alzheimer's disease.
 

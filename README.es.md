@@ -6,7 +6,7 @@
 
 **[Descargar el explorador sin conexión](https://github.com/ratonxi/alzheimers-resilience/releases/download/v0.4.1/alzheimers-resilience.html)** · Un archivo HTML de 46,6 MB en español e inglés. Busca entre 30.240 etiquetas de genes y exporta los resultados. [Guía y código](explorer/README.md)
 
-**[Comprobar los resultados en Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb)** · Busca genes, compara la respuesta al estrés o retira la ayuda en una prueba de memoria simulada. Elige `all` en la celda 8 para ejecutar las 18 comprobaciones con una CPU. [Ver el cuaderno](notebooks/first-checks.ipynb) · [Versión fija de datos y código](https://github.com/ratonxi/alzheimers-resilience/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
+**[Comprobar los resultados en Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb)** · Busca genes, compara la respuesta al estrés o retira la ayuda en una prueba de memoria simulada. Elige `all` en la celda 8 para ejecutar las 18 comprobaciones con una CPU. [Ver el cuaderno](notebooks/first-checks.ipynb) · [Versión fija de datos y código](https://github.com/ratonxi/alzheimers-resilience/tree/d4e5a63fdbf3c101de59c0a76a6d68bc6ded87e4)
 
 Proyecto independiente de investigación con ayuda de IA. Compartimos los resultados favorables, las predicciones fallidas y las comprobaciones que nos hicieron cambiar de opinión. Ninguno demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
 
