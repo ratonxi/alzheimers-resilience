@@ -24,6 +24,8 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 
 En [otras 20 mezclas de cultivos](studies/culture-response/README.md) subió el índice en las inhibitorias a una hora y la razón VGF/SCG2 a seis horas en todas las mezclas. Se cumplieron [las seis predicciones](studies/regulator-response/PLAN.md) en las dos líneas de un experimento separado de la misma publicación. Los resultados sobre reguladores dependían de cómo se elegían las células. Las dos líneas compartían biblioteca en cada condición y hora.
 
+[Busca cualquier gen en 301.928 comparaciones de ARN](studies/activity-screen/README.md). Pudimos contrastar 70.355 resultados entre tres experimentos. VGF y SCG2 subieron de manera consistente a las cuatro o seis horas. ATP8B1 bajó en las 19 mezclas excitatorias elegibles en uno de los experimentos. Los otros dos discrepan.
+
 **[Consulta cualquier gen del análisis de Seattle y Chicago](studies/atlas-replication/README.md)** · Publicamos las 421.036 comparaciones por gen, clase y estadio. La bajada de VGF en VIP es más clara en Chicago que en Seattle. Al corregir por todas las comparaciones de ambos atlas, ninguna combinación de gen y clase supera la prueba de replicación.
 
 **[Nueva comprobación en 53 donantes del Reino Unido](studies/uk-temporal/README.md)** · Publicamos seis predicciones antes de hacer los cálculos. Las seis estimaciones apuntaron en la dirección prevista y ninguna superó la corrección por pruebas múltiples. En la comparación de VGF en neuronas VIP quedaron 44 personas. El número total de núcleos recuperados ayuda a explicar a quién dejó fuera el filtro.

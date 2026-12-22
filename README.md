@@ -26,6 +26,8 @@ These numbers are our analyses of the [original studies](docs/SOURCES.md). The c
 
 In [20 additional culture pools](studies/culture-response/README.md) the inhibitory score rose at one hour and VGF/SCG2 rose at six hours in every pool. [All six predictions](studies/regulator-response/PLAN.md) held in both lines of a separate experiment in the same publication. The apparent regulatory effects were sensitive to cell selection. The two lines shared a library at each condition and time.
 
+[Look up a gene in 301,928 RNA comparisons](studies/activity-screen/README.md). We compared 70,355 results across three experiments. VGF and SCG2 rose consistently at later times. ATP8B1 decreased in all 19 eligible excitatory pools in one experiment, but the other two studies disagreed.
+
 **[Explore the full RNA screen](studies/atlas-replication/README.md)** · Search 421,036 associations by gene, class and pathology stage. VGF in VIP neurons fell more clearly in Chicago than in Seattle. No gene and class pair passed correction for a shared effect across both atlases.
 
 **[UK temporal cortex follow-up](studies/uk-temporal/README.md)** · Six tests were posted before the fits. All six estimates pointed in the predicted direction and none passed Holm correction. A coverage analysis explains why using a minimum number of VIP nuclei can exclude more people with AD.
