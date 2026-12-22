@@ -28,13 +28,18 @@
 </header>
 <noscript><p>JavaScript is required for offline lookup. Para explorar los datos sin conexión, activa JavaScript.</p></noscript>
 <main class="page" hidden>
+  <div class="views" role="group" aria-label="View / Vista">
+    <button data-view="brain" aria-pressed="true" data-i="brain">Adult tissue</button>
+    <button data-view="culture" aria-pressed="false" data-i="culture">Cultures</button>
+    <button data-view="loss" aria-pressed="false" data-i="loss">Measurement</button>
+  </div>
   <section class="intro">
     <div>
       <div class="kicker" data-i="kicker">HUMAN BRAIN TISSUE</div>
       <h1 data-i="title">RNA across two atlases</h1>
       <p class="deck" id="deck"></p>
     </div>
-    <div class="tools">
+    <div class="tools" id="searchBox">
       <label for="gene" data-i="search">Find a gene</label>
       <div class="box">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg>
@@ -47,22 +52,33 @@
       </div>
       <div id="hint" role="status"></div>
     </div>
+    <div id="setRate" hidden>
+      <p class="rateLabel" data-i="retain"></p>
+      <div class="pair rates" role="group" aria-label="RNA retained / ARN retenido">
+        <button data-rate="100">100%</button><button data-rate="90">90%</button><button data-rate="75">75%</button>
+        <button data-rate="50">50%</button><button data-rate="25">25%</button>
+      </div>
+    </div>
   </section>
   <section id="panel" aria-labelledby="selected">
     <div class="topline">
-      <div><h2 id="selected"></h2><p id="subtitle"></p></div>
+      <div><h2 id="selected" aria-live="polite"></h2><p id="subtitle"></p></div>
       <div>
-        <div class="pair stage" role="group" aria-label="Pathology / Patología">
+        <div id="stages" class="pair stage" role="group" aria-label="Pathology / Patología">
           <button data-stage="early" data-i="early" aria-pressed="false">Early</button>
           <button data-stage="late" data-i="late" aria-pressed="true">Advanced</button>
         </div>
+        <div id="periods" class="pair stage" role="group" aria-label="Hours / Horas" hidden>
+          <button data-interval="0_1">0–1 h</button><button data-interval="0_6">0–6 h</button><button data-interval="1_6">1–6 h</button>
+        </div>
       </div>
     </div>
-    <div class="legend">
-      <div><span class="key seattle"></span>Seattle <span class="key chicago"></span>Chicago</div>
+    <div class="legend" id="legend">
+      <div id="key"><span class="key seattle"></span>Seattle <span class="key chicago"></span>Chicago</div>
       <span data-i="legend">Points show estimates. Lines show 95% confidence intervals.</span>
     </div>
     <div id="chart" role="table" aria-label="RNA estimates / Estimaciones de ARN"></div>
+    <div id="special" hidden></div>
     <div class="chartfoot">
       <button id="pool" class="plain" aria-expanded="false"></button>
       <button id="save" class="plain" data-i="save">Export selection ↓</button>
@@ -89,6 +105,7 @@
 <p id="error" role="alert" hidden></p>
 <script type="application/json" id="meta">{{INDEX}}</script>
 <script type="application/octet-stream" id="records">{{RECORDS}}</script>
+<script type="application/octet-stream" id="assays">{{CULTURE}}</script>
 <script>
 {{SCRIPT}}
 </script>
