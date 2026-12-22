@@ -44,6 +44,10 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 
 </details>
 
+## Cuándo parece que un cambio se revierte
+
+Al estudiar [proteínas del hipocampo de ratones tratados con P7C3-A20](studies/shared-reference/README.md#en-español), vimos que usar dos veces el mismo grupo de referencia puede hacer que dos cambios parezcan compensarse. Al separar las muestras, nuestro indicador de cambios opuestos bajó **un 72,3 % en hembras y un 59,5 % en machos**. En ninguno de los dos casos destacaba frente a los repartos aleatorios de las etiquetas. Estos porcentajes no miden una mejoría de memoria. [Comprueba los 504 repartos](studies/shared-reference/aggregates/reference_permutations.tsv).
+
 ## Compruébalo
 
 Con Python 3.10 o posterior, sin instalar dependencias ni solicitar datos personales, ejecuta desde la carpeta del proyecto los siguientes comandos.
