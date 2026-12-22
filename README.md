@@ -82,6 +82,8 @@ In a [separate set of synthetic memory experiments](studies/synthetic-memory/REA
 
 [Test what happens when two cues conflict](studies/memory-tradeoff/README.md). In 5,120 simulated decisions a change that helped the network switch answers also reduced its ability to keep an answer under ambiguity. On two systems the total number of joint successes differed by just one, but 125 individual decisions changed.
 
+[What if a third cue competes for the answer?](studies/simulation-controls/README.md) Responses rose from 370 to 686 out of 1,024 questions while correct answers fell from 323 to 266. A second simulation series showed the same pattern. The independent analysis starts from the spike counts.
+
 ## Explore the history behind these tests
 
 The [research archive](archive/README.md) contains **638 research notes, 1,196 scripts and 122 selected tables** in 28 groups. Most notes are in Spanish. Follow the [surviving-cell analyses](archive/topics/resistencia19.md), [brain tissue and genetic evidence](archive/topics/R84.md) or [trials of the score](archive/topics/R90.md). These include unfinished plans, alternative models, negative findings and corrections. Some require intermediate data or modules that are absent from this release. Use `python verify_archive.py` to verify the collection without executing the archived code.

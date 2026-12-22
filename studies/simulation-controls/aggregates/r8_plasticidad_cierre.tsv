@@ -1,0 +1,9 @@
+serie	corriente	pregunta	medida	ordenes	redes	inicial	final	suma	error_entero
+origen	original	sin_apoyo	margen_doble	24	128	0	0	0	0
+origen	original	sin_apoyo	margen	24	128	0	-0.001953125	-0.001953125	0
+origen	original	con_apoyo	margen_doble	24	128	0	0.01171875	0.01171875	0
+origen	original	con_apoyo	margen	24	128	0.0107421875	0.0126953125	0.001953125	0
+origen	reducida	sin_apoyo	margen_doble	24	128	0	0	0	0
+origen	reducida	sin_apoyo	margen	24	128	0	0	0	0
+origen	reducida	con_apoyo	margen_doble	24	128	0	0.005859375	0.005859375	0
+origen	reducida	con_apoyo	margen	24	128	0	0.0009765625	0.0009765625	0
