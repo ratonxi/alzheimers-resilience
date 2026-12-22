@@ -1,6 +1,6 @@
 # A stress test for a neuronal stimulation score
 
-22 December 2026 UTC · [GSE276986](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276986) · [Rhine et al.](https://pubmed.ncbi.nlm.nih.gov/40456907/) · [Recovery data search](https://github.com/ratonxi/hacking-alzheimers/issues/3)
+22 December 2026 UTC · [GSE276986](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276986) · [Rhine et al.](https://pubmed.ncbi.nlm.nih.gov/40456907/) · [Recovery data search](https://github.com/ratonxi/alzheimers-resilience/issues/3)
 
 We have read the study's description of stress and RNA metabolism, the sample annotations, column order and identifier format. We know the results from the earlier stimulation studies. We wrote this plan before computing scores or target changes in this dataset. The question is whether markers selected for depolarization can also move during and after a different stress. A return of RNA towards baseline is distinct from recovery of electrical function.
 

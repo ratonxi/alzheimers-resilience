@@ -1,12 +1,12 @@
-# Hacking Alzheimer's
+# Alzheimer’s Resilience Project
 
 **Can surviving neurons still respond when memory declines?** We study human brain tissue, stimulated neurons in culture and simulated memory networks. Our first question is how to tell a change in a cell from a change in which cells we can measure.
 
-[Español](README.es.md) · [Four hypotheses](docs/QUESTIONS.md) · [Methods and limitations](docs/METHODS.md) · [Data sources](docs/SOURCES.md) · [Contribute](CONTRIBUTING.md) · [Open questions](https://github.com/ratonxi/hacking-alzheimers/issues)
+[Español](README.es.md) · [Four hypotheses](docs/QUESTIONS.md) · [Methods and limitations](docs/METHODS.md) · [Data sources](docs/SOURCES.md) · [Contribute](CONTRIBUTING.md) · [Open questions](https://github.com/ratonxi/alzheimers-resilience/issues)
 
-**[Download the offline explorer](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · One HTML file, 46.6 MB, English and Spanish. Search 30,240 gene labels and export results. [Guide and source code](explorer/README.md)
+**[Download the offline explorer](https://github.com/ratonxi/alzheimers-resilience/releases/download/v0.4.1/alzheimers-resilience.html)** · One HTML file, 46.6 MB, English and Spanish. Search 30,240 gene labels and export results. [Guide and source code](explorer/README.md)
 
-**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb)** · Look up genes, compare responses after stress or remove support in a simulated memory task. Select `all` in cell 8 to run 18 checks on a CPU. [Read the notebook](notebooks/first-checks.ipynb) · [Fixed data and code](https://github.com/ratonxi/hacking-alzheimers/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
+**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb)** · Look up genes, compare responses after stress or remove support in a simulated memory task. Select `all` in cell 8 to run 18 checks on a CPU. [Read the notebook](notebooks/first-checks.ipynb) · [Fixed data and code](https://github.com/ratonxi/alzheimers-resilience/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
 
 Independent, AI-assisted research. These are exploratory analyses. We report failed predictions and sensitivity checks alongside positive results. No result here establishes that a treatment restores memory or reverses Alzheimer's disease.
 
@@ -18,7 +18,7 @@ Open **Measurement** and switch from 100% to 50%. The same 1,101,079 neuronal nu
 - [Inspect the two denominators in a culture experiment](studies/regulator-response/README.md). Our rule selected 1,191 inhibitory cells at baseline and 1,617 six hours later. The study's own labels went from 2,497 to 2,210. Over 99% of selected cells agreed with the labels at both times.
 - [Repeat the selection check in adult tissue](studies/marker-selection/README.md). The filter retained 54–79% of labelled nuclei across groups. Only one of ten tests passed correction, a score difference in Chicago excitatory cells that did not repeat in the UK.
 
-**An accessible first contribution** is to [find a study that measures recovery after stimulation](https://github.com/ratonxi/hacking-alzheimers/issues/3). A public accession, time points and a reason the dataset can distinguish recovery from selection would help.
+**An accessible first contribution** is to [find a study that measures recovery after stimulation](https://github.com/ratonxi/alzheimers-resilience/issues/3). A public accession, time points and a reason the dataset can distinguish recovery from selection would help.
 
 ## What repeats across experiments?
 
@@ -58,8 +58,8 @@ In a [second test across 2,692 matched symbols](studies/mouse-agreement/README.m
 Use Python 3.10 or later. No account, package installation, GPU or download of participant data is required after cloning.
 
 ```sh
-git clone https://github.com/ratonxi/hacking-alzheimers.git
-cd hacking-alzheimers
+git clone https://github.com/ratonxi/alzheimers-resilience.git
+cd alzheimers-resilience
 python reproduce.py
 python -m unittest discover -s tests -v
 ```
@@ -101,9 +101,9 @@ The [research archive](archive/README.md) contains **638 research notes, 1,196 s
 
 ## Where a collaborator can make a difference
 
-- **[Single-cell analysts](https://github.com/ratonxi/hacking-alzheimers/issues/1)** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.
-- **[Statisticians](https://github.com/ratonxi/hacking-alzheimers/issues/2)** can test whether missing tissue measurements or shared changes in RNA quality explain the memory results. Keep the donor as the unit of inference.
-- **[Neuroscientists](https://github.com/ratonxi/hacking-alzheimers/issues/3)** can identify public datasets with measurements before stimulation, during it and after recovery, ideally including an independent functional readout.
+- **[Single-cell analysts](https://github.com/ratonxi/alzheimers-resilience/issues/1)** can try the fixed score in an untouched cohort and compare against genes matched for expression, detection and cell subtype.
+- **[Statisticians](https://github.com/ratonxi/alzheimers-resilience/issues/2)** can test whether missing tissue measurements or shared changes in RNA quality explain the memory results. Keep the donor as the unit of inference.
+- **[Neuroscientists](https://github.com/ratonxi/alzheimers-resilience/issues/3)** can identify public datasets with measurements before stimulation, during it and after recovery, ideally including an independent functional readout.
 - **Reviewers** can examine [the most fragile assumptions](docs/METHODS.md#failure-modes) or submit a failed replication. Negative results are welcome.
 
 Please read [how to contribute](CONTRIBUTING.md) before sharing anything. **Never upload medical records, participant-level data or credentials.** Use public accessions and aggregate estimates.

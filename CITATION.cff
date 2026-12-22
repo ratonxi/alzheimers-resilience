@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Cite this software and the original source studies listed in docs/SOURCES.md. Include the commit and the analysis you used."
-title: "Hacking Alzheimer's"
+title: "Alzheimer’s Resilience Project"
 type: software
 authors:
-  - name: "Hacking Alzheimer's contributors"
-repository-code: "https://github.com/ratonxi/hacking-alzheimers"
+  - name: "Alzheimer’s Resilience Project contributors"
+repository-code: "https://github.com/ratonxi/alzheimers-resilience"
 license: MIT
 keywords:
   - Alzheimer's disease

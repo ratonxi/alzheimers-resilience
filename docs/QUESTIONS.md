@@ -38,8 +38,8 @@ Los [seis genes originales](../archive/notes/datos16/LEEME.md) se podían medir 
 
 ## Help with one question · Elige una tarea
 
-- [Find a recovery dataset · Localizar datos de recuperación](https://github.com/ratonxi/hacking-alzheimers/issues/3). A public accession and a description of the time points are enough to start. Basta con una referencia pública y los momentos de medición.
-- [Audit tissue availability · Revisar qué muestras faltan](https://github.com/ratonxi/hacking-alzheimers/issues/2).
-- [Test the frozen 200-gene score independently · Contrastar el índice de 200 genes en otra cohorte](https://github.com/ratonxi/hacking-alzheimers/issues/1).
+- [Find a recovery dataset · Localizar datos de recuperación](https://github.com/ratonxi/alzheimers-resilience/issues/3). A public accession and a description of the time points are enough to start. Basta con una referencia pública y los momentos de medición.
+- [Audit tissue availability · Revisar qué muestras faltan](https://github.com/ratonxi/alzheimers-resilience/issues/2).
+- [Test the frozen 200-gene score independently · Contrastar el índice de 200 genes en otra cohorte](https://github.com/ratonxi/alzheimers-resilience/issues/1).
 
 [Contribution guide · Guía de colaboración](../CONTRIBUTING.md) · Please share public references and aggregate results only. Comparte únicamente fuentes públicas y resultados agregados.

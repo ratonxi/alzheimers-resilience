@@ -1,6 +1,6 @@
 # Can an apparent change in neuron counts come from measurement alone?
 
-[Plan before calculation](https://github.com/ratonxi/hacking-alzheimers/blob/5fb37dc81c481bc31908729452d7b3c8232b6a26/studies/molecule-retention/PLAN.md) · [Expected counts](aggregates/r90_marker_thin_totals.tsv) · [Equal weights per person](aggregates/r90_marker_thin_people.tsv) · [Resumen en español](#en-español)
+[Plan before calculation](https://github.com/ratonxi/alzheimers-resilience/blob/5fb37dc81c481bc31908729452d7b3c8232b6a26/studies/molecule-retention/PLAN.md) · [Expected counts](aggregates/r90_marker_thin_totals.tsv) · [Equal weights per person](aggregates/r90_marker_thin_people.tsv) · [Resumen en español](#en-español)
 
 We kept the same **1,101,079 neuronal nuclei** in two datasets. We calculated what an RNA marker filter would select if each observed molecule had a 50% chance of still being read. The apparent inhibitory to excitatory count ratio rose by **23.9% in the UK and 22.4% in Chicago**. The increase occurred in 36 of 40 and 106 of 108 people, respectively. The set of nuclei in the experiment never changed.
 

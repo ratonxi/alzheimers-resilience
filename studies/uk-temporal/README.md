@@ -2,7 +2,7 @@
 
 **Zero of six tests passed Holm correction.** VGF in VIP neurons showed the largest evidence for an AD versus control difference. Its sign agreed with two earlier analyses, and its confidence interval before correction excluded zero. The adjusted p value was 0.0835. These data leave the magnitude and reproducibility open.
 
-[Plan on GitHub before these fits](https://github.com/ratonxi/hacking-alzheimers/blob/b10ffd720ef39683b4c035b487f29a44a3827686/studies/uk-temporal/PLAN.md) · [Full results](aggregates/r90_uk_results.tsv) · [Follow-up design](FOLLOWUP.md) · [Coverage](aggregates/r90_uk_coverage.tsv) · [Selection checks](aggregates/r90_uk_selection.tsv)
+[Plan on GitHub before these fits](https://github.com/ratonxi/alzheimers-resilience/blob/b10ffd720ef39683b4c035b487f29a44a3827686/studies/uk-temporal/PLAN.md) · [Full results](aggregates/r90_uk_results.tsv) · [Follow-up design](FOLLOWUP.md) · [Coverage](aggregates/r90_uk_coverage.tsv) · [Selection checks](aggregates/r90_uk_selection.tsv)
 
 We reanalysed the processed middle temporal gyrus data in [GSE297004](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297004) from UK brain banks. Please credit the [original research team](https://pubmed.ncbi.nlm.nih.gov/40467545/) and the donors. The original paper investigated other questions. This series had already been explored here for other transcripts and cell groups. Its diagnosis labels differ from the stage definitions in the US atlases.
 

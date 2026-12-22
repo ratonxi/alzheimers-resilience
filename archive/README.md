@@ -9,7 +9,7 @@ This collection contains original project materials in Spanish, grouped by the q
 - **Para revisar qué se planeó**, empieza por las notas. Comprueba qué resultados ya se conocían al redactar cada plan. La fecha que figura en una nota es la del proyecto. La publicación conjunta en GitHub no acredita un registro prospectivo externo.
 - **Para comprobar una cifra**, busca el nombre del archivo en el [índice TSV](INDEX.tsv). Sus columnas identifican la serie, el contenido, el tamaño en bytes, la huella SHA-256 y la ruta. El mismo conjunto de datos aparece en varias carpetas. Dos análisis de las mismas personas cuentan como evidencia relacionada.
 - **Para reconstruir un análisis**, revisa el programa y sus entradas antes de ejecutarlo. Estos programas conservan la organización interna del proyecto y a menudo requieren archivos intermedios, dependencias, rutas o módulos que no se distribuyen. Algunos descargan ficheros grandes o escriben resultados. Trabaja sobre copias en un entorno aislado. Los nombres de archivos sin enlace son pistas de procedencia.
-- **Para proponer una réplica**, especifica la población, la medida, el sentido esperado, la unidad de análisis, los controles negativos y qué resultado cambiaría la conclusión. [Abre una tarea](https://github.com/ratonxi/hacking-alzheimers/issues) en español o en inglés. No publiques registros médicos ni filas de participantes.
+- **Para proponer una réplica**, especifica la población, la medida, el sentido esperado, la unidad de análisis, los controles negativos y qué resultado cambiaría la conclusión. [Abre una tarea](https://github.com/ratonxi/alzheimers-resilience/issues) en español o en inglés. No publiques registros médicos ni filas de participantes.
 
 ## Recorridos recomendados
 

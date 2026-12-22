@@ -1,6 +1,6 @@
 # Does the culture selection problem carry over to adult tissue?
 
-[Ten tests fixed before this comparison](https://github.com/ratonxi/hacking-alzheimers/blob/ca1ab75cd75805c3edfb65feedcfe007a38d74d8/studies/marker-selection/PLAN.md) · [Primary results](aggregates/r90_marker_primary.tsv) · [All estimates](aggregates/r90_marker_checks.tsv) · [All denominators](aggregates/r90_marker_support.tsv) · [Resumen en español](#en-español)
+[Ten tests fixed before this comparison](https://github.com/ratonxi/alzheimers-resilience/blob/ca1ab75cd75805c3edfb65feedcfe007a38d74d8/studies/marker-selection/PLAN.md) · [Primary results](aggregates/r90_marker_primary.tsv) · [All estimates](aggregates/r90_marker_checks.tsv) · [All denominators](aggregates/r90_marker_support.tsv) · [Resumen en español](#en-español)
 
 We started with **1,101,079 neuronal nuclei already classified by two studies**. We applied the [same five-marker rule as in culture](../regulator-response/README.md). Over 99% of selected nuclei agreed with the original broad class, but the rule missed between 21% and 46% of each labelled group. This affects what we measure even in tissue that has already been sampled.
 

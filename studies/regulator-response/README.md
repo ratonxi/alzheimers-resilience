@@ -1,6 +1,6 @@
 # A marker filter can reverse a cell count trend
 
-[Plan posted before reading the expression data](https://github.com/ratonxi/hacking-alzheimers/blob/7a9fd7392e8834e03a49ab90122ac5d6c115e38e/studies/regulator-response/PLAN.md) · [Prediction results](aggregates/r90_ko_wild.tsv) · [Marker overlap](aggregates/r90_ko_overlap.tsv) · [Spanish summary](#en-español)
+[Plan posted before reading the expression data](https://github.com/ratonxi/alzheimers-resilience/blob/7a9fd7392e8834e03a49ab90122ac5d6c115e38e/studies/regulator-response/PLAN.md) · [Prediction results](aggregates/r90_ko_wild.tsv) · [Marker overlap](aggregates/r90_ko_overlap.tsv) · [Spanish summary](#en-español)
 
 We used 89,695 cells in 12 processed libraries from [GSE312445](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312445), a separate RNA experiment from [Liang et al., Science](https://doi.org/10.1126/science.adw3949). The same two cell lines share a library at each condition and time. **Our six pre-specified directional predictions held in both lines.** One striking complication came from how we selected cells.
 

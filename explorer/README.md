@@ -1,6 +1,6 @@
 # Offline RNA explorer · Explorador de ARN sin conexión
 
-**[Download the bilingual HTML / Descargar el HTML bilingüe](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · 46.6 MB · [Sources](../docs/SOURCES.md)
+**[Download the bilingual HTML / Descargar el HTML bilingüe](https://github.com/ratonxi/alzheimers-resilience/releases/download/v0.4.1/alzheimers-resilience.html)** · 46.6 MB · [Sources](../docs/SOURCES.md)
 
 Save the file and open it locally in a current desktop browser. It contains aggregate results, with no sign-in, tracking, server or additional downloads. Only the links to the project need an internet connection. Switch the language, search for a symbol and export the rows you see as a TSV file.
 
@@ -35,8 +35,8 @@ python -m unittest discover -s tests -q
 python explorer/build.py
 ```
 
-Output goes to `results/hacking-alzheimers.html`. Use `--out` to choose another file. The builder refuses to replace a different build. It checks aggregate tables, recomputes the exploratory conjunction adjustment per stage, checks its minima against the [reference summary](../studies/atlas-replication/aggregates/r90_vip_familias.tsv) and checks the packed records. The browser decodes only the requested gene.
+Output goes to `results/alzheimers-resilience.html`. Use `--out` to choose another file. The builder refuses to replace a different build. It checks aggregate tables, recomputes the exploratory conjunction adjustment per stage, checks its minima against the [reference summary](../studies/atlas-replication/aggregates/r90_vip_familias.tsv) and checks the packed records. The browser decodes only the requested gene.
 
 Coefficients, limits and standard errors are packed as 32-bit numbers. Probabilities use 64 bits. TSV exports use rounded values. Use the linked source tables for precise numerical comparisons.
 
-SHA-256 of the distributed HTML at tag `v0.3.0` is `23c8ffc3c742de3733e95d0aee0a0a8daf099850edb7e382a125547653a5a3d8`. The file is 46,619,824 bytes.
+SHA-256 of the distributed HTML at tag `v0.4.1` is `6d3a6a149ced9345b1dbe51f8326dc43900dd57519f470aaaf8b3f9aa7053fb3`. The file is 46,619,960 bytes.

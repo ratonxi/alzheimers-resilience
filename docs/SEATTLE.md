@@ -28,7 +28,7 @@ For an initial check, add `--only Pvalb` to the final command. The source verifi
 
 Use `python reproduce.py` for the separate multiple-testing audit. The predicted quantity is a previously estimated trajectory. Reconstructing it retrospectively from tissue collected at death is not a prospective prognosis or an intervention test.
 
-[Source code](../seattle.py) · [Input verification](../sea_inputs.py) · [Study credits](SOURCES.md) · [Review question](https://github.com/ratonxi/hacking-alzheimers/issues/2)
+[Source code](../seattle.py) · [Input verification](../sea_inputs.py) · [Study credits](SOURCES.md) · [Review question](https://github.com/ratonxi/alzheimers-resilience/issues/2)
 
 ## What changed when five more people were included?
 

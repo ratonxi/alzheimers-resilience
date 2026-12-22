@@ -1,6 +1,6 @@
 # A genotype pattern repeats in both sexes. A treatment pattern is harder to detect.
 
-[En español](#en-español) · [Plan committed before these tests](https://github.com/ratonxi/hacking-alzheimers/blob/bb563c8b17e2dc77e2c241c16f4da3f46d38b576/studies/mouse-agreement/PLAN.md) · [Full table](aggregates/agreement_tests.tsv) · [Source data](https://zenodo.org/records/17455622)
+[En español](#en-español) · [Plan committed before these tests](https://github.com/ratonxi/alzheimers-resilience/blob/bb563c8b17e2dc77e2c241c16f4da3f46d38b576/studies/mouse-agreement/PLAN.md) · [Full table](aggregates/agreement_tests.tsv) · [Source data](https://zenodo.org/records/17455622)
 
 Can we use protein changes measured in female mice to distinguish two groups of male mice and then repeat the test in the other direction?
 

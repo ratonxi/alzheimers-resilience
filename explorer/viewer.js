@@ -129,7 +129,7 @@
   };
   Object.assign(labels.es,{brain:"Tejido adulto",culture:"Cultivos",loss:"Medición",jump:"Ver en",ambiguous:"Hay varias etiquetas con ese nombre. Elige la coincidencia exacta."});
   Object.assign(labels.en,{brain:"Adult tissue",culture:"Cultures",loss:"Measurement",jump:"View in",ambiguous:"Multiple labels match. Choose the exact spelling from the list."});
-  const root = "https://github.com/ratonxi/hacking-alzheimers/tree/v0.3.0/";
+  const root = "https://github.com/ratonxi/alzheimers-resilience/tree/v0.4.1/";
   let lang = navigator.language.toLowerCase().startsWith("es") ? "es" : "en";
   let stage = "late", current = "VGF", pool = false, focusIndex = -1;
   let meta, packed, assays, upperNames, symbols, active = [];
@@ -513,7 +513,7 @@
   }
   function refreshView(){
     const brain=view==="brain",loss=view==="loss";
-    document.title=(loss?word("loss"):current)+" · Hacking Alzheimer's";
+    document.title=(loss?word("loss"):current)+" · Alzheimer’s Resilience Project";
     all("[data-view]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===view));
     all("[data-rate]").forEach(b=>b.setAttribute("aria-pressed",Number(b.dataset.rate)===rate));
     all("[data-interval]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.interval===period));
@@ -555,7 +555,7 @@
   }
   function render() {
     document.documentElement.lang=lang;
-    document.title=current+" · Hacking Alzheimer's";
+    document.title=current+" · Alzheimer’s Resilience Project";
     all("[data-i]").forEach(n=>n.textContent=word(n.dataset.i));
     all("[data-stage]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.stage===stage));
     all("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));

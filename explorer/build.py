@@ -248,5 +248,5 @@ def build(dest):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, default=PROJECT / "results/hacking-alzheimers.html")
+    parser.add_argument("--out", type=Path, default=PROJECT / "results/alzheimers-resilience.html")
     build(parser.parse_args().out)

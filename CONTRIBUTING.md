@@ -2,7 +2,7 @@
 
 We welcome replication attempts, criticism, software fixes, Spanish and English explanations, and null results. You can start by checking one table or one model assumption. No private information is needed.
 
-1. Choose an [open question](https://github.com/ratonxi/hacking-alzheimers/issues) or open an issue before a large analysis. State what result would change your mind.
+1. Choose an [open question](https://github.com/ratonxi/alzheimers-resilience/issues) or open an issue before a large analysis. State what result would change your mind.
 2. Identify the public source, accession and release. Check its terms, cohort overlap and required attribution.
 3. Define the independent unit, inclusion rules, primary outcome, adjustment set, family of tests and validation split before looking at a new outcome. Label later changes. For human studies, split by person across all regions and modalities.
 4. Work outside the checkout for input matrices. Add code, a small synthetic test and aggregate results only. Describe missing data, sensitivity to preprocessing and any failed comparisons.
@@ -14,9 +14,9 @@ Please keep changes respectful and evidence-based. Original code contributions s
 
 ## Reproduce an example in a browser
 
-[Run the bilingual notebook in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb) or [read its source](notebooks/first-checks.ipynb) first. It fetches [a fixed public revision](https://github.com/ratonxi/hacking-alzheimers/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0) into a temporary directory, verifies the commit before running code and leaves your Drive untouched. A CPU is sufficient. The last cell starts with the stress study. Choose `all` to run the [18 checks](docs/CHECKS.md). Include the revision, cell, filters and expected versus observed result when reporting a discrepancy. Keep notebook outputs and metadata out of public submissions.
+[Run the bilingual notebook in Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb) or [read its source](notebooks/first-checks.ipynb) first. It fetches [a fixed public revision](https://github.com/ratonxi/alzheimers-resilience/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0) into a temporary directory, verifies the commit before running code and leaves your Drive untouched. A CPU is sufficient. The last cell starts with the stress study. Choose `all` to run the [18 checks](docs/CHECKS.md). Include the revision, cell, filters and expected versus observed result when reporting a discrepancy. Keep notebook outputs and metadata out of public submissions.
 
-[Abre el cuaderno en Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb) para comprobar un ejemplo con una CPU. Si encuentras una diferencia indica la versión, la celda, los filtros y qué resultado esperabas. Comparte únicamente la información necesaria para reproducirla, sin datos personales ni salidas del cuaderno.
+[Abre el cuaderno en Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb) para comprobar un ejemplo con una CPU. Si encuentras una diferencia indica la versión, la celda, los filtros y qué resultado esperabas. Comparte únicamente la información necesaria para reproducirla, sin datos personales ni salidas del cuaderno.
 
 ## Public by default
 

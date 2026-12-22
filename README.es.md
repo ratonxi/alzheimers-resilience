@@ -1,12 +1,12 @@
-# Hacking Alzheimer's
+# Alzheimer’s Resilience Project
 
 **¿Qué capacidad de respuesta conservan las neuronas que sobreviven al alzhéimer?** Estudiamos tejido cerebral humano, neuronas en cultivo y redes de memoria simuladas. El primer reto es separar los cambios dentro de una neurona de los cambios en qué neuronas conseguimos medir.
 
-[English](README.md) · [Cuatro hipótesis](docs/QUESTIONS.md#en-español) · [Métodos y límites](docs/METHODS.md) · [Fuentes](docs/SOURCES.md) · [Cómo participar](CONTRIBUTING.md) · [Tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues)
+[English](README.md) · [Cuatro hipótesis](docs/QUESTIONS.md#en-español) · [Métodos y límites](docs/METHODS.md) · [Fuentes](docs/SOURCES.md) · [Cómo participar](CONTRIBUTING.md) · [Tareas abiertas](https://github.com/ratonxi/alzheimers-resilience/issues)
 
-**[Descargar el explorador sin conexión](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · Un archivo HTML de 46,6 MB en español e inglés. Busca entre 30.240 etiquetas de genes y exporta los resultados. [Guía y código](explorer/README.md)
+**[Descargar el explorador sin conexión](https://github.com/ratonxi/alzheimers-resilience/releases/download/v0.4.1/alzheimers-resilience.html)** · Un archivo HTML de 46,6 MB en español e inglés. Busca entre 30.240 etiquetas de genes y exporta los resultados. [Guía y código](explorer/README.md)
 
-**[Comprobar los resultados en Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb)** · Busca genes, compara la respuesta al estrés o retira la ayuda en una prueba de memoria simulada. Elige `all` en la celda 8 para ejecutar las 18 comprobaciones con una CPU. [Ver el cuaderno](notebooks/first-checks.ipynb) · [Versión fija de datos y código](https://github.com/ratonxi/hacking-alzheimers/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
+**[Comprobar los resultados en Colab](https://colab.research.google.com/github/ratonxi/alzheimers-resilience/blob/main/notebooks/first-checks.ipynb)** · Busca genes, compara la respuesta al estrés o retira la ayuda en una prueba de memoria simulada. Elige `all` en la celda 8 para ejecutar las 18 comprobaciones con una CPU. [Ver el cuaderno](notebooks/first-checks.ipynb) · [Versión fija de datos y código](https://github.com/ratonxi/alzheimers-resilience/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
 
 Proyecto independiente de investigación con ayuda de IA. Compartimos los resultados favorables, las predicciones fallidas y las comprobaciones que nos hicieron cambiar de opinión. Ninguno demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
 
@@ -18,7 +18,7 @@ En **Medición**, pasa del 100 % al 50 %. Seguimos teniendo los mismos 1.101.079
 - [Compara dos maneras de contar las células de un cultivo](studies/regulator-response/README.md). Nuestra regla seleccionó 1.191 inhibitorias al inicio y 1.617 a las seis horas. Las etiquetas del estudio pasaron de 2.497 a 2.210. Más del 99 % de las células seleccionadas coincidía con sus etiquetas en ambos momentos.
 - [Prueba el mismo filtro en tejido adulto](studies/marker-selection/README.md). Retuvimos entre el 54 % y el 79 % de los núcleos según el grupo. Solo una de diez pruebas superó la corrección, una diferencia en el índice de las excitadoras de Chicago que no se repitió en el Reino Unido.
 
-**Una primera forma de colaborar** es [encontrar un estudio que mida la recuperación tras el estímulo](https://github.com/ratonxi/hacking-alzheimers/issues/3). Basta con indicar la referencia pública, cuándo se hicieron las mediciones y cómo se podría distinguir recuperación de selección.
+**Una primera forma de colaborar** es [encontrar un estudio que mida la recuperación tras el estímulo](https://github.com/ratonxi/alzheimers-resilience/issues/3). Basta con indicar la referencia pública, cuándo se hicieron las mediciones y cómo se podría distinguir recuperación de selección.
 
 ## Qué se repite entre experimentos
 
@@ -56,8 +56,8 @@ En [otra prueba con 2.692 etiquetas comunes](studies/mouse-agreement/README.md#e
 Con Python 3.10 o posterior, sin instalar dependencias ni solicitar datos personales, ejecuta desde la carpeta del proyecto los siguientes comandos.
 
 ```sh
-git clone https://github.com/ratonxi/hacking-alzheimers.git
-cd hacking-alzheimers
+git clone https://github.com/ratonxi/alzheimers-resilience.git
+cd alzheimers-resilience
 python reproduce.py
 python -m unittest discover -s tests -v
 ```
@@ -101,9 +101,9 @@ El [archivo de investigación](archive/README.md) contiene **638 notas, 1.196 pr
 
 ## Cómo ayudar
 
-- [Repetir el análisis en otra cohorte](https://github.com/ratonxi/hacking-alzheimers/issues/1) con controles de expresión, detección y subtipo.
-- [Investigar los datos ausentes](https://github.com/ratonxi/hacking-alzheimers/issues/2) y el papel de la calidad del tejido en el análisis de memoria.
-- [Buscar series públicas que midan recuperación](https://github.com/ratonxi/hacking-alzheimers/issues/3) antes, durante y después de un estímulo.
+- [Repetir el análisis en otra cohorte](https://github.com/ratonxi/alzheimers-resilience/issues/1) con controles de expresión, detección y subtipo.
+- [Investigar los datos ausentes](https://github.com/ratonxi/alzheimers-resilience/issues/2) y el papel de la calidad del tejido en el análisis de memoria.
+- [Buscar series públicas que midan recuperación](https://github.com/ratonxi/alzheimers-resilience/issues/3) antes, durante y después de un estímulo.
 
 También necesitamos las réplicas que fallen. Puedes escribir en español o en inglés. Consulta [cómo participar](CONTRIBUTING.md) y cita [el proyecto](CITATION.cff) y las [fuentes originales](docs/SOURCES.md).
 
