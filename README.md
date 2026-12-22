@@ -24,6 +24,8 @@ These numbers are our analyses of the [original studies](docs/SOURCES.md). The c
 
 [We tested the same filter in adult brain tissue](studies/marker-selection/README.md). Of 1,101,079 previously classified neuronal nuclei, the fraction retained varied from 54% to 79% across groups. Only the RNA score difference for Chicago excitatory cells passed the ten-test correction. It did not repeat in the UK.
 
+[Change the measurement, keep the same neurons](studies/molecule-retention/README.md). If every already observed molecule has a 50% chance of being read, the apparent inhibitory to excitatory ratio after filtering increases by 23.9% in the UK and 22.4% in Chicago. This is a measurement control, with the same nuclei throughout.
+
 In [20 additional culture pools](studies/culture-response/README.md) the inhibitory score rose at one hour and VGF/SCG2 rose at six hours in every pool. [All six predictions](studies/regulator-response/PLAN.md) held in both lines of a separate experiment in the same publication. The apparent regulatory effects were sensitive to cell selection. The two lines shared a library at each condition and time.
 
 [Look up a gene in 301,928 RNA comparisons](studies/activity-screen/README.md). We compared 70,355 results across three experiments. VGF and SCG2 rose consistently at later times. ATP8B1 decreased in all 19 eligible excitatory pools in one experiment, but the other two studies disagreed.

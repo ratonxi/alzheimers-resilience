@@ -22,6 +22,8 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 
 [Probamos el mismo filtro en tejido cerebral adulto](studies/marker-selection/README.md). Con 1.101.079 núcleos neuronales ya clasificados, la fracción retenida varió del 54 % al 79 % según el grupo. Entre diez pruebas solo superó la corrección la diferencia en el índice de ARN de las excitatorias de Chicago. No se repitió en Reino Unido.
 
+[Cambia la medición manteniendo las mismas neuronas](studies/molecule-retention/README.md). Al simular que leemos cada molécula con un 50 % de probabilidad, la razón aparente de inhibitorias frente a excitatorias tras el filtro sube un 23,9 % en Reino Unido y un 22,4 % en Chicago. El conjunto de núcleos permanece intacto.
+
 En [otras 20 mezclas de cultivos](studies/culture-response/README.md) subió el índice en las inhibitorias a una hora y la razón VGF/SCG2 a seis horas en todas las mezclas. Se cumplieron [las seis predicciones](studies/regulator-response/PLAN.md) en las dos líneas de un experimento separado de la misma publicación. Los resultados sobre reguladores dependían de cómo se elegían las células. Las dos líneas compartían biblioteca en cada condición y hora.
 
 [Busca cualquier gen en 301.928 comparaciones de ARN](studies/activity-screen/README.md). Pudimos contrastar 70.355 resultados entre tres experimentos. VGF y SCG2 subieron de manera consistente a las cuatro o seis horas. ATP8B1 bajó en las 19 mezclas excitatorias elegibles en uno de los experimentos. Los otros dos discrepan.
