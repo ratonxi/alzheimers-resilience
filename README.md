@@ -1,14 +1,36 @@
 # Hacking Alzheimer's
 
-**Can surviving neurons still respond when memory declines?** We study how much of a molecular signal reflects the state of surviving cells and how much could arise from which cells were sampled.
+**Can surviving neurons still respond when memory declines?** We study human brain tissue, stimulated neurons in culture and simulated memory networks. Our first question is how to tell a change in a cell from a change in which cells we can measure.
 
 [Español](README.es.md) · [Methods and limitations](docs/METHODS.md) · [Data sources](docs/SOURCES.md) · [Contribute](CONTRIBUTING.md) · [Open questions](https://github.com/ratonxi/hacking-alzheimers/issues)
 
-This is an independent, AI-assisted research project. We share exploratory reanalyses, reproducible checks and failed predictions. No finding here establishes that a treatment restores memory or reverses Alzheimer's disease.
+**[Download the offline explorer](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · One HTML file, 46.6 MB, English and Spanish. Search 30,240 gene labels and export results. [Guide and source code](explorer/README.md)
 
-**[Download the offline explorer](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.2.0/hacking-alzheimers.html)** · Open one HTML file in a browser to look up 27,896 gene labels, compare both stages and export a selection. [How to read it](explorer/README.md)
+Independent, AI-assisted research. These are exploratory analyses. We report failed predictions and sensitivity checks alongside positive results. No result here establishes that a treatment restores memory or reverses Alzheimer's disease.
 
-## Start with a result you can challenge
+## Try changing just the measurement
+
+Open **Measurement** and switch from 100% to 50%. The same 1,101,079 neuronal nuclei remain in the experiment. Only the chance of retaining each observed RNA molecule changes. After applying the same marker filter, the apparent inhibitory-to-excitatory ratio rises by **23.9% in the UK and 22.4% in Chicago**. This tells us what the measurement can do. It cannot tell us how much of a real disease difference it explains.
+
+- [Check the loss and gain calculation](studies/molecule-retention/README.md). The filter can also admit new cells when a conflicting marker becomes undetectable.
+- [Inspect the two denominators in a culture experiment](studies/regulator-response/README.md). Our rule selected 1,191 inhibitory cells at baseline and 1,617 six hours later. The study's own labels went from 2,497 to 2,210. Over 99% of selected cells agreed with the labels at both times.
+- [Repeat the selection check in adult tissue](studies/marker-selection/README.md). The filter retained 54–79% of labelled nuclei across groups. Only one of ten tests passed correction, a score difference in Chicago excitatory cells that did not repeat in the UK.
+
+**An accessible first contribution** is to [find a study that measures recovery after stimulation](https://github.com/ratonxi/hacking-alzheimers/issues/3). A public accession, time points and a reason the dataset can distinguish recovery from selection would help.
+
+## What repeats across experiments?
+
+| Question | Finding | Check it |
+| --- | --- | --- |
+| Do human neurons respond consistently to stimulation? | VGF and SCG2 RNA rose at later time points in three experiments. ATP8B1 decreased in every one of 19 eligible excitatory pools in one experiment, yet increased in the other two studies. | [301,928 estimates and 70,355 cross-study comparisons](studies/activity-screen/README.md) |
+| Does the score predict the direction of a response? | In 20 inhibitory culture pools the score rose at one hour and VGF/SCG2 rose at six hours. Both cell lines in a separate experiment met six predictions. The pools shared five batches, and the lines shared a library per condition and time. | [20 pools](studies/culture-response/README.md) · [Six predictions](studies/regulator-response/PLAN.md) |
+| Does the same signal appear in two brain atlases? | The late-stage VGF estimate in VIP cells was more clearly negative in Chicago than Seattle. No gene–class pair passed the shared correction. All six UK estimates had the predicted sign and none passed Holm correction. | [421,036 tissue estimates](studies/atlas-replication/README.md) · [UK follow-up](studies/uk-temporal/README.md) |
+| Can we narrow down a region near ATP8B1? | Detecting either of two nearby chromatin peaks was associated with a 2–4 percentage point higher probability of detecting ATP8B1 RNA in both datasets. Their difference passed correction in only one. We selected the second peak after seeing the ranking. | [Paired nuclei and all six tests](studies/atp8b1/README.md) |
+
+[![VGF RNA estimates in four inhibitory cell groups in Seattle and Chicago](explorer/paper_en.png)](explorer/README.md)
+
+<details>
+<summary><strong>Does a molecular response predict memory?</strong> None of eight planned memory tests passed correction.</summary>
 
 Two human neuronal culture studies showed a larger response of **VGF** RNA than **SCG2** RNA after stimulation. We selected 100 increasing and 100 decreasing genes from those studies, excluding both targets. We then asked three separate questions.
 
@@ -20,23 +42,9 @@ Two human neuronal culture studies showed a larger response of **VGF** RNA than 
 
 These numbers are our analyses of the [original studies](docs/SOURCES.md). The cultures, brain regions and assays differ. Never count multiple tissues or assays from one person as independent replications.
 
-**[The marker filter can reverse a count trend](studies/regulator-response/README.md)** · At baseline our RNA rule selected 1,191 inhibitory cells. Six hours later it selected 1,617. Over the same interval, cells labelled inhibitory by the study fell from 2,497 to 2,210. More than 99% of our selections agreed with the labels at both times. [Check both denominators](studies/regulator-response/aggregates/r90_ko_overlap.tsv).
+</details>
 
-[We tested the same filter in adult brain tissue](studies/marker-selection/README.md). Of 1,101,079 previously classified neuronal nuclei, the fraction retained varied from 54% to 79% across groups. Only the RNA score difference for Chicago excitatory cells passed the ten-test correction. It did not repeat in the UK.
-
-[Change the measurement, keep the same neurons](studies/molecule-retention/README.md). If every already observed molecule has a 50% chance of being read, the apparent inhibitory to excitatory ratio after filtering increases by 23.9% in the UK and 22.4% in Chicago. This is a measurement control, with the same nuclei throughout.
-
-In [20 additional culture pools](studies/culture-response/README.md) the inhibitory score rose at one hour and VGF/SCG2 rose at six hours in every pool. [All six predictions](studies/regulator-response/PLAN.md) held in both lines of a separate experiment in the same publication. The apparent regulatory effects were sensitive to cell selection. The two lines shared a library at each condition and time.
-
-[Look up a gene in 301,928 RNA comparisons](studies/activity-screen/README.md). We compared 70,355 results across three experiments. VGF and SCG2 rose consistently at later times. ATP8B1 decreased in all 19 eligible excitatory pools in one experiment, but the other two studies disagreed.
-
-**[Explore the full RNA screen](studies/atlas-replication/README.md)** · Search 421,036 associations by gene, class and pathology stage. VGF in VIP neurons fell more clearly in Chicago than in Seattle. No gene and class pair passed correction for a shared effect across both atlases.
-
-**[UK temporal cortex follow-up](studies/uk-temporal/README.md)** · Six tests were posted before the fits. All six estimates pointed in the predicted direction and none passed Holm correction. A coverage analysis explains why using a minimum number of VIP nuclei can exclude more people with AD.
-
-[![VGF RNA estimates in four inhibitory cell groups in Seattle and Chicago](explorer/paper_en.png)](explorer/README.md)
-
-## Recheck the numbers in under a minute
+## Recheck the numbers offline
 
 Use Python 3.10 or later. No account, package installation, GPU or download of participant data is required after cloning.
 
@@ -49,7 +57,10 @@ python -m unittest discover -s tests -v
 
 The [offline audit](reproduce.py) verifies file checksums and recomputes multiple-testing adjustments, fold changes, permutation probabilities and changes in prediction error from aggregate results. It also exposes a function for scoring a new pseudobulk sample. A passing audit says nothing about the correctness of upstream cell labels, confounder control or raw-data processing.
 
-## Rebuild the signature from the source studies
+<details>
+<summary>Rebuild the score from GEO and refit the Seattle models</summary>
+
+### Rebuild the signature from the source studies
 
 ```sh
 python cultures.py --download
@@ -57,9 +68,11 @@ python cultures.py --download
 
 [This script](cultures.py) retrieves [six pinned GEO files](evidence/geo.tsv) totaling about 12 MB. It recomputes all ten paired culture contrasts, tests 21,039 shared genes and reconstructs the exact rank and direction of the 200 genes. Only the Python standard library is required. Run `python cultures.py` again to use the verified local cache. See [the methods](docs/METHODS.md#1-culture-response) for how lines and replicates differ.
 
-## Refit the brain tissue models
+### Refit the brain tissue models
 
 [Run the independent SEA-AD refit](docs/SEATTLE.md) from the eight provider files (about 1.31 GB, optional dependencies). It repeats the regional RNA analysis and the eight memory models, including held-out predictions. A follow-up check gives a reason for caution. In the middle temporal gyrus, removing the MRI covariates changes the two associations little in the same participants. Including five more people without complete MRI data weakens both. See the [complete comparison](evidence/selection.tsv).
+
+</details>
 
 ## Test an alternative explanation in a simulated network
 

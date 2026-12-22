@@ -1,14 +1,36 @@
 # Hacking Alzheimer's
 
-**¿Qué capacidad de respuesta conservan las neuronas que sobreviven al alzhéimer?** Para estudiarlo tenemos que separar el estado de las células de otros factores, como qué neuronas quedan, cuáles se recuperan al preparar el tejido y cuánta señal llega al instrumento.
+**¿Qué capacidad de respuesta conservan las neuronas que sobreviven al alzhéimer?** Estudiamos tejido cerebral humano, neuronas en cultivo y redes de memoria simuladas. El primer reto es separar los cambios dentro de una neurona de los cambios en qué neuronas conseguimos medir.
 
 [English](README.md) · [Métodos y límites](docs/METHODS.md) · [Fuentes](docs/SOURCES.md) · [Cómo participar](CONTRIBUTING.md) · [Tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues)
 
-Proyecto independiente de investigación con ayuda de IA. Compartimos análisis exploratorios, comprobaciones y predicciones fallidas. Ninguno de estos resultados demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
+**[Descargar el explorador sin conexión](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · Un archivo HTML de 46,6 MB en español e inglés. Busca entre 30.240 etiquetas de genes y exporta los resultados. [Guía y código](explorer/README.md)
 
-**[Descargar el explorador sin conexión](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.2.0/hacking-alzheimers.html)** · Abre el archivo en el navegador para buscar entre 27.896 etiquetas de genes, comparar estadios y exportar una selección. [Guía de lectura](explorer/README.md)
+Proyecto independiente de investigación con ayuda de IA. Compartimos los resultados favorables, las predicciones fallidas y las comprobaciones que nos hicieron cambiar de opinión. Ninguno demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
 
-## Qué encontramos
+## Prueba a cambiar solo la medición
+
+En **Medición**, pasa del 100 % al 50 %. Seguimos teniendo los mismos 1.101.079 núcleos neuronales. Solo cambia la probabilidad de conservar cada molécula de ARN observada. Al aplicar el mismo filtro, el cociente aparente entre neuronas inhibitorias y excitadoras sube **un 23,9 % en el Reino Unido y un 22,4 % en Chicago**. Esto muestra cuánto puede cambiar el recuento en este escenario. Queda por saber cuánto explica de las diferencias reales entre grupos.
+
+- [Revisa quién entra y quién sale del recuento](studies/molecule-retention/README.md). Si se deja de detectar un marcador incompatible, un núcleo antes excluido puede pasar el filtro.
+- [Compara dos maneras de contar las células de un cultivo](studies/regulator-response/README.md). Nuestra regla seleccionó 1.191 inhibitorias al inicio y 1.617 a las seis horas. Las etiquetas del estudio pasaron de 2.497 a 2.210. Más del 99 % de las células seleccionadas coincidía con sus etiquetas en ambos momentos.
+- [Prueba el mismo filtro en tejido adulto](studies/marker-selection/README.md). Retuvimos entre el 54 % y el 79 % de los núcleos según el grupo. Solo una de diez pruebas superó la corrección, una diferencia en el índice de las excitadoras de Chicago que no se repitió en el Reino Unido.
+
+**Una primera forma de colaborar** es [encontrar un estudio que mida la recuperación tras el estímulo](https://github.com/ratonxi/hacking-alzheimers/issues/3). Basta con indicar la referencia pública, cuándo se hicieron las mediciones y cómo se podría distinguir recuperación de selección.
+
+## Qué se repite entre experimentos
+
+| Pregunta | Resultado | Compruébalo |
+| --- | --- | --- |
+| ¿Responden igual las neuronas en cultivo? | El ARN de VGF y SCG2 subió a las 4–6 h en tres experimentos. ATP8B1 bajó en las 19 mezclas excitadoras aptas de un experimento y subió en los otros dos. | [301.928 estimaciones y 70.355 comparaciones entre estudios](studies/activity-screen/README.md) |
+| ¿El índice anticipa la dirección del cambio? | En 20 mezclas inhibitorias subió el índice a una hora y la razón VGF/SCG2 a seis horas. Se cumplieron seis predicciones en dos líneas de otro experimento. Las mezclas proceden de cinco lotes y las líneas compartían una biblioteca por condición y momento. | [20 mezclas](studies/culture-response/README.md) · [Seis predicciones](studies/regulator-response/PLAN.md) |
+| ¿Aparece la misma señal en dos atlas cerebrales? | En VIP, el descenso de VGF en el estadio avanzado fue más claro en Chicago que en Seattle. Ningún par de gen y clase superó la corrección conjunta. En el Reino Unido acertamos la dirección de las seis estimaciones y ninguna superó la corrección de Holm. | [421.036 estimaciones](studies/atlas-replication/README.md) · [Reino Unido](studies/uk-temporal/README.md) |
+| ¿Podemos acotar la región de ATP8B1? | Detectar cualquiera de dos regiones cercanas de ADN accesible se asoció en ambas muestras con 2–4 puntos porcentuales más de probabilidad de detectar su ARN. La diferencia entre regiones solo superó la corrección en una muestra. Elegimos la segunda región después de ver la clasificación. | [Seis pruebas en núcleos con ambas mediciones](studies/atp8b1/README.md) |
+
+[![Estimaciones de ARN de VGF en cuatro clases inhibitorias de Seattle y Chicago](explorer/paper_es.png)](explorer/README.md)
+
+<details>
+<summary><strong>¿Se relaciona la respuesta molecular con la memoria?</strong> Ninguna de las ocho pruebas previstas superó la corrección.</summary>
 
 En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el ARN de **VGF** que el de **SCG2**. Elegimos [100 genes que subían y 100 que bajaban](evidence/signature.tsv) y dejamos fuera los dos genes que queríamos comprobar. Fijamos esa lista antes de calcular el índice en los atlas de adultos.
 
@@ -18,34 +40,25 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 | ¿El ARN y la accesibilidad del ADN cuentan la misma historia? | En [6.536 núcleos PVALB de Chicago](evidence/paired.tsv), detectar SCG2 se asocia a 4,96 puntos porcentuales más de detección de ARN de VGF. Para la ventana de ADN estudiada son +0,12 puntos. | La segunda estimación es compatible con cero. |
 | ¿Se observa una ventaja en memoria? | **[Ninguna de las ocho pruebas](evidence/memory.tsv)** supera la corrección por comparaciones múltiples. En [proteínas](evidence/cognition.tsv), la asociación con cognición pasa de 0,336 a 0,013 al comparar personas dentro de los grupos. | Sigue abierta la pregunta que más nos importa. |
 
-**[El filtro puede invertir la tendencia de un recuento](studies/regulator-response/README.md)** · Al principio seleccionamos 1.191 células inhibitorias por sus marcadores y seis horas después, 1.617. En las mismas muestras el número que el estudio clasificaba como inhibitorias bajó de 2.497 a 2.210. En ambos tiempos más del 99 % de las células seleccionadas coincidía con las etiquetas del estudio. [Comprueba los dos denominadores](studies/regulator-response/aggregates/r90_ko_overlap.tsv).
-
-[Probamos el mismo filtro en tejido cerebral adulto](studies/marker-selection/README.md). Con 1.101.079 núcleos neuronales ya clasificados, la fracción retenida varió del 54 % al 79 % según el grupo. Entre diez pruebas solo superó la corrección la diferencia en el índice de ARN de las excitatorias de Chicago. No se repitió en Reino Unido.
-
-[Cambia la medición manteniendo las mismas neuronas](studies/molecule-retention/README.md). Al simular que leemos cada molécula con un 50 % de probabilidad, la razón aparente de inhibitorias frente a excitatorias tras el filtro sube un 23,9 % en Reino Unido y un 22,4 % en Chicago. El conjunto de núcleos permanece intacto.
-
-En [otras 20 mezclas de cultivos](studies/culture-response/README.md) subió el índice en las inhibitorias a una hora y la razón VGF/SCG2 a seis horas en todas las mezclas. Se cumplieron [las seis predicciones](studies/regulator-response/PLAN.md) en las dos líneas de un experimento separado de la misma publicación. Los resultados sobre reguladores dependían de cómo se elegían las células. Las dos líneas compartían biblioteca en cada condición y hora.
-
-[Busca cualquier gen en 301.928 comparaciones de ARN](studies/activity-screen/README.md). Pudimos contrastar 70.355 resultados entre tres experimentos. VGF y SCG2 subieron de manera consistente a las cuatro o seis horas. ATP8B1 bajó en las 19 mezclas excitatorias elegibles en uno de los experimentos. Los otros dos discrepan.
-
-**[Consulta cualquier gen del análisis de Seattle y Chicago](studies/atlas-replication/README.md)** · Publicamos las 421.036 comparaciones por gen, clase y estadio. La bajada de VGF en VIP es más clara en Chicago que en Seattle. Al corregir por todas las comparaciones de ambos atlas, ninguna combinación de gen y clase supera la prueba de replicación.
-
-**[Nueva comprobación en 53 donantes del Reino Unido](studies/uk-temporal/README.md)** · Publicamos seis predicciones antes de hacer los cálculos. Las seis estimaciones apuntaron en la dirección prevista y ninguna superó la corrección por pruebas múltiples. En la comparación de VGF en neuronas VIP quedaron 44 personas. El número total de núcleos recuperados ayuda a explicar a quién dejó fuera el filtro.
-
-[![Estimaciones de ARN de VGF en cuatro clases inhibitorias de Seattle y Chicago](explorer/paper_es.png)](explorer/README.md)
+</details>
 
 ## Compruébalo
 
 Con Python 3.10 o posterior, sin instalar dependencias ni solicitar datos personales, ejecuta desde la carpeta del proyecto los siguientes comandos.
 
 ```sh
+git clone https://github.com/ratonxi/hacking-alzheimers.git
+cd hacking-alzheimers
 python reproduce.py
 python -m unittest discover -s tests -v
 ```
 
 La [comprobación](reproduce.py) verifica las huellas de las tablas y recalcula ajustes estadísticos, cambios relativos, probabilidades de permutación y cambios del error de predicción. Para repetir los modelos por persona hay que partir de las [fuentes originales](docs/SOURCES.md) y respetar sus condiciones.
 
-## Reproduce los cultivos desde las fuentes
+<details>
+<summary>Recalcular el índice desde GEO y repetir los análisis de Seattle</summary>
+
+### Reproduce los cultivos desde las fuentes
 
 ```sh
 python cultures.py --download
@@ -53,11 +66,13 @@ python cultures.py --download
 
 [El programa](cultures.py) descarga [seis archivos de GEO](evidence/geo.tsv) de unos 12 MB en total. Vuelve a calcular los diez contrastes, examina 21.039 genes comunes a los dos estudios y comprueba la dirección y el puesto de los 200 genes del índice. Funciona con la biblioteca estándar de Python. Una vez descargados los datos, basta con `python cultures.py`.
 
-## Repite el análisis de Seattle
+### Repite el análisis de Seattle
 
 [El análisis de SEA-AD](docs/SEATTLE.md) permite recalcular desde las fuentes los ocho contrastes moleculares y los ocho de memoria con sus predicciones. Requiere unos 1,31 GB y librerías adicionales.
 
 Una [comprobación posterior](evidence/selection.tsv) explica parte de la fragilidad del resultado. En las mismas personas, al retirar el ajuste por volumen cerebral la asociación del temporal medio apenas cambia en Pvalb y aumenta en Sst. Al incluir cinco personas más sin datos completos de resonancia, ambas asociaciones se debilitan. En Sst, la reducción del error de predicción baja del 9,66 % al 0,61 % con el mismo modelo sin resonancia. Esta comparación no permite saber por qué faltan esas mediciones.
+
+</details>
 
 ## Experimentos de memoria simulada
 
@@ -71,6 +86,10 @@ El [archivo de investigación](archive/README.md) contiene **638 notas, 1.196 pr
 
 ## Cómo ayudar
 
-Nos interesa repetir el resultado en otra cohorte, investigar el efecto de la calidad del tejido y encontrar series públicas con medidas funcionales antes, durante y después de un estímulo. También necesitamos que se publiquen las réplicas que fallen. Puedes escribir en español o en inglés en [las tareas abiertas](https://github.com/ratonxi/hacking-alzheimers/issues).
+- [Repetir el análisis en otra cohorte](https://github.com/ratonxi/hacking-alzheimers/issues/1) con controles de expresión, detección y subtipo.
+- [Investigar los datos ausentes](https://github.com/ratonxi/hacking-alzheimers/issues/2) y el papel de la calidad del tejido en el análisis de memoria.
+- [Buscar series públicas que midan recuperación](https://github.com/ratonxi/hacking-alzheimers/issues/3) antes, durante y después de un estímulo.
+
+También necesitamos las réplicas que fallen. Puedes escribir en español o en inglés. Consulta [cómo participar](CONTRIBUTING.md) y cita [el proyecto](CITATION.cff) y las [fuentes originales](docs/SOURCES.md).
 
 **No compartas historiales clínicos, datos individuales ni credenciales.** El código original tiene [licencia MIT](LICENSE). Las fuentes externas conservan sus condiciones de acceso y uso.
