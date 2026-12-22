@@ -22,6 +22,8 @@ These numbers are our analyses of the [original studies](docs/SOURCES.md). The c
 
 **[The marker filter can reverse a count trend](studies/regulator-response/README.md)** · At baseline our RNA rule selected 1,191 inhibitory cells. Six hours later it selected 1,617. Over the same interval, cells labelled inhibitory by the study fell from 2,497 to 2,210. More than 99% of our selections agreed with the labels at both times. [Check both denominators](studies/regulator-response/aggregates/r90_ko_overlap.tsv).
 
+[We tested the same filter in adult brain tissue](studies/marker-selection/README.md). Of 1,101,079 previously classified neuronal nuclei, the fraction retained varied from 54% to 79% across groups. Only the RNA score difference for Chicago excitatory cells passed the ten-test correction. It did not repeat in the UK.
+
 In [20 additional culture pools](studies/culture-response/README.md) the inhibitory score rose at one hour and VGF/SCG2 rose at six hours in every pool. [All six predictions](studies/regulator-response/PLAN.md) held in both lines of a separate experiment in the same publication. The apparent regulatory effects were sensitive to cell selection. The two lines shared a library at each condition and time.
 
 **[Explore the full RNA screen](studies/atlas-replication/README.md)** · Search 421,036 associations by gene, class and pathology stage. VGF in VIP neurons fell more clearly in Chicago than in Seattle. No gene and class pair passed correction for a shared effect across both atlases.

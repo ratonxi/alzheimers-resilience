@@ -20,6 +20,8 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 
 **[El filtro puede invertir la tendencia de un recuento](studies/regulator-response/README.md)** · Al principio seleccionamos 1.191 células inhibitorias por sus marcadores y seis horas después, 1.617. En las mismas muestras el número que el estudio clasificaba como inhibitorias bajó de 2.497 a 2.210. En ambos tiempos más del 99 % de las células seleccionadas coincidía con las etiquetas del estudio. [Comprueba los dos denominadores](studies/regulator-response/aggregates/r90_ko_overlap.tsv).
 
+[Probamos el mismo filtro en tejido cerebral adulto](studies/marker-selection/README.md). Con 1.101.079 núcleos neuronales ya clasificados, la fracción retenida varió del 54 % al 79 % según el grupo. Entre diez pruebas solo superó la corrección la diferencia en el índice de ARN de las excitatorias de Chicago. No se repitió en Reino Unido.
+
 En [otras 20 mezclas de cultivos](studies/culture-response/README.md) subió el índice en las inhibitorias a una hora y la razón VGF/SCG2 a seis horas en todas las mezclas. Se cumplieron [las seis predicciones](studies/regulator-response/PLAN.md) en las dos líneas de un experimento separado de la misma publicación. Los resultados sobre reguladores dependían de cómo se elegían las células. Las dos líneas compartían biblioteca en cada condición y hora.
 
 **[Consulta cualquier gen del análisis de Seattle y Chicago](studies/atlas-replication/README.md)** · Publicamos las 421.036 comparaciones por gen, clase y estadio. La bajada de VGF en VIP es más clara en Chicago que en Seattle. Al corregir por todas las comparaciones de ambos atlas, ninguna combinación de gen y clase supera la prueba de replicación.
