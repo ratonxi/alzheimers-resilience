@@ -50,6 +50,8 @@ These numbers are our analyses of the [original studies](docs/SOURCES.md). The c
 
 In [mouse hippocampal proteomics after P7C3-A20](studies/shared-reference/README.md), reusing one group twice can make two changes appear to cancel. Separating the reference columns reduced our measure of opposing changes by **72.3% in females and 59.5% in males**. Neither score stood out against reassigned labels. These percentages concern a statistical measure. They tell us nothing about the size of any memory benefit. [Check all 504 assignments](studies/shared-reference/aggregates/reference_permutations.tsv).
 
+In a [second test across 2,692 matched symbols](studies/mouse-agreement/README.md), the genotype pattern repeated across sexes under both vehicle and P7C3-A20. The treatment pattern did not meet the same criterion. Each group had only five columns per sex.
+
 ## Recheck the numbers offline
 
 Use Python 3.10 or later. No account, package installation, GPU or download of participant data is required after cloning.

@@ -26,6 +26,7 @@ The example runs three checks. Remove `--only` to run the full set. Use `--json`
 | `detection` | Losses and gains from changing the chance of retaining molecules | [Detection model](../studies/molecule-retention/README.md) |
 | `chromatin` | Reported estimates and checks for two accessible regions | [ATP8B1](../studies/atp8b1/README.md) |
 | `mouse` | The effect of sharing a reference and 504 assignments of mouse treatment labels | [Mouse proteomics](../studies/shared-reference/README.md) |
+| `agreement` | Two-way agreement of mouse genotype and treatment changes across sexes | [Mouse agreement](../studies/mouse-agreement/README.md) |
 | `retention` | Contrasts between retaining an association and switching to a new one | [Memory trade-off](../studies/memory-tradeoff/README.md) |
 | `controls` | Rescoring simulated answers, including wrong choices and silence | [Simulation controls](../studies/simulation-controls/README.md) |
 | `arrays` | The synthetic inventory, including eight simulated result arrays | [Synthetic memory](../studies/synthetic-memory/README.md) |
