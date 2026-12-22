@@ -1,0 +1,20 @@
+modalidad	codigo	origen	zona	nucleos	personas	preparaciones	multi
+rna	origR0	Mathys et al., Nature, 2024.	AG	220583	48	48	0
+rna	origR0	Mathys et al., Nature, 2024.	EC	219691	46	46	0
+rna	origR0	Mathys et al., Nature, 2024.	HC	201234	45	45	0
+rna	origR0	Mathys et al., Nature, 2024.	MTC	227835	48	48	0
+rna	origR0	Mathys et al., Nature, 2024.	PFC	245543	47	47	0
+rna	origR0	Mathys et al., Nature, 2024.	TH	205321	45	45	0
+rna	origR1	Mathys, et al., Cell, 2023 and/or Xiong et al., Cell, 2023.	PFC	489925	100	102	978
+rna	origR2	This study	AG	68114	9	9	68114
+rna	origR2	This study	EC	59379	8	8	59379
+rna	origR2	This study	HC	92865	12	12	92865
+rna	origR2	This study	MTC	59704	8	8	59704
+rna	origR2	This study	TH	42126	6	6	42126
+rna	origR3	Xiong et al., Cell, 2023.	PFC	131075	19	19	131075
+atac	origA0	This study	AG	190689	57	57	55593
+atac	origA0	This study	EC	194217	54	54	45785
+atac	origA0	This study	HC	122563	31	31	64072
+atac	origA0	This study	MTC	162841	48	48	45412
+atac	origA0	This study	TH	165571	54	54	34844
+atac	origA1	Xiong et al., 2023, Cell	PFC	381284	92	112	118689

@@ -18,6 +18,8 @@ Two human neuronal culture studies showed a larger response of **VGF** RNA than 
 
 These numbers are our analyses of the [original studies](docs/SOURCES.md). The cultures, brain regions and assays differ. Never count multiple tissues or assays from one person as independent replications.
 
+**[Explore the full RNA screen](studies/atlas-replication/README.md)** · Search 421,036 associations by gene, class and pathology stage. VGF in VIP neurons fell more clearly in Chicago than in Seattle. No gene and class pair passed correction for a shared effect across both atlases.
+
 **[UK temporal cortex follow-up](studies/uk-temporal/README.md)** · Six tests were posted before the fits. All six estimates pointed in the predicted direction and none passed Holm correction. A coverage analysis explains why using a minimum number of VIP nuclei can exclude more people with AD.
 
 ## Recheck the numbers in under a minute
