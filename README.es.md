@@ -6,6 +6,8 @@
 
 Proyecto independiente de investigación con ayuda de IA. Compartimos análisis exploratorios, comprobaciones y predicciones fallidas. Ninguno de estos resultados demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
 
+**[Descargar el explorador sin conexión](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.2.0/hacking-alzheimers.html)** · Abre el archivo en el navegador para buscar entre 27.896 etiquetas de genes, comparar estadios y exportar una selección. [Guía de lectura](explorer/README.md)
+
 ## Qué encontramos
 
 En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el ARN de **VGF** que el de **SCG2**. Elegimos [100 genes que subían y 100 que bajaban](evidence/signature.tsv) y dejamos fuera los dos genes que queríamos comprobar. Fijamos esa lista antes de calcular el índice en los atlas de adultos.
@@ -19,6 +21,8 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 **[Consulta cualquier gen del análisis de Seattle y Chicago](studies/atlas-replication/README.md)** · Publicamos las 421.036 comparaciones por gen, clase y estadio. La bajada de VGF en VIP es más clara en Chicago que en Seattle. Al corregir por todas las comparaciones de ambos atlas, ninguna combinación de gen y clase supera la prueba de replicación.
 
 **[Nueva comprobación en 53 donantes del Reino Unido](studies/uk-temporal/README.md)** · Publicamos seis predicciones antes de hacer los cálculos. Las seis estimaciones apuntaron en la dirección prevista y ninguna superó la corrección por pruebas múltiples. En la comparación de VGF en neuronas VIP quedaron 44 personas. El número total de núcleos recuperados ayuda a explicar a quién dejó fuera el filtro.
+
+[![Estimaciones de ARN de VGF en cuatro clases inhibitorias de Seattle y Chicago](explorer/paper_es.png)](explorer/README.md)
 
 ## Compruébalo
 

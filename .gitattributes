@@ -5,3 +5,4 @@
 # These files have frozen byte digests including their original line endings.
 studies/synthetic-memory/** -text
 *.npz binary
+*.png binary

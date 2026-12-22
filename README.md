@@ -6,6 +6,8 @@
 
 This is an independent, AI-assisted research project. We share exploratory reanalyses, reproducible checks and failed predictions. No finding here establishes that a treatment restores memory or reverses Alzheimer's disease.
 
+**[Download the offline explorer](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.2.0/hacking-alzheimers.html)** · Open one HTML file in a browser to look up 27,896 gene labels, compare both stages and export a selection. [How to read it](explorer/README.md)
+
 ## Start with a result you can challenge
 
 Two human neuronal culture studies showed a larger response of **VGF** RNA than **SCG2** RNA after stimulation. We selected 100 increasing and 100 decreasing genes from those studies, excluding both targets. We then asked three separate questions.
@@ -21,6 +23,8 @@ These numbers are our analyses of the [original studies](docs/SOURCES.md). The c
 **[Explore the full RNA screen](studies/atlas-replication/README.md)** · Search 421,036 associations by gene, class and pathology stage. VGF in VIP neurons fell more clearly in Chicago than in Seattle. No gene and class pair passed correction for a shared effect across both atlases.
 
 **[UK temporal cortex follow-up](studies/uk-temporal/README.md)** · Six tests were posted before the fits. All six estimates pointed in the predicted direction and none passed Holm correction. A coverage analysis explains why using a minimum number of VIP nuclei can exclude more people with AD.
+
+[![VGF RNA estimates in four inhibitory cell groups in Seattle and Chicago](explorer/paper_en.png)](explorer/README.md)
 
 ## Recheck the numbers in under a minute
 

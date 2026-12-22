@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Hacking Alzheimer's · RNA atlas</title>
+<style>
+{{STYLE}}
+</style>
+</head>
+<body>
+<header>
+  <div class="page mast">
+    <div class="brand">
+      <svg viewBox="0 0 42 38" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 32 Q12 16 21 21 T40 6M2 7 Q12 19 21 18 T40 33"/><path d="M10 15L12 21M29 15L31 24M35 10L37 29" opacity=".35"/></g><g fill="currentColor"><circle cx="2.8" cy="7" r="2.7"/><circle cx="2.8" cy="32" r="2.7"/><circle cx="21" cy="19.5" r="4.3"/><circle cx="39" cy="6" r="2.7"/><circle cx="39" cy="33" r="2.7"/></g></svg>
+      <span>Hacking Alzheimer's</span>
+    </div>
+    <div class="right">
+      <a class="source" href="https://github.com/ratonxi/hacking-alzheimers/tree/main/studies/atlas-replication" target="_blank" rel="noopener" data-i="methods">Methods ↗</a>
+      <div class="pair languages" role="group" aria-label="Language / Idioma">
+        <button data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button data-lang="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+    </div>
+  </div>
+</header>
+<noscript><p>JavaScript is required for offline lookup. Para explorar los datos sin conexión, activa JavaScript.</p></noscript>
+<main class="page" hidden>
+  <section class="intro">
+    <div>
+      <div class="kicker" data-i="kicker">HUMAN BRAIN TISSUE</div>
+      <h1 data-i="title">RNA across two atlases</h1>
+      <p class="deck" id="deck"></p>
+    </div>
+    <div class="tools">
+      <label for="gene" data-i="search">Find a gene</label>
+      <div class="box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg>
+        <input type="search" id="gene" autocomplete="off" spellcheck="false" maxlength="80" aria-controls="matches" aria-describedby="hint">
+        <button id="submit" class="go" data-i="show">Show</button>
+        <div id="matches" hidden></div>
+      </div>
+      <div class="examples" id="examples">
+        <button>VGF</button><button>CCNT2-AS1</button><button>SCG2</button><button>ATP8B1</button><button>NMNAT2</button>
+      </div>
+      <div id="hint" role="status"></div>
+    </div>
+  </section>
+  <section id="panel" aria-labelledby="selected">
+    <div class="topline">
+      <div><h2 id="selected"></h2><p id="subtitle"></p></div>
+      <div>
+        <div class="pair stage" role="group" aria-label="Pathology / Patología">
+          <button data-stage="early" data-i="early" aria-pressed="false">Early</button>
+          <button data-stage="late" data-i="late" aria-pressed="true">Advanced</button>
+        </div>
+      </div>
+    </div>
+    <div class="legend">
+      <div><span class="key seattle"></span>Seattle <span class="key chicago"></span>Chicago</div>
+      <span data-i="legend">Points show estimates. Lines show 95% confidence intervals.</span>
+    </div>
+    <div id="chart" role="table" aria-label="RNA estimates / Estimaciones de ARN"></div>
+    <div class="chartfoot">
+      <button id="pool" class="plain" aria-expanded="false"></button>
+      <button id="save" class="plain" data-i="save">Export selection ↓</button>
+    </div>
+    <div id="readout" aria-live="polite"></div>
+    <div id="uk" hidden></div>
+  </section>
+  <details>
+    <summary data-i="read">How to read this comparison</summary>
+    <div class="textcols"><div><h3 data-i="units"></h3><p data-i="unitNote"></p></div>
+      <div><h3 data-i="multi"></h3><p data-i="multiNote"></p></div>
+      <div><h3 data-i="filters"></h3><p data-i="filtersNote"></p></div></div>
+  </details>
+  <details>
+    <summary data-i="coverage">Group sizes and data coverage</summary>
+    <div id="support"></div>
+    <p class="small" data-i="supportNote"></p>
+  </details>
+  <footer>
+    <span data-i="warning"></span>
+    <a target="_blank" rel="noopener" href="https://github.com/ratonxi/hacking-alzheimers" data-i="home">Project on GitHub ↗</a>
+  </footer>
+</main>
+<p id="error" role="alert" hidden></p>
+<script type="application/json" id="meta">{{INDEX}}</script>
+<script type="application/octet-stream" id="records">{{RECORDS}}</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>
