@@ -16,6 +16,8 @@ En dos estudios de neuronas humanas en cultivo, al estimularlas subió más el A
 | ¿El ARN y la accesibilidad del ADN cuentan la misma historia? | En [6.536 núcleos PVALB de Chicago](evidence/paired.tsv), detectar SCG2 se asocia a 4,96 puntos porcentuales más de detección de ARN de VGF. Para la ventana de ADN estudiada son +0,12 puntos. | La segunda estimación es compatible con cero. |
 | ¿Se observa una ventaja en memoria? | **[Ninguna de las ocho pruebas](evidence/memory.tsv)** supera la corrección por comparaciones múltiples. En [proteínas](evidence/cognition.tsv), la asociación con cognición pasa de 0,336 a 0,013 al comparar personas dentro de los grupos. | Sigue abierta la pregunta que más nos importa. |
 
+**[Nueva comprobación en 53 donantes del Reino Unido](studies/uk-temporal/README.md)** · Publicamos seis predicciones antes de hacer los cálculos. Las seis estimaciones apuntaron en la dirección prevista y ninguna superó la corrección por pruebas múltiples. En la comparación de VGF en neuronas VIP quedaron 44 personas. El número total de núcleos recuperados ayuda a explicar a quién dejó fuera el filtro.
+
 ## Compruébalo
 
 Con Python 3.10 o posterior, sin instalar dependencias ni solicitar datos personales, ejecuta desde la carpeta del proyecto los siguientes comandos.
