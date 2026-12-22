@@ -14,7 +14,7 @@ Please keep changes respectful and evidence-based. Original code contributions s
 
 ## Reproduce an example in a browser
 
-[Run the bilingual notebook in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb) or [read its source](notebooks/first-checks.ipynb) first. It fetches the pinned public v0.3.0 revision into a temporary directory, verifies the commit before running code and leaves your Drive untouched. A CPU is sufficient. Include the revision, cell, filters and expected versus observed result when reporting a discrepancy. Keep notebook outputs and metadata out of public submissions.
+[Run the bilingual notebook in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb) or [read its source](notebooks/first-checks.ipynb) first. It fetches [a fixed public revision](https://github.com/ratonxi/hacking-alzheimers/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0) into a temporary directory, verifies the commit before running code and leaves your Drive untouched. A CPU is sufficient. The last cell starts with the stress study. Choose `all` to run the [18 checks](docs/CHECKS.md). Include the revision, cell, filters and expected versus observed result when reporting a discrepancy. Keep notebook outputs and metadata out of public submissions.
 
 [Abre el cuaderno en Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb) para comprobar un ejemplo con una CPU. Si encuentras una diferencia indica la versión, la celda, los filtros y qué resultado esperabas. Comparte únicamente la información necesaria para reproducirla, sin datos personales ni salidas del cuaderno.
 
@@ -26,4 +26,4 @@ This is a research collaboration. Do not use issues to request diagnoses, purcha
 
 ## En español
 
-Puedes abrir una incidencia o una propuesta de cambios en español. Indica qué hipótesis quieres contrastar, qué resultado la debilitaría y qué datos públicos usarías. Explica las exclusiones y la unidad de análisis. Incluye las réplicas negativas. Para los ejemplos usa datos inventados que estén marcados como sintéticos. Comparte únicamente resultados agregados sin identificadores. No publiques historias clínicas ni mensajes personales.
+Las [cuatro hipótesis](docs/QUESTIONS.md#en-español) y el [cuaderno bilingüe](notebooks/first-checks.ipynb) sirven de punto de partida. Puedes abrir una incidencia o una propuesta de cambios en español. Indica qué hipótesis quieres contrastar, qué resultado la debilitaría y qué datos públicos usarías. Explica las exclusiones y la unidad de análisis. Incluye las réplicas negativas. Para los ejemplos usa datos inventados que estén marcados como sintéticos. Comparte únicamente resultados agregados sin identificadores. No publiques historias clínicas ni mensajes personales.

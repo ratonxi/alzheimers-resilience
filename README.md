@@ -2,11 +2,11 @@
 
 **Can surviving neurons still respond when memory declines?** We study human brain tissue, stimulated neurons in culture and simulated memory networks. Our first question is how to tell a change in a cell from a change in which cells we can measure.
 
-[Español](README.es.md) · [Methods and limitations](docs/METHODS.md) · [Data sources](docs/SOURCES.md) · [Contribute](CONTRIBUTING.md) · [Open questions](https://github.com/ratonxi/hacking-alzheimers/issues)
+[Español](README.es.md) · [Four hypotheses](docs/QUESTIONS.md) · [Methods and limitations](docs/METHODS.md) · [Data sources](docs/SOURCES.md) · [Contribute](CONTRIBUTING.md) · [Open questions](https://github.com/ratonxi/hacking-alzheimers/issues)
 
 **[Download the offline explorer](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · One HTML file, 46.6 MB, English and Spanish. Search 30,240 gene labels and export results. [Guide and source code](explorer/README.md)
 
-**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb)** · Change the detection rate, look up your own genes and audit seven results using a CPU. [Read the notebook first](notebooks/first-checks.ipynb). The example uses the fixed v0.3.0 release.
+**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb)** · Look up genes, compare responses after stress or remove support in a simulated memory task. Select `all` in cell 8 to run 18 checks on a CPU. [Read the notebook](notebooks/first-checks.ipynb) · [Fixed data and code](https://github.com/ratonxi/hacking-alzheimers/tree/93d09e08b5ea670cccff1ad170f72aa0919f68c0)
 
 Independent, AI-assisted research. These are exploratory analyses. We report failed predictions and sensitivity checks alongside positive results. No result here establishes that a treatment restores memory or reverses Alzheimer's disease.
 
