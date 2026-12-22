@@ -53,9 +53,11 @@ python cultures.py --download
 
 Una [comprobación posterior](evidence/selection.tsv) explica parte de la fragilidad del resultado. En las mismas personas, al retirar el ajuste por volumen cerebral la asociación del temporal medio apenas cambia en Pvalb y aumenta en Sst. Al incluir cinco personas más sin datos completos de resonancia, ambas asociaciones se debilitan. En Sst, la reducción del error de predicción baja del 9,66 % al 0,61 % con el mismo modelo sin resonancia. Esta comparación no permite saber por qué faltan esas mediciones.
 
-## Tres experimentos de memoria simulada
+## Experimentos de memoria simulada
 
 [El simulador y sus tablas](studies/synthetic-memory/R8_GPU_LEEME.md) permiten comprobar que una red puede guardar una asociación aunque deje de mostrar actividad. Una misma respuesta también puede repetirse por un sesgo de la red. Estas pruebas sirven para evaluar métodos. No representan a una persona ni permiten estimar el efecto de un tratamiento.
+
+[Comprueba qué pasa cuando entran en conflicto dos pistas](studies/memory-tradeoff/README.md). En 5.120 decisiones simuladas el cambio que facilitó actualizar una respuesta dificultó conservarla ante la ambigüedad. Al comparar dos equipos los aciertos dobles solo diferían en uno, aunque cambiaron 125 decisiones individuales.
 
 ## Qué hemos probado ya
 
