@@ -6,6 +6,8 @@
 
 **[Descargar el explorador sin conexión](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · Un archivo HTML de 46,6 MB en español e inglés. Busca entre 30.240 etiquetas de genes y exporta los resultados. [Guía y código](explorer/README.md)
 
+**[Comprobar los resultados en Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb)** · Cambia la tasa de detección, busca tus genes y verifica siete análisis con una CPU. [Ver el cuaderno](notebooks/first-checks.ipynb). El ejemplo usa la versión fija 0.3.0.
+
 Proyecto independiente de investigación con ayuda de IA. Compartimos los resultados favorables, las predicciones fallidas y las comprobaciones que nos hicieron cambiar de opinión. Ninguno demuestra que un tratamiento devuelva la memoria o revierta la enfermedad.
 
 ## Prueba a cambiar solo la medición

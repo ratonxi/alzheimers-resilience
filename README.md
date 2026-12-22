@@ -6,6 +6,8 @@
 
 **[Download the offline explorer](https://github.com/ratonxi/hacking-alzheimers/releases/download/v0.3.0/hacking-alzheimers.html)** · One HTML file, 46.6 MB, English and Spanish. Search 30,240 gene labels and export results. [Guide and source code](explorer/README.md)
 
+**[Run the first checks in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb)** · Change the detection rate, look up your own genes and audit seven results using a CPU. [Read the notebook first](notebooks/first-checks.ipynb). The example uses the fixed v0.3.0 release.
+
 Independent, AI-assisted research. These are exploratory analyses. We report failed predictions and sensitivity checks alongside positive results. No result here establishes that a treatment restores memory or reverses Alzheimer's disease.
 
 ## Try changing just the measurement

@@ -38,6 +38,8 @@ secrets/
 *.pem
 *.key
 *.ipynb
+# Reviewed bilingual notebook, with no execution outputs or attachments.
+!notebooks/first-checks.ipynb
 *.tsv
 !evidence/*.tsv
 !studies/**/aggregates/*.tsv
