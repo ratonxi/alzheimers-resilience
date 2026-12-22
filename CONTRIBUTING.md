@@ -10,6 +10,8 @@ We welcome replication attempts, criticism, software fixes, Spanish and English 
 
 Please keep changes respectful and evidence-based. Original code contributions should be yours to share under MIT. Cite methods, software and datasets. Do not copy papers or supplementary files into the repository. Donors, cultures, assay repeats, brain regions and individual nuclei are different units.
 
+[Check one study or all of them](docs/CHECKS.md) with `python check_all.py` using Python 3.11 or later. To report a compact result without local paths, use `python check_all.py --json`. The guide links each check to its source and scope.
+
 ## Reproduce an example in a browser
 
 [Run the bilingual notebook in Colab](https://colab.research.google.com/github/ratonxi/hacking-alzheimers/blob/main/notebooks/first-checks.ipynb) or [read its source](notebooks/first-checks.ipynb) first. It fetches the pinned public v0.3.0 revision into a temporary directory, verifies the commit before running code and leaves your Drive untouched. A CPU is sufficient. Include the revision, cell, filters and expected versus observed result when reporting a discrepancy. Keep notebook outputs and metadata out of public submissions.

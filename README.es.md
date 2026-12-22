@@ -59,6 +59,8 @@ python reproduce.py
 python -m unittest discover -s tests -v
 ```
 
+**[Comprueba los estudios sin conexión](docs/CHECKS.md#en-español)** con `python check_all.py` y Python 3.11 o posterior. Para revisar solo la detección de moléculas y la comparación en ratones, usa `python check_all.py --only detection mouse --verbose`.
+
 La [comprobación](reproduce.py) verifica las huellas de las tablas y recalcula ajustes estadísticos, cambios relativos, probabilidades de permutación y cambios del error de predicción. Para repetir los modelos por persona hay que partir de las [fuentes originales](docs/SOURCES.md) y respetar sus condiciones.
 
 <details>

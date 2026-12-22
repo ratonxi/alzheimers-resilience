@@ -61,6 +61,8 @@ python reproduce.py
 python -m unittest discover -s tests -v
 ```
 
+**[Check all studies offline](docs/CHECKS.md)** with `python check_all.py` on Python 3.11+. For a short example use `python check_all.py --only detection mouse --verbose`. No additional packages are needed.
+
 The [offline audit](reproduce.py) verifies file checksums and recomputes multiple-testing adjustments, fold changes, permutation probabilities and changes in prediction error from aggregate results. It also exposes a function for scoring a new pseudobulk sample. A passing audit says nothing about the correctness of upstream cell labels, confounder control or raw-data processing.
 
 <details>
